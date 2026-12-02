@@ -1,0 +1,83 @@
+{
+  "titulo": "Viagem ao centro do Homem-Aranhudo",
+  "formato": {"largura": 1920, "altura": 1080, "fps": 24},
+  "vozes": {
+    "N": {"nome": "Narrador Aranhudo BR 2", "voice_id": "LTIXAb1ZQ86NtBNBezuN"},
+    "A": {"nome": "Aranhudo (voz A)", "voice_id": "YbsGzT7Y9yH8kUPHtGfw"}
+  },
+  "modelo_tts": "eleven_v4",
+  "niveis": [
+    {"id": "quarto", "nome": "O HOMEM-ARANHUDO", "falas": [
+      ["N", "[serious] Este é o Homem-Aranhudo. Trinta e oito anos, barriga de chopp, e uma aranha desenhada de canetão no peito."],
+      ["A", "[offended] Ô! É estampa artesanal, tá? Saiu caro!"],
+      ["N", "Hoje, pela primeira vez na história da ciência, nós vamos fazer algo que ninguém jamais teve coragem de fazer."],
+      ["A", "[suspicious] Ninguém teve coragem... ou ninguém quis?"],
+      ["N", "Nós vamos viajar... para dentro dele. Dez níveis de zoom. E eu prometo: o que existe no último nível vai mudar para sempre o jeito que você enxerga este homem."],
+      ["A", "[nervous] Pera, pera, pera. Como assim, pra dentro? Ninguém me avisou disso! [sniffs] Ai... meu nariz começou a coçar..."]
+    ]},
+    {"id": "nariz", "nome": "A CAVERNA NASAL", "falas": [
+      ["N", "[whispers] Nível um. A caverna nasal. Silêncio. Estamos num dos ecossistemas mais hostis do planeta."],
+      ["N", "Estes troncos gigantes são pelos. Eles balançam com a respiração do Aranhudo, como uma floresta ao vento. Um vento quente... úmido... e com cheiro de coxinha."],
+      ["A", "[laughs] Comi três no almoço. Me julga."],
+      ["N", "E grudados nos pelos, vivem os verdadeiros moradores desta caverna."],
+      ["A", "[defensive] Não fala meleca, não. Fala... reserva natural."]
+    ]},
+    {"id": "meleca", "nome": "DENTRO DA MELECA", "falas": [
+      ["N", "Nível dois. Dentro da meleca. Um mundo verde, gelatinoso e, surpreendentemente, cheio de história."],
+      ["N", "Aqui encontramos um pedaço de salgadinho de mil novecentos e noventa e oito. Um fio de cabelo que não é dele. E uma tampinha de caneta azul."],
+      ["A", "[shocked] A minha tampinha! Eu procurei essa tampinha por dois anos!"],
+      ["N", "Mas o mais impressionante... é aquele brilho, lá no fundo."]
+    ]},
+    {"id": "cidade", "nome": "ARANHÓPOLIS, A CIDADE DAS BACTÉRIAS", "falas": [
+      ["N", "[amazed] Nível três. Uma cidade inteira. Bilhões de bactérias vivendo em perfeita harmonia... ou quase."],
+      ["N", "E repare numa coisa muito estranha. Todas elas... têm exatamente a mesma cara."],
+      ["A", "[proud] Óbvio, né? Aqui quem manda é o dono."],
+      ["N", "Elas trabalham, se reproduzem, e passam o resto do tempo fazendo exatamente o que o dono faz."],
+      ["A", "[embarrassed] Tá. Isso aí eu não ensinei, não."]
+    ]},
+    {"id": "celula", "nome": "UMA ÚNICA CÉLULA", "falas": [
+      ["N", "Nível quatro. Dentro de uma única célula. Este é o núcleo, o cérebro da operação. E estas são as mitocôndrias: as usinas de energia."],
+      ["N", "Numa pessoa normal, elas produzem energia o dia inteiro. No Aranhudo..."],
+      ["A", "[yawns] Ahhh... domingo é sagrado, pô."],
+      ["N", "[dry] Hoje é quarta. Elas estão em greve desde dois mil e dezenove."]
+    ]},
+    {"id": "dna", "nome": "O DNA", "falas": [
+      ["N", "Nível cinco. O DNA. A receita completa de um ser vivo, escrita numa escada em espiral."],
+      ["N", "Cientistas levariam anos para decifrar este código. Nós levamos três segundos. Aqui, o gene da barriga de chopp: dominante. Aqui, o gene da preguiça: dominante. E aqui... o gene do heroísmo."],
+      ["A", "[hopeful] E aí? E aí? Dá o resultado!"],
+      ["N", "[dry] Ainda carregando."],
+      ["A", "[annoyed] Ah, para, né!"]
+    ]},
+    {"id": "atomo", "nome": "UM ÚNICO ÁTOMO", "falas": [
+      ["N", "Nível seis. Um único átomo. Elétrons girando em volta do núcleo a uma velocidade absurda."],
+      ["N", "E se você olhar bem de perto... vai perceber que os elétrons... estão de chinelo."],
+      ["A", "[serious] Chinelo não é calçado, irmão. É estilo de vida."]
+    ]},
+    {"id": "quarks", "nome": "OS QUARKS", "falas": [
+      ["N", "Nível sete. O núcleo do átomo. E dentro dele, as menores partículas que a ciência conhece: os quarks."],
+      ["N", "Os físicos chamam eles de quark up, quark down... e, só no Aranhudo, o quark preguiça, que não vai nem pra cima nem pra baixo."],
+      ["A", "[laughs] Esse aí sou eu na segunda-feira."],
+      ["N", "[serious] Daqui pra frente, ninguém sabe o que existe. Nenhum microscópio chegou tão longe. Prepare-se."]
+    ]},
+    {"id": "universo", "nome": "UM UNIVERSO", "falas": [
+      ["N", "[amazed] Nível oito. Um universo. Um universo inteiro... dentro de um quark."],
+      ["N", "Bilhões de galáxias. E esta aqui, bem no centro, tem um formato muito, muito familiar."],
+      ["A", "[whispers] Mano... é a minha aranha."],
+      ["N", "[dry] Torta, igualzinha."]
+    ]},
+    {"id": "planeta", "nome": "UM PLANETA VERMELHO", "falas": [
+      ["N", "Nível nove. Um pequeno planeta vermelho. Nele, uma cidade. Na cidade, uma rua. E na rua, uma casa com a luz acesa..."],
+      ["A", "[suspicious] Pera aí... eu conheço essa casa."]
+    ]},
+    {"id": "quarto_fim", "nome": "NÍVEL 10", "falas": [
+      ["N", "Nível dez. Um quarto bagunçado. E dentro dele... o Homem-Aranhudo."],
+      ["A", "[shocked] Então... dentro de mim... tem eu?!"],
+      ["N", "E dentro dele, uma caverna. Dentro da caverna, uma meleca. E dentro da meleca..."],
+      ["A", "[panicking] Para, para, para! Minha cabeça vai explodir!"],
+      ["N", "A ciência chama isso de recursão infinita. Ele chama de..."],
+      ["A", "[thinking] ...dor de cabeça."],
+      ["N", "E você, que assistiu até aqui, também faz parte disso. Afinal... quem disse que você não está dentro do nariz de alguém?"],
+      ["A", "[excited] Se inscreve aí, que no próximo eu cutuco mais fundo! [laughs]"]
+    ]}
+  ]
+}
