@@ -45,11 +45,12 @@ def camera_em(keys, f):
 def tremor(shakes, f):
     dx = dy = 0.0
     for f0, amp, dec in shakes:
-        if f0 <= f < f0 + dec:
-            k = amp * (1 - (f - f0) / dec)
-            sinal = 1 if (f - f0) % 2 == 0 else -1
-            dx += k * sinal * 0.6
-            dy += k * -sinal
+        t = f - f0
+        if 0 <= t < dec * 4:
+            # onda senoidal amortecida (mola), em vez de tranco alternado
+            k = amp * math.exp(-t / max(dec, 1)) * 0.8
+            dx += k * 0.6 * math.sin(2 * math.pi * t / 6.0)
+            dy += k * math.sin(2 * math.pi * t / 6.0 + 1.3)
     return dx, dy
 
 
@@ -101,6 +102,10 @@ def main():
     ap.add_argument("--audio", default=None)
     ap.add_argument("--saida", default=None)
     ap.add_argument("--info", action="store_true", help="carimba plano/frame/tempo no canto (revisão)")
+    ap.add_argument("--fusao", type=int, default=5,
+                    help="frames de fusão suave entre poses do mesmo plano (0 = troca seca)")
+    ap.add_argument("--flutuar", type=float, default=1.0,
+                    help="intensidade da câmera flutuando em onda (0 = parada)")
     args = ap.parse_args()
 
     sl = json.loads(Path(args.shotlist).read_text(encoding="utf-8"))
@@ -128,12 +133,24 @@ def main():
                 faltando += not ok
         poses = sorted(plano["poses"], key=lambda p: p["f"])
         for f in range(plano["dur_f"]):
-            atual = poses[0]
+            atual, anterior = poses[0], None
             for p in poses:
                 if p["f"] <= f:
-                    atual = p
+                    anterior, atual = (atual if p is not poses[0] else None), p
             src = cache[atual["id"]]
+            # fusão suave (ease) da pose anterior para a atual
+            if args.fusao > 0 and anterior is not None and anterior["id"] != atual["id"]:
+                k = (f - atual["f"]) / args.fusao
+                if k < 1:
+                    a = 0.5 - 0.5 * math.cos(math.pi * max(k, 0))
+                    src = cv2.addWeighted(cache[anterior["id"]], 1 - a, src, a, 0)
             x, y, z = camera_em(cam["keys"], f)
+            # respiração da câmera: leve flutuação em onda (curvas, nunca tranco)
+            g = plano["inicio_f"] + f
+            fl = args.flutuar
+            x += fl * 0.004 * math.sin(2 * math.pi * g / 96)
+            y += fl * 0.003 * math.sin(2 * math.pi * g / 72 + 0.9)
+            z *= 1 + fl * 0.008 * (1 + math.sin(2 * math.pi * g / 120))
             crop_h = ch / z
             crop_w = crop_h * W / H
             cx = min(max(x * cw, crop_w / 2), cw - crop_w / 2)

@@ -14,6 +14,7 @@ e usando sempre o mesmo antagonista: o **Aranhudo**, uma paródia feia do Homem-
 | `scripts/gerar_roteiro.py` | Preenche o molde com um tema e gera o roteiro, os prompts de imagem, os prompts de vídeo e o shotlist |
 | `scripts/render_animatic.py` | Monta o MP4 1080×1920 com cortes, holds e câmera (pan com ease, zoom, tremor) nos frames exatos, mais a música |
 | `saida/<tema>/` | Saídas já geradas para os 8 temas |
+| `videos/meleca_infinita/` | Vídeo pronto: Aranhudo tirando meleca em loop infinito com zoom, todo gerado por código |
 
 ## Fluxo de produção
 
@@ -51,6 +52,12 @@ O `render_animatic.py` foi testado alimentando-o com os próprios frames do víd
 do banco. O animatic resultante bate com o original com **diferença mediana de 7,4/255 por pixel**: o
 timing dos cortes, holds e câmera do banco é fiel ao vídeo. A diferença maior fica no S02, porque lá o
 banco pede uma imagem panorâmica.
+
+## Movimento: sempre suave
+Regra do time (`banco.json → estilo_movimento`): tudo em curvas e ondas, nunca tranco. O `render_animatic.py` agora faz por padrão:
+- fusão de 5 frames entre poses (`--fusao 0` volta à troca seca);
+- câmera flutuando em onda (`--flutuar 0` desliga);
+- tremor em mola amortecida.
 
 ## Observações
 - **Música:** a original é uma faixa comercial. Use pela biblioteca de sons da plataforma ou troque por outra
