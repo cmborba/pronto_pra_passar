@@ -1,6 +1,6 @@
 # Post do vídeo longo: "Viagem ao centro do Homem-Aranhudo"
 
-**Arquivo:** `viagem_ao_centro_do_aranhudo.mp4` (1920×1080, 24 fps, 6:24) · **Thumbnail:** `thumbnail.png` (1280×720)
+**Arquivo:** `viagem_ao_centro_do_aranhudo.mp4` (1920×1080, 24 fps, 6:24; qualidade máxima, gerado pelo `gerar_viagem.py`, fora do git por passar de 100 MB). No repositório: `viagem_ao_centro_do_aranhudo_leve.mp4` (80 MB) · **Thumbnail:** `thumbnail.png` (1280×720)
 
 ## Título (escolha 1)
 1. `Dei 10 zooms dentro do Homem-Aranhudo (o último nível é ele de novo)` ← recomendado: número + promessa + mistério
