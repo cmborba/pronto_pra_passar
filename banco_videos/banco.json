@@ -1,0 +1,387 @@
+{
+  "versao": "1.0",
+  "fonte": "Análise de 'The Power of Stepping Away' (534 frames, 24 fps). Ver 01_ANALISE_FRAME_A_FRAME.md",
+  "specs": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 24,
+    "duracao_frames": 534,
+    "duracao_s": 22.25,
+    "transicoes": "somente corte seco",
+    "texto_na_tela": false,
+    "animacao": "mistura de 1s e 2s; ~48% dos frames repetidos; holds de leitura de 8 a 18 frames"
+  },
+  "personagem": {
+    "nome": "Aranhudo",
+    "funcao": "ANTAGONISTA (substitui a moça): inicia a reação em cadeia",
+    "prompt_curto_en": "ARANHUDO, an ugly out-of-shape parody superhero in a cheap homemade costume: faded wrinkled red bodysuit, beer belly, skinny noodle arms, crude black spider hand-drawn with marker off-center on the chest with uneven legs and ink drips, saggy red fabric mask with mismatched white eye lenses (left big round, right small droopy), scissor-cut mouth hole showing stubbly chin and crooked gap teeth, gray duct tape patch on the left knee, beige fanny pack, worn blue flip-flops, red glove with the thumb poking through a hole",
+    "mao_en": "a red glove with the thumb poking through a hole (ARANHUDO's hand)",
+    "ancoras": ["barriga de chopp", "aranha torta desenhada à mão", "lentes desiguais", "boca recortada com dentes tortos", "chinelo azul"],
+    "cores": {"roupa": "#D7262E", "roupa_sombra": "#9E1A22", "aranha": "#111111", "lente": "#FFFFFF", "pele": "#F4C1A7", "fita": "#B8B8B8", "pochete": "#C9A47A", "chinelo": "#3D6FD0"},
+    "negativo_en": "official Marvel design, Spider-Man logo, blue suit panels, muscular body, realistic, 3D render, photorealistic, anime, text, watermark, extra fingers"
+  },
+  "estilo": {
+    "prompt_base_en": "2D cartoon meme animation frame, vertical 9:16, thick uniform black outlines, flat colors with soft airbrushed gradient shading, simple rounded shapes, big glossy black oval eyes with white highlights, single-line eyebrows, dark warm brown background gradient (#452D21 to #241A16) with soft vignette, warm orange glow lighting, minimal background detail, no text, no watermark",
+    "contorno": "preto, 9-11 px em close a 1080 px de largura; 3-4 px em plano geral",
+    "sombreamento": "cor chapada + gradiente aerógrafo (luz no topo-esquerda)",
+    "olhos": "ovais pretos com 1-2 brilhos brancos; brilho grande = fofo/emocionado; pupila pequena = horror",
+    "boca_aberta": "preta com língua lilás #8C7BE0",
+    "membros": "rubber hose (sem cotovelo), 4 dedos, pés grandes arredondados, só aparecem quando o personagem ganha o poder"
+  },
+  "paleta": {
+    "fundo_topo": "#452D21",
+    "fundo_base": "#241A16",
+    "sombra_profunda": "#1A0E0A",
+    "superficie": "#775D52",
+    "superficie_luz": "#AA7C5D",
+    "objeto_principal": "#F5707A",
+    "objeto_heroi_contraluz": "#DF3C6F",
+    "corpo_objeto": "#F3BE7F",
+    "ameaca_nucleo": "#FED643",
+    "ameaca_meio": "#FF9B35",
+    "ameaca_borda": "#FA8C44",
+    "glow_fundo": "#9A5B29",
+    "destruido": "#1A0F05",
+    "destruido_brilho": "#FDE947",
+    "lingua": "#8C7BE0",
+    "ferramenta": "#A571C6"
+  },
+  "audio": {
+    "bpm": 75,
+    "frames_por_batida": 19.2,
+    "batidas_s": [0.10, 0.83, 1.63, 2.46, 3.23, 4.00, 4.83, 5.63, 6.46, 7.20, 8.03, 8.83, 9.66, 10.46, 11.26, 12.03, 12.86, 13.63, 14.46, 15.26, 16.06, 16.83, 17.66, 18.46, 19.26, 20.03, 20.86],
+    "letra_original": [
+      {"t": 0.08, "fim": 1.20, "texto": "Light the match", "uso": "abertura com o antagonista; corte após 'match'"},
+      {"t": 1.28, "fim": 2.94, "texto": "to taste the heat", "uso": "1ª ignição em 'taste' (1,75 s), pan em 'heat' (2,33 s)"},
+      {"t": 5.36, "fim": 8.00, "texto": "I've always liked to play with", "uso": "medo coletivo + plano geral"},
+      {"t": 8.00, "fim": 8.74, "texto": "fire", "uso": "CORTE EXATO para o horror do protagonista"},
+      {"t": 8.74, "fim": 13.56, "texto": "[instrumental / drop]", "uso": "ação do herói"},
+      {"t": 13.62, "fim": 15.16, "texto": "Play with fire", "uso": "celebração"},
+      {"t": 18.16, "fim": 20.84, "texto": "I've always liked to play with", "uso": "CORTE EXATO para o idiota copiando o poder"},
+      {"t": 20.84, "fim": 21.56, "texto": "fire", "uso": "a ameaça explode nos outros"}
+    ],
+    "pontos_de_sincronia_obrigatorios": [
+      {"frame": 27, "evento": "1º corte (fim da 1ª frase)"},
+      {"frame": 42, "evento": "1ª explosão (sílaba forte da 2ª palavra)"},
+      {"frame": 192, "evento": "corte para horror (palavra-chave da letra)"},
+      {"frame": 436, "evento": "corte para o idiota (volta do vocal)"},
+      {"frame": 494, "evento": "ameaça reacende (palavra-chave da letra)"}
+    ],
+    "musica_alternativa": "Se não puder usar a faixa original, use uma faixa de trend com: intro vocal curto (0-3 s), respiro (3-5 s), drop em ~8 s, refrão que volta em ~18 s. Ajuste os 5 pontos de sincronia acima nas sílabas fortes."
+  },
+  "camera_biblioteca": {
+    "fixa": "locked-off, sem movimento (15 de 20 planos)",
+    "reenquadre_curto": "~115 px em 4 frames acompanhando um gesto (ease-out)",
+    "pan_ease_rapido": "372 px em 7 frames; velocidade 20-52-73-80-72-53-22 px/frame (ease-in-out em sino)",
+    "pan_ease_lento": "459 px em 19 frames; pico de 36 px/frame (ease-in-out), seguindo a ameaça",
+    "push_in_tensao": "zoom +3,3% linear ao longo do plano inteiro (1,5 s)",
+    "tremor_impacto": "10-24 px, decai em 3-4 frames",
+    "zoom_out_revelacao": "escala 1,6 -> 1,0 em 3 frames (ease-out) revelando alguém em primeiro plano",
+    "mao_seguindo": "deriva suave de 20-60 px seguindo a cabeça do personagem",
+    "dutch": "câmera inclinada 8-12 graus em close de reação",
+    "camera_sistema": "keys = [frame_local, centro_x(0-1), centro_y(0-1), zoom]; zoom 1 = altura do recorte igual à altura da imagem; recorte sempre 9:16"
+  },
+  "regras_de_timing": {
+    "abertura": "27 f: gancho imediato; ação principal (smear) na metade (f12)",
+    "ciclo_close_por_objeto": "idle >= 12 f -> antecipação 2 f -> explosão (on 1s) -> hold 8-12 f -> triste 4 f -> destruído",
+    "intervalo_entre_ignicoes_close": "38 f e depois 34 f (a cadeia acelera ~10%)",
+    "ciclo_plano_geral": "12 f por objeto",
+    "loop_ameaca": "12 f (0,5 s)",
+    "virada_de_expressao": "1 frame seco, depois de >= 24 f da expressão anterior; hold >= 11 f",
+    "ganho_de_poder": "calombo 2-4 f, membro estica 2 f, hold com risquinhos 4-8 f",
+    "celebracao": "3 expressões rápidas de 2 f e 1 hold longo de 12 f",
+    "flash_reacao": "planos de reação podem ter só 6 f",
+    "final": "pose final segurada por 10 f; corte seco, sem fade (favorece o loop)"
+  },
+  "planos": [
+    {
+      "id": "S01", "ato": 1, "frames": [1, 27], "dur_f": 27,
+      "plano": "médio frontal, leve plongée sobre a superfície",
+      "camera": {"tipo": "reenquadre_curto", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.12], [12, 0.5, 0.5, 1.12], [16, 0.445, 0.5, 1.12], [26, 0.445, 0.5, 1.12]]},
+      "acao": "{ANTAGONISTA} atrás de {SUPERFICIE_PT}, com {FORMACAO_PT}. Segura {FERRAMENTA_PT} no ombro, sorriso convencido, e desce até o primeiro {OBJ_PT}.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "{ANTAG} standing behind {SURFACE_EN} with {FORMATION_EN} of {OBJS_EN} in front of him, holding {TOOL_EN} up at shoulder height with pinky raised, smug crooked smile showing the tooth gap, looking at camera, medium shot, slight high angle"},
+        {"f": 12, "id": "b", "desc_en": "same scene, smear frame: ARANHUDO's noodle arm stretched and motion-blurred swinging {TOOL_EN} down toward the {OBJS_EN}"},
+        {"f": 14, "id": "c", "desc_en": "same scene, ARANHUDO leaning over, tongue sticking out in concentration, lenses narrowed, {TOOL_EN} touching the first {OBJ_EN} on the left of the front row, belly touching the table"}
+      ],
+      "expressao": "A01 -> A02",
+      "audio": "1ª frase da música; corte no fim dela"
+    },
+    {
+      "id": "S02", "ato": 1, "frames": [28, 123], "dur_f": 96,
+      "plano": "close na altura das cabeças, superfície no terço inferior; CENÁRIO PANORÂMICO 2160x1920",
+      "camera": {"tipo": "2x pan_ease (rápido + lento)", "canvas": [2160, 1920], "keys": [[0, 0.25, 0.5, 1.0], [29, 0.25, 0.5, 1.0], [35, 0.4222, 0.5, 1.0], [52, 0.4222, 0.5, 1.0], [70, 0.6347, 0.5, 1.0], [95, 0.6347, 0.5, 1.0]]},
+      "acao": "A mão de {ANTAGONISTA} encosta {FERRAMENTA_PT} no {OBJ_PT} A, que é atingido ({ATINGIDO_PT}). A ferramenta ri. A ameaça pula para B e depois para C, e a câmera vai seguindo para a direita.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "close-up of two {OBJS_EN} side by side, A on the left and B on the right edge, both smiling innocently with big glossy eyes, {SURFACE_EN} edge in the lower third, wide panoramic background"},
+        {"f": 3, "id": "b", "desc_en": "same, {HAND_EN} entering from top right holding {TOOL_EN} that has a cute face with wide eyes"},
+        {"f": 13, "id": "c", "desc_en": "same, {OBJ_EN} A recoiling backwards in an arc, eyes squeezed shut, pained grimace, as {TOOL_EN} touches it"},
+        {"f": 15, "id": "d", "desc_en": "same, {OBJ_EN} A {HIT_EN}, screaming; {TOOL_EN} face shocked"},
+        {"f": 19, "id": "e", "desc_en": "same, {TOOL_EN} laughing maniacally with crazy uneven eyes and wide open mouth next to the screaming {OBJ_EN} A"},
+        {"f": 29, "id": "f", "desc_en": "{TOOL_EN} leaving frame top right, revealing {OBJ_EN} B still smiling next to {OBJ_EN} A who is {HIT_EN}"},
+        {"f": 45, "id": "g", "desc_en": "{OBJ_EN} A {DEAD_EN}; {OBJ_EN} B still smiling, unaware"},
+        {"f": 51, "id": "h", "desc_en": "{OBJ_EN} B recoiling in pain, eyes squeezed, as the {THREAT_EN} jumps from A to B"},
+        {"f": 53, "id": "i", "desc_en": "{OBJ_EN} B {HIT_EN}, screaming"},
+        {"f": 57, "id": "j", "desc_en": "camera moved right: {OBJ_EN} C appears on the right, terrified, raised eyebrows, trembling open mouth with tiny teeth, next to screaming B"},
+        {"f": 71, "id": "k", "desc_en": "{OBJ_EN} B sad droopy face, about to die; C terrified"},
+        {"f": 83, "id": "l", "desc_en": "{OBJ_EN} B {DEAD_EN}; C terrified"},
+        {"f": 85, "id": "m", "desc_en": "{OBJ_EN} C recoiling in pain, eyes squeezed"},
+        {"f": 87, "id": "n", "desc_en": "{OBJ_EN} C {HIT_EN}, screaming"}
+      ],
+      "expressao": "E01 -> E02 -> E03 -> E04 (em cadeia); ferramenta E20",
+      "audio": "2ª frase: explosão de A na sílaba forte; pan na última palavra"
+    },
+    {
+      "id": "S03", "ato": 2, "frames": [124, 151], "dur_f": 28,
+      "plano": "médio, contra-plongée leve, multidão amontoada",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "Os {OBJS_PT} que sobraram, amontoados, cada um com uma cara de medo diferente. Luz da ameaça vindo da esquerda.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "crowd of {OBJS_EN} packed in two rows, low angle, each with a different scared expression: gritted teeth, wide eyes, open trembling mouth, side glance, frown; {GLOW_EN} from the left"},
+        {"f": 8, "id": "b", "desc_en": "same crowd, eyes shifted to the left, mouths slightly different"},
+        {"f": 18, "id": "a", "desc_en": "(repete a)"}
+      ],
+      "expressao": "E05 variados",
+      "audio": "respiro da música / começo da 2ª frase"
+    },
+    {
+      "id": "S04", "ato": 2, "frames": [152, 192], "dur_f": 41,
+      "plano": "geral, plongée 3/4 da borda da superfície (plano-mapa)",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "A ameaça anda pela fila da frente, da esquerda para a direita, um {OBJ_PT} a cada 12 frames. Um halo de luz acompanha.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "wide high-angle 3/4 shot of {SURFACE_EN} with {FORMATION_EN} of tiny {OBJS_EN}; the first {OBJ_EN} of the front row on the left is {HIT_EN}, warm glow pool on the table around it"},
+        {"f": 12, "id": "b", "desc_en": "same wide shot, first {OBJ_EN} {DEAD_EN}, second one now {HIT_EN}"},
+        {"f": 24, "id": "c", "desc_en": "same wide shot, two {DEAD_EN}, third one {HIT_EN}"},
+        {"f": 36, "id": "d", "desc_en": "same wide shot, three {DEAD_EN}, fourth one {HIT_EN}"}
+      ],
+      "expressao": "fila de trás E05 fixo",
+      "audio": "fim da 2ª frase"
+    },
+    {
+      "id": "S05", "ato": 2, "frames": [193, 229], "dur_f": 37,
+      "plano": "close frontal do PROTAGONISTA; ameaça em PRIMEIRO PLANO",
+      "camera": {"tipo": "push_in_tensao + tremor_impacto", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0], [36, 0.5, 0.5, 1.033]], "shake": [[23, 24, 4]]},
+      "acao": "O {OBJ_PT} PROTAGONISTA vê a ameaça chegando: horror absoluto. Num frame seco a cara vira determinação.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "close-up of the hero {OBJ_EN} face, horrified: huge eyes with tiny highlights, worried arched eyebrows, huge trapezoid open mouth with lilac tongue; {THREAT_EN} in the foreground licking across the frame from bottom left"},
+        {"f": 12, "id": "b", "desc_en": "same horrified close-up, foreground {THREAT_EN} shape changed (loop frame 2)"},
+        {"f": 26, "id": "c", "desc_en": "same close-up, the {THREAT_EN} passed, a few embers floating, expression now DETERMINED: V-shaped eyebrows, half-lidded eyes, small closed frown"}
+      ],
+      "expressao": "E06 (26 f, inclui 2 f de transição) -> E07 (hold 11 f)",
+      "audio": "CORTE EXATO na palavra-chave (8,00 s)"
+    },
+    {
+      "id": "S06", "ato": 3, "frames": [230, 243], "dur_f": 14,
+      "plano": "médio lateral do corpo do protagonista, fundo vazio",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "PODER: {PODER_PT}. Primeiro um calombo, depois o braço estica e a mão abre com risquinhos de vibração.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "side view of the hero {OBJ_EN} body on the left edge, head cropped at top, empty dark background"},
+        {"f": 2, "id": "b", "desc_en": "same, a small bump growing on the side of the body"},
+        {"f": 5, "id": "c", "desc_en": "same, a long rubber-hose arm stretched horizontally to the right with an open palm"},
+        {"f": 9, "id": "d", "desc_en": "same, open hand tilted, three small vibration tick marks above the hand"}
+      ],
+      "expressao": "—",
+      "audio": "instrumental (drop)"
+    },
+    {
+      "id": "S07", "ato": 3, "frames": [244, 278], "dur_f": 35,
+      "plano": "médio frontal na altura dos objetos",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "O protagonista, já com braços e pernas, empurra o vizinho da direita. A ameaça pega o vizinho da esquerda. Pânico, raiva e impulso: {FUGA_PT}.",
+      "poses": [
+        {"f": 1, "id": "a", "desc_en": "hero {OBJ_EN} with rubber-hose arms and legs standing between two normal {OBJS_EN}, pushing the right one's face with his hand, mouth open talking"},
+        {"f": 11, "id": "b", "desc_en": "same, the left neighbor starts being hit by the {THREAT_EN}, hero recoils with flat annoyed face"},
+        {"f": 13, "id": "c", "desc_en": "same, left neighbor {HIT_EN} screaming; hero panicking, eyebrows up, small open mouth, arms spread with fingers wide"},
+        {"f": 25, "id": "d", "desc_en": "hero arching backwards in a C shape, eyes squeezed (anticipation)"},
+        {"f": 27, "id": "e", "desc_en": "hero crouching with fists, angry gritted teeth"},
+        {"f": 31, "id": "f", "desc_en": "hero leaping forward toward camera, stretched, huge angry face, speed lines and dust at his feet"},
+        {"f": 33, "id": "g", "desc_en": "hero running toward camera, legs kicking, very close"}
+      ],
+      "expressao": "E08 -> E09",
+      "audio": "instrumental"
+    },
+    {
+      "id": "S08", "ato": 3, "frames": [279, 296], "dur_f": 18,
+      "plano": "médio de área vazia da superfície",
+      "camera": {"tipo": "tremor_impacto", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]], "shake": [[4, 10, 4]]},
+      "acao": "O protagonista aterrissa longe da fila, levanta e olha para trás.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "smear frame: stretched legs and body of the hero {OBJ_EN} entering from top left over an empty part of {SURFACE_EN}"},
+        {"f": 4, "id": "b", "desc_en": "hero {OBJ_EN} landing in a crouch, head down, eyes squeezed, arms up, knees bent (squash)"},
+        {"f": 10, "id": "c", "desc_en": "hero standing up, looking right with open mouth, relieved"},
+        {"f": 14, "id": "d", "desc_en": "hero turning head back toward camera with angry grimace"},
+        {"f": 16, "id": "e", "desc_en": "hero standing, neutral surprised 'oh?' face"}
+      ],
+      "expressao": "E09 -> E10",
+      "audio": "instrumental"
+    },
+    {
+      "id": "S09", "ato": 3, "frames": [297, 313], "dur_f": 17,
+      "plano": "geral plongée com a superfície na diagonal (plano-mapa)",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "Resultado: destruídos à esquerda, o último ainda sendo atingido no BURACO e o protagonista fora da fila. O resto está salvo.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "wide high-angle shot, {SURFACE_EN} as a diagonal from top left to bottom right, two long rows of tiny {OBJS_EN}; bottom left several {DEAD_EN}; at a GAP in the front row the last one is still {HIT_EN}; the tiny hero {OBJ_EN} with arms and legs stands just outside the row below the gap; the rest of the row on the right is intact"}
+      ],
+      "expressao": "—",
+      "audio": "fim do instrumental"
+    },
+    {
+      "id": "S10", "ato": 3, "frames": [314, 337], "dur_f": 24,
+      "plano": "médio, herói em perfil 3/4 de costas, em contraluz (magenta escuro)",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "Herói em silhueta olhando os salvos comemorarem; à esquerda os destruídos soltando fumaça.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "medium shot, the hero {OBJ_EN} big in the center seen 3/4 from behind, backlit in dark magenta, looking right; left background: destroyed {OBJS_EN} with xx eyes and wavy smoke; right background: surviving {OBJS_EN} cheering with big smiles"},
+        {"f": 9, "id": "b", "desc_en": "same, hero turned more into profile, eye looking right"}
+      ],
+      "expressao": "neutro heroico",
+      "audio": "3ª frase começa"
+    },
+    {
+      "id": "S11", "ato": 3, "frames": [338, 355], "dur_f": 18,
+      "plano": "close 'por cima do ombro': cabeça do herói cortada à esquerda",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "Os salvos vibram e comemoram olhando para o herói.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "over-the-shoulder: huge profile of the hero {OBJ_EN} head cropped on the left, four small surviving {OBJS_EN} on the right cheering, mouths open, grins"},
+        {"f": 2, "id": "b", "desc_en": "same, cheering {OBJS_EN} bounced, mouths changed (loop frame 2)"}
+      ],
+      "expressao": "salvos: alegria",
+      "audio": "refrão curto"
+    },
+    {
+      "id": "S12", "ato": 3, "frames": [356, 379], "dur_f": 24,
+      "plano": "close frontal centralizado",
+      "camera": {"tipo": "squash leve", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0], [6, 0.5, 0.5, 0.97], [10, 0.5, 0.5, 1.01], [23, 0.5, 0.5, 1.0]]},
+      "acao": "Herói: surpresa, convencido, orgulho e emoção (aww).",
+      "poses": [
+        {"f": 1, "id": "a", "desc_en": "front close-up of the hero {OBJ_EN}, surprised: glossy eyes with two highlights, small round 'o' mouth"},
+        {"f": 7, "id": "b", "desc_en": "same, smug: half-lidded eyes, tiny mouth"},
+        {"f": 9, "id": "c", "desc_en": "same, proud: eyes closed in happy arcs, small smile"},
+        {"f": 11, "id": "d", "desc_en": "same, touched: big teary glossy eyes, sad-happy eyebrows, warm smile"}
+      ],
+      "expressao": "E10 -> E11 -> E12 -> E13",
+      "audio": "fim do refrão"
+    },
+    {
+      "id": "S13", "ato": 4, "frames": [380, 393], "dur_f": 14,
+      "plano": "geral (repete o plano-mapa S09)",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "No mapa, um {OBJ_PT} da fila de trás (o IDIOTA) se contorce e solta um '!' amarelo.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "(same wide map shot as S09)"},
+        {"f": 5, "id": "b", "desc_en": "same wide map shot, one {OBJ_EN} in the back row wiggling, bent sideways"},
+        {"f": 9, "id": "c", "desc_en": "same, that {OBJ_EN} has three small yellow exclamation tick marks around its head"}
+      ],
+      "expressao": "—",
+      "audio": "silêncio vocal (tensão cômica)"
+    },
+    {
+      "id": "S14", "ato": 4, "frames": [394, 417], "dur_f": 24,
+      "plano": "médio da fila de trás em diagonal",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "O IDIOTA se inclina sorrateiro, depois estica empolgado: teve uma ideia.",
+      "poses": [
+        {"f": 3, "id": "a", "desc_en": "medium shot of a diagonal row of {OBJS_EN}; one of them (the idiot) bends sideways sneakily with a mischievous toothy grin"},
+        {"f": 9, "id": "b", "desc_en": "same, the idiot stretches straight up, excited, open mouth, three yellow 'idea' strokes around its head; neighbors look suspicious"},
+        {"f": 15, "id": "c", "desc_en": "same as b, slight variation (strokes flicker)"}
+      ],
+      "expressao": "E14 -> E15",
+      "audio": "silêncio vocal"
+    },
+    {
+      "id": "S15", "ato": 4, "frames": [418, 423], "dur_f": 6,
+      "plano": "close de 2-3 cabeças (flash)",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "Vizinho desconfiado olha de lado.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "close-up of 2-3 {OBJS_EN} heads, one giving a suspicious side-eye with lowered eyebrow and crooked mouth"}
+      ],
+      "expressao": "E16",
+      "audio": "—"
+    },
+    {
+      "id": "S16", "ato": 4, "frames": [424, 436], "dur_f": 13,
+      "plano": "close inclinado (dutch) de 3 cabeças",
+      "camera": {"tipo": "dutch + deriva", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.05], [12, 0.5, 0.473, 1.05]]},
+      "acao": "Vizinhos preocupados olhando o idiota.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "tilted dutch-angle close-up of three {OBJS_EN} heads, worried, one with an open 'huh?' mouth with lilac tongue, all looking toward the idiot"}
+      ],
+      "expressao": "E05",
+      "audio": "—"
+    },
+    {
+      "id": "S17", "ato": 4, "frames": [437, 449], "dur_f": 13,
+      "plano": "ESPELHO EXATO de S06 (mesmo enquadramento e timing)",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "O IDIOTA copia o poder: calombo, punho, mão aberta e risquinhos.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "side view of the idiot {OBJ_EN} body on the left edge, head cropped at top showing an open mouth, empty dark background"},
+        {"f": 2, "id": "b", "desc_en": "same, a bump growing on the side of the body"},
+        {"f": 4, "id": "c", "desc_en": "same, rubber-hose arm stretched with a closed fist"},
+        {"f": 6, "id": "d", "desc_en": "same, arm stretched with open palm"},
+        {"f": 10, "id": "e", "desc_en": "same, open palm with vibration tick marks"}
+      ],
+      "expressao": "—",
+      "audio": "CORTE EXATO na volta do vocal (18,17 s)"
+    },
+    {
+      "id": "S18", "ato": 4, "frames": [450, 470], "dur_f": 21,
+      "plano": "geral (plano-mapa pela 3ª vez)",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "O idiota desce da fila de trás e anda até o {OBJ_PT} ainda atingido no buraco.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "(same wide map shot), the tiny idiot {OBJ_EN} with arms and legs climbing out of the back row"},
+        {"f": 6, "id": "b", "desc_en": "same, idiot walking down across the table"},
+        {"f": 12, "id": "c", "desc_en": "same, idiot near the gap"},
+        {"f": 15, "id": "d", "desc_en": "same, idiot standing right next to the one still {HIT_EN} at the gap"}
+      ],
+      "expressao": "—",
+      "audio": "vocal"
+    },
+    {
+      "id": "S19", "ato": 4, "frames": [471, 512], "dur_f": 42,
+      "plano": "médio -> zoom-out rápido -> geral com o herói em primeiro plano",
+      "camera": {"tipo": "zoom_out_revelacao", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0], [15, 0.6, 0.55, 1.6], [18, 0.5, 0.5, 1.0], [41, 0.5, 0.5, 1.0]]},
+      "acao": "O idiota pula de alegria, agarra a fonte da ameaça, sorri maligno, e o zoom-out revela o herói gritando enquanto o idiota {IDIOTA_PT} (com joinha).",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "the idiot {OBJ_EN} jumping for joy, fist up, legs bent in the air, next to the one still {HIT_EN} (xx eyes); a neighbor on the right screaming"},
+        {"f": 3, "id": "b", "desc_en": "the idiot grabbing the source of the {THREAT_EN}"},
+        {"f": 5, "id": "c", "desc_en": "closer: idiot crouching with spring-coiled legs, eyes closed in an evil happy '^^' grin with teeth; panicking neighbor behind"},
+        {"f": 15, "id": "d", "desc_en": "WIDE: the hero {OBJ_EN} huge in the left foreground in profile screaming with a giant lilac mouth; in the middle the idiot {IDIOT_EN}, giving a thumbs up"},
+        {"f": 26, "id": "e", "desc_en": "same wide, the neighbors now {HIT_EN} (one with a toothy grin, one sad), a wall of {THREAT_EN}, background glowing orange"}
+      ],
+      "expressao": "E17 + E18",
+      "audio": "ameaça explode na palavra-chave (20,84 s)"
+    },
+    {
+      "id": "S20", "ato": 4, "frames": [513, 534], "dur_f": 22,
+      "plano": "close 3/4 levemente de baixo, glow laranja no canto superior esquerdo",
+      "camera": {"tipo": "mao_seguindo", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.05], [6, 0.52, 0.49, 1.05], [11, 0.47, 0.53, 1.05], [21, 0.47, 0.53, 1.05]]},
+      "acao": "Herói: raiva contida, fúria e FACEPALM. Corte seco.",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "3/4 close-up of the hero {OBJ_EN} slightly from below, body leaning, contained anger: furrowed eyes, gritted rectangular teeth; orange glow top-left background"},
+        {"f": 6, "id": "b", "desc_en": "same, eyes wide with rage, bigger teeth, hand rising into frame"},
+        {"f": 10, "id": "c", "desc_en": "same, head tilting, squinting"},
+        {"f": 12, "id": "d", "desc_en": "same, FACEPALM: hand covering the face, eyes shut, teeth gritted"}
+      ],
+      "expressao": "E09 -> E19",
+      "audio": "fim; sem fade"
+    },
+    {
+      "id": "S21_OPCIONAL", "ato": 5, "frames": [535, 546], "dur_f": 12,
+      "plano": "pós-créditos: assinatura da série",
+      "camera": {"tipo": "fixa", "canvas": [1080, 1920], "keys": [[0, 0.5, 0.5, 1.0]]},
+      "acao": "{ANTAGONISTA} aparece no canto fazendo joinha + piscadinha (bordão da série).",
+      "poses": [
+        {"f": 0, "id": "a", "desc_en": "{ANTAG} popping in from the bottom right corner, winking with the small lens closed, thumbs up with the thumb poking through the glove hole, crooked grin"}
+      ],
+      "expressao": "A06",
+      "audio": "opcional; remova este plano se quiser o loop perfeito"
+    }
+  ]
+}

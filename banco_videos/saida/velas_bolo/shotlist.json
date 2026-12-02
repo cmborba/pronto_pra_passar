@@ -1,0 +1,1072 @@
+{
+ "tema": "velas_bolo",
+ "fps": 24,
+ "largura": 1080,
+ "altura": 1920,
+ "planos": [
+  {
+   "id": "S01",
+   "inicio_f": 0,
+   "dur_f": 27,
+   "camera": {
+    "tipo": "reenquadre_curto",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.12
+     ],
+     [
+      12,
+      0.5,
+      0.5,
+      1.12
+     ],
+     [
+      16,
+      0.445,
+      0.5,
+      1.12
+     ],
+     [
+      26,
+      0.445,
+      0.5,
+      1.12
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S01_a.png",
+     "desc": "ARANHUDO, an ugly out-of-shape parody superhero in a cheap homemade costume: faded wrinkled red bodysuit, beer belly, skinny noodle arms, crude black spider hand-drawn with marker off-center on the chest with uneven legs and ink drips, saggy red fabric mask with mismatched white eye lenses (left big round, right small droopy), scissor-cut mouth hole showing stubbly chin and crooked gap teeth, gray duct tape patch on the left knee, beige fanny pack, worn blue flip-flops, red glove with the thumb poking through a hole standing behind a giant frosted birthday cake with a ring of striped anthropomorphic birthday candles standing on top of the cake of birthday candles in front of him, holding a purple lighter with a cute face up at shoulder height with pinky raised, smug crooked smile showing the tooth gap, looking at camera, medium shot, slight high angle"
+    },
+    {
+     "f": 12,
+     "id": "b",
+     "arquivo": "S01_b.png",
+     "desc": "same scene, smear frame: ARANHUDO's noodle arm stretched and motion-blurred swinging a purple lighter with a cute face down toward the birthday candles"
+    },
+    {
+     "f": 14,
+     "id": "c",
+     "arquivo": "S01_c.png",
+     "desc": "same scene, ARANHUDO leaning over, tongue sticking out in concentration, lenses narrowed, a purple lighter with a cute face touching the first birthday candle on the left of the front row, belly touching the table"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "inicio_f": 27,
+   "dur_f": 96,
+   "camera": {
+    "tipo": "2x pan_ease (rápido + lento)",
+    "canvas": [
+     2160,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.25,
+      0.5,
+      1.0
+     ],
+     [
+      29,
+      0.25,
+      0.5,
+      1.0
+     ],
+     [
+      35,
+      0.4222,
+      0.5,
+      1.0
+     ],
+     [
+      52,
+      0.4222,
+      0.5,
+      1.0
+     ],
+     [
+      70,
+      0.6347,
+      0.5,
+      1.0
+     ],
+     [
+      95,
+      0.6347,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S02_a.png",
+     "desc": "close-up of two birthday candles side by side, A on the left and B on the right edge, both smiling innocently with big glossy eyes, a giant frosted birthday cake edge in the lower third, wide panoramic background"
+    },
+    {
+     "f": 3,
+     "id": "b",
+     "arquivo": "S02_b.png",
+     "desc": "same, a red glove with the thumb poking through a hole (ARANHUDO's hand) entering from top right holding a purple lighter with a cute face that has a cute face with wide eyes"
+    },
+    {
+     "f": 13,
+     "id": "c",
+     "arquivo": "S02_c.png",
+     "desc": "same, birthday candle A recoiling backwards in an arc, eyes squeezed shut, pained grimace, as a purple lighter with a cute face touches it"
+    },
+    {
+     "f": 15,
+     "id": "d",
+     "arquivo": "S02_d.png",
+     "desc": "same, birthday candle A its wick catching fire, wax melting down its scared face, screaming; a purple lighter with a cute face face shocked"
+    },
+    {
+     "f": 19,
+     "id": "e",
+     "arquivo": "S02_e.png",
+     "desc": "same, a purple lighter with a cute face laughing maniacally with crazy uneven eyes and wide open mouth next to the screaming birthday candle A"
+    },
+    {
+     "f": 29,
+     "id": "f",
+     "arquivo": "S02_f.png",
+     "desc": "a purple lighter with a cute face leaving frame top right, revealing birthday candle B still smiling next to birthday candle A who is its wick catching fire, wax melting down its scared face"
+    },
+    {
+     "f": 45,
+     "id": "g",
+     "arquivo": "S02_g.png",
+     "desc": "birthday candle A melted into a puddle of wax with xx eyes and a thin smoke trail; birthday candle B still smiling, unaware"
+    },
+    {
+     "f": 51,
+     "id": "h",
+     "arquivo": "S02_h.png",
+     "desc": "birthday candle B recoiling in pain, eyes squeezed, as the flame jumps from A to B"
+    },
+    {
+     "f": 53,
+     "id": "i",
+     "arquivo": "S02_i.png",
+     "desc": "birthday candle B its wick catching fire, wax melting down its scared face, screaming"
+    },
+    {
+     "f": 57,
+     "id": "j",
+     "arquivo": "S02_j.png",
+     "desc": "camera moved right: birthday candle C appears on the right, terrified, raised eyebrows, trembling open mouth with tiny teeth, next to screaming B"
+    },
+    {
+     "f": 71,
+     "id": "k",
+     "arquivo": "S02_k.png",
+     "desc": "birthday candle B sad droopy face, about to die; C terrified"
+    },
+    {
+     "f": 83,
+     "id": "l",
+     "arquivo": "S02_l.png",
+     "desc": "birthday candle B melted into a puddle of wax with xx eyes and a thin smoke trail; C terrified"
+    },
+    {
+     "f": 85,
+     "id": "m",
+     "arquivo": "S02_m.png",
+     "desc": "birthday candle C recoiling in pain, eyes squeezed"
+    },
+    {
+     "f": 87,
+     "id": "n",
+     "arquivo": "S02_n.png",
+     "desc": "birthday candle C its wick catching fire, wax melting down its scared face, screaming"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "inicio_f": 123,
+   "dur_f": 28,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S03_a.png",
+     "desc": "crowd of birthday candles packed in two rows, low angle, each with a different scared expression: gritted teeth, wide eyes, open trembling mouth, side glance, frown; warm candlelight glow from the left"
+    },
+    {
+     "f": 8,
+     "id": "b",
+     "arquivo": "S03_b.png",
+     "desc": "same crowd, eyes shifted to the left, mouths slightly different"
+    },
+    {
+     "f": 18,
+     "id": "a",
+     "arquivo": "S03_a.png",
+     "desc": "(repete a)"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "inicio_f": 151,
+   "dur_f": 41,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S04_a.png",
+     "desc": "wide high-angle 3/4 shot of a giant frosted birthday cake with a ring of striped anthropomorphic birthday candles standing on top of the cake of tiny birthday candles; the first birthday candle of the front row on the left is its wick catching fire, wax melting down its scared face, warm glow pool on the table around it"
+    },
+    {
+     "f": 12,
+     "id": "b",
+     "arquivo": "S04_b.png",
+     "desc": "same wide shot, first birthday candle melted into a puddle of wax with xx eyes and a thin smoke trail, second one now its wick catching fire, wax melting down its scared face"
+    },
+    {
+     "f": 24,
+     "id": "c",
+     "arquivo": "S04_c.png",
+     "desc": "same wide shot, two melted into a puddle of wax with xx eyes and a thin smoke trail, third one its wick catching fire, wax melting down its scared face"
+    },
+    {
+     "f": 36,
+     "id": "d",
+     "arquivo": "S04_d.png",
+     "desc": "same wide shot, three melted into a puddle of wax with xx eyes and a thin smoke trail, fourth one its wick catching fire, wax melting down its scared face"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "inicio_f": 192,
+   "dur_f": 37,
+   "camera": {
+    "tipo": "push_in_tensao + tremor_impacto",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ],
+     [
+      36,
+      0.5,
+      0.5,
+      1.033
+     ]
+    ],
+    "shake": [
+     [
+      23,
+      24,
+      4
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S05_a.png",
+     "desc": "close-up of the hero birthday candle face, horrified: huge eyes with tiny highlights, worried arched eyebrows, huge trapezoid open mouth with lilac tongue; flame in the foreground licking across the frame from bottom left"
+    },
+    {
+     "f": 12,
+     "id": "b",
+     "arquivo": "S05_b.png",
+     "desc": "same horrified close-up, foreground flame shape changed (loop frame 2)"
+    },
+    {
+     "f": 26,
+     "id": "c",
+     "arquivo": "S05_c.png",
+     "desc": "same close-up, the flame passed, a few embers floating, expression now DETERMINED: V-shaped eyebrows, half-lidded eyes, small closed frown"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "inicio_f": 229,
+   "dur_f": 14,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S06_a.png",
+     "desc": "side view of the hero birthday candle body on the left edge, head cropped at top, empty dark background"
+    },
+    {
+     "f": 2,
+     "id": "b",
+     "arquivo": "S06_b.png",
+     "desc": "same, a small bump growing on the side of the body"
+    },
+    {
+     "f": 5,
+     "id": "c",
+     "arquivo": "S06_c.png",
+     "desc": "same, a long rubber-hose arm stretched horizontally to the right with an open palm"
+    },
+    {
+     "f": 9,
+     "id": "d",
+     "arquivo": "S06_d.png",
+     "desc": "same, open hand tilted, three small vibration tick marks above the hand"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "inicio_f": 243,
+   "dur_f": 35,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 1,
+     "id": "a",
+     "arquivo": "S07_a.png",
+     "desc": "hero birthday candle with rubber-hose arms and legs standing between two normal birthday candles, pushing the right one's face with his hand, mouth open talking"
+    },
+    {
+     "f": 11,
+     "id": "b",
+     "arquivo": "S07_b.png",
+     "desc": "same, the left neighbor starts being hit by the flame, hero recoils with flat annoyed face"
+    },
+    {
+     "f": 13,
+     "id": "c",
+     "arquivo": "S07_c.png",
+     "desc": "same, left neighbor its wick catching fire, wax melting down its scared face screaming; hero panicking, eyebrows up, small open mouth, arms spread with fingers wide"
+    },
+    {
+     "f": 25,
+     "id": "d",
+     "arquivo": "S07_d.png",
+     "desc": "hero arching backwards in a C shape, eyes squeezed (anticipation)"
+    },
+    {
+     "f": 27,
+     "id": "e",
+     "arquivo": "S07_e.png",
+     "desc": "hero crouching with fists, angry gritted teeth"
+    },
+    {
+     "f": 31,
+     "id": "f",
+     "arquivo": "S07_f.png",
+     "desc": "hero leaping forward toward camera, stretched, huge angry face, speed lines and dust at his feet"
+    },
+    {
+     "f": 33,
+     "id": "g",
+     "arquivo": "S07_g.png",
+     "desc": "hero running toward camera, legs kicking, very close"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "inicio_f": 278,
+   "dur_f": 18,
+   "camera": {
+    "tipo": "tremor_impacto",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ],
+    "shake": [
+     [
+      4,
+      10,
+      4
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S08_a.png",
+     "desc": "smear frame: stretched legs and body of the hero birthday candle entering from top left over an empty part of a giant frosted birthday cake"
+    },
+    {
+     "f": 4,
+     "id": "b",
+     "arquivo": "S08_b.png",
+     "desc": "hero birthday candle landing in a crouch, head down, eyes squeezed, arms up, knees bent (squash)"
+    },
+    {
+     "f": 10,
+     "id": "c",
+     "arquivo": "S08_c.png",
+     "desc": "hero standing up, looking right with open mouth, relieved"
+    },
+    {
+     "f": 14,
+     "id": "d",
+     "arquivo": "S08_d.png",
+     "desc": "hero turning head back toward camera with angry grimace"
+    },
+    {
+     "f": 16,
+     "id": "e",
+     "arquivo": "S08_e.png",
+     "desc": "hero standing, neutral surprised 'oh?' face"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "inicio_f": 296,
+   "dur_f": 17,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S09_a.png",
+     "desc": "wide high-angle shot, a giant frosted birthday cake as a diagonal from top left to bottom right, two long rows of tiny birthday candles; bottom left several melted into a puddle of wax with xx eyes and a thin smoke trail; at a GAP in the front row the last one is still its wick catching fire, wax melting down its scared face; the tiny hero birthday candle with arms and legs stands just outside the row below the gap; the rest of the row on the right is intact"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "inicio_f": 313,
+   "dur_f": 24,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S10_a.png",
+     "desc": "medium shot, the hero birthday candle big in the center seen 3/4 from behind, backlit in dark magenta, looking right; left background: destroyed birthday candles with xx eyes and wavy smoke; right background: surviving birthday candles cheering with big smiles"
+    },
+    {
+     "f": 9,
+     "id": "b",
+     "arquivo": "S10_b.png",
+     "desc": "same, hero turned more into profile, eye looking right"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "inicio_f": 337,
+   "dur_f": 18,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S11_a.png",
+     "desc": "over-the-shoulder: huge profile of the hero birthday candle head cropped on the left, four small surviving birthday candles on the right cheering, mouths open, grins"
+    },
+    {
+     "f": 2,
+     "id": "b",
+     "arquivo": "S11_b.png",
+     "desc": "same, cheering birthday candles bounced, mouths changed (loop frame 2)"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "inicio_f": 355,
+   "dur_f": 24,
+   "camera": {
+    "tipo": "squash leve",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ],
+     [
+      6,
+      0.5,
+      0.5,
+      0.97
+     ],
+     [
+      10,
+      0.5,
+      0.5,
+      1.01
+     ],
+     [
+      23,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 1,
+     "id": "a",
+     "arquivo": "S12_a.png",
+     "desc": "front close-up of the hero birthday candle, surprised: glossy eyes with two highlights, small round 'o' mouth"
+    },
+    {
+     "f": 7,
+     "id": "b",
+     "arquivo": "S12_b.png",
+     "desc": "same, smug: half-lidded eyes, tiny mouth"
+    },
+    {
+     "f": 9,
+     "id": "c",
+     "arquivo": "S12_c.png",
+     "desc": "same, proud: eyes closed in happy arcs, small smile"
+    },
+    {
+     "f": 11,
+     "id": "d",
+     "arquivo": "S12_d.png",
+     "desc": "same, touched: big teary glossy eyes, sad-happy eyebrows, warm smile"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "inicio_f": 379,
+   "dur_f": 14,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S13_a.png",
+     "desc": "(same wide map shot as S09)"
+    },
+    {
+     "f": 5,
+     "id": "b",
+     "arquivo": "S13_b.png",
+     "desc": "same wide map shot, one birthday candle in the back row wiggling, bent sideways"
+    },
+    {
+     "f": 9,
+     "id": "c",
+     "arquivo": "S13_c.png",
+     "desc": "same, that birthday candle has three small yellow exclamation tick marks around its head"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "inicio_f": 393,
+   "dur_f": 24,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 3,
+     "id": "a",
+     "arquivo": "S14_a.png",
+     "desc": "medium shot of a diagonal row of birthday candles; one of them (the idiot) bends sideways sneakily with a mischievous toothy grin"
+    },
+    {
+     "f": 9,
+     "id": "b",
+     "arquivo": "S14_b.png",
+     "desc": "same, the idiot stretches straight up, excited, open mouth, three yellow 'idea' strokes around its head; neighbors look suspicious"
+    },
+    {
+     "f": 15,
+     "id": "c",
+     "arquivo": "S14_c.png",
+     "desc": "same as b, slight variation (strokes flicker)"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "inicio_f": 417,
+   "dur_f": 6,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S15_a.png",
+     "desc": "close-up of 2-3 birthday candles heads, one giving a suspicious side-eye with lowered eyebrow and crooked mouth"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "inicio_f": 423,
+   "dur_f": 13,
+   "camera": {
+    "tipo": "dutch + deriva",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.05
+     ],
+     [
+      12,
+      0.5,
+      0.473,
+      1.05
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S16_a.png",
+     "desc": "tilted dutch-angle close-up of three birthday candles heads, worried, one with an open 'huh?' mouth with lilac tongue, all looking toward the idiot"
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "inicio_f": 436,
+   "dur_f": 13,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S17_a.png",
+     "desc": "side view of the idiot birthday candle body on the left edge, head cropped at top showing an open mouth, empty dark background"
+    },
+    {
+     "f": 2,
+     "id": "b",
+     "arquivo": "S17_b.png",
+     "desc": "same, a bump growing on the side of the body"
+    },
+    {
+     "f": 4,
+     "id": "c",
+     "arquivo": "S17_c.png",
+     "desc": "same, rubber-hose arm stretched with a closed fist"
+    },
+    {
+     "f": 6,
+     "id": "d",
+     "arquivo": "S17_d.png",
+     "desc": "same, arm stretched with open palm"
+    },
+    {
+     "f": 10,
+     "id": "e",
+     "arquivo": "S17_e.png",
+     "desc": "same, open palm with vibration tick marks"
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "inicio_f": 449,
+   "dur_f": 21,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S18_a.png",
+     "desc": "(same wide map shot), the tiny idiot birthday candle with arms and legs climbing out of the back row"
+    },
+    {
+     "f": 6,
+     "id": "b",
+     "arquivo": "S18_b.png",
+     "desc": "same, idiot walking down across the table"
+    },
+    {
+     "f": 12,
+     "id": "c",
+     "arquivo": "S18_c.png",
+     "desc": "same, idiot near the gap"
+    },
+    {
+     "f": 15,
+     "id": "d",
+     "arquivo": "S18_d.png",
+     "desc": "same, idiot standing right next to the one still its wick catching fire, wax melting down its scared face at the gap"
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "inicio_f": 470,
+   "dur_f": 42,
+   "camera": {
+    "tipo": "zoom_out_revelacao",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ],
+     [
+      15,
+      0.6,
+      0.55,
+      1.6
+     ],
+     [
+      18,
+      0.5,
+      0.5,
+      1.0
+     ],
+     [
+      41,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S19_a.png",
+     "desc": "the idiot birthday candle jumping for joy, fist up, legs bent in the air, next to the one still its wick catching fire, wax melting down its scared face (xx eyes); a neighbor on the right screaming"
+    },
+    {
+     "f": 3,
+     "id": "b",
+     "arquivo": "S19_b.png",
+     "desc": "the idiot grabbing the source of the flame"
+    },
+    {
+     "f": 5,
+     "id": "c",
+     "arquivo": "S19_c.png",
+     "desc": "closer: idiot crouching with spring-coiled legs, eyes closed in an evil happy '^^' grin with teeth; panicking neighbor behind"
+    },
+    {
+     "f": 15,
+     "id": "d",
+     "arquivo": "S19_d.png",
+     "desc": "WIDE: the hero birthday candle huge in the left foreground in profile screaming with a giant lilac mouth; in the middle the idiot holding a lit candle like a torch against the other candles, giving a thumbs up"
+    },
+    {
+     "f": 26,
+     "id": "e",
+     "arquivo": "S19_e.png",
+     "desc": "same wide, the neighbors now its wick catching fire, wax melting down its scared face (one with a toothy grin, one sad), a wall of flame, background glowing orange"
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "inicio_f": 512,
+   "dur_f": 22,
+   "camera": {
+    "tipo": "mao_seguindo",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.05
+     ],
+     [
+      6,
+      0.52,
+      0.49,
+      1.05
+     ],
+     [
+      11,
+      0.47,
+      0.53,
+      1.05
+     ],
+     [
+      21,
+      0.47,
+      0.53,
+      1.05
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S20_a.png",
+     "desc": "3/4 close-up of the hero birthday candle slightly from below, body leaning, contained anger: furrowed eyes, gritted rectangular teeth; orange glow top-left background"
+    },
+    {
+     "f": 6,
+     "id": "b",
+     "arquivo": "S20_b.png",
+     "desc": "same, eyes wide with rage, bigger teeth, hand rising into frame"
+    },
+    {
+     "f": 10,
+     "id": "c",
+     "arquivo": "S20_c.png",
+     "desc": "same, head tilting, squinting"
+    },
+    {
+     "f": 12,
+     "id": "d",
+     "arquivo": "S20_d.png",
+     "desc": "same, FACEPALM: hand covering the face, eyes shut, teeth gritted"
+    }
+   ]
+  },
+  {
+   "id": "S21_OPCIONAL",
+   "inicio_f": 534,
+   "dur_f": 12,
+   "camera": {
+    "tipo": "fixa",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "keys": [
+     [
+      0,
+      0.5,
+      0.5,
+      1.0
+     ]
+    ]
+   },
+   "poses": [
+    {
+     "f": 0,
+     "id": "a",
+     "arquivo": "S21_OPCIONAL_a.png",
+     "desc": "ARANHUDO, an ugly out-of-shape parody superhero in a cheap homemade costume: faded wrinkled red bodysuit, beer belly, skinny noodle arms, crude black spider hand-drawn with marker off-center on the chest with uneven legs and ink drips, saggy red fabric mask with mismatched white eye lenses (left big round, right small droopy), scissor-cut mouth hole showing stubbly chin and crooked gap teeth, gray duct tape patch on the left knee, beige fanny pack, worn blue flip-flops, red glove with the thumb poking through a hole popping in from the bottom right corner, winking with the small lens closed, thumbs up with the thumb poking through the glove hole, crooked grin"
+    }
+   ]
+  }
+ ]
+}
