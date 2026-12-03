@@ -1,4 +1,4 @@
-# Episódio 2: Viagem ao centro da barriga do Homem-Aranhudo (vídeo longo, 5:05, 16:9)
+# Episódio 2: Viagem ao centro da barriga do Homem-Aranhudo (vídeo longo, 5:00, 16:9)
 
 Feito com o `motor_longo` (ver `banco_videos/MODELO_VIDEO_LONGO.md`).
 

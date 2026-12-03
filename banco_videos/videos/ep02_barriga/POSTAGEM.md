@@ -1,7 +1,7 @@
 # Post do episódio 2: "Viagem ao centro da barriga do Homem-Aranhudo"
 
 **Arquivos:**
-- `viagem_ao_centro_da_barriga.mp4`: 1920×1080, 24 fps, 5:05, qualidade máxima. Fica fora do git se passar de 100 MB.
+- `viagem_ao_centro_da_barriga.mp4`: 1920×1080, 24 fps, 5:00, qualidade máxima (134 MB, fora do git).
 - `viagem_ao_centro_da_barriga_leve.mp4`: versão leve, no repositório.
 - `thumbnail.png`: 1280×720.
 
@@ -44,7 +44,7 @@ Cortes verticais de 20 a 40 s, cada um terminando com "vídeo completo no canal"
 | 1 | "Falaram que saía em sete anos! Já passou dezessete!" | o chiclete, 01:14–01:56 |
 | 2 | "Dias sem acidente: zero" e "aquele dia no elevador" | fábrica, 02:25–03:01 |
 | 3 | "Na reunião de segunda, não!" e "Nove e meia. Sala três." | pum, 03:01–03:38 |
-| 4 | "Eu moro na sua barriga desde 2014" | a reviravolta, 04:08–05:05 |
+| 4 | "Eu moro na sua barriga desde 2014" | a reviravolta, 04:08–05:00 |
 
 ## Ganchos de retenção
 - Começa citando o ep1 ("semana passada entramos no nariz"), o que puxa quem viu o primeiro.
