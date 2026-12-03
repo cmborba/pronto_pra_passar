@@ -1,0 +1,582 @@
+{
+ "titulo": "Viagem ao centro da barriga do Homem-Aranhudo",
+ "formato": {
+  "largura": 1920,
+  "altura": 1080,
+  "fps": 24
+ },
+ "vozes": {
+  "N": {
+   "nome": "Narrador Aranhudo BR 2",
+   "voice_id": "LTIXAb1ZQ86NtBNBezuN"
+  },
+  "A": {
+   "nome": "Aranhudo (voz A)",
+   "voice_id": "YbsGzT7Y9yH8kUPHtGfw"
+  }
+ },
+ "modelo_tts": "eleven_v4",
+ "abertura": [
+  "EPISÓDIO 2",
+  "VIAGEM AO CENTRO DA BARRIGA"
+ ],
+ "cartao": [
+  "HOMEM-ARANHUDO",
+  "INSCREVA-SE (ANTES QUE ELE LIGUE A FÁBRICA)"
+ ],
+ "sem_pip": [
+  "quarto"
+ ],
+ "niveis": [
+  {
+   "id": "quarto",
+   "nome": "A BARRIGA DE CHOPP",
+   "falas": [
+    [
+     "N",
+     "[serious] Semana passada, nós entramos no nariz do Homem-Aranhudo. Muita gente pediu para a gente nunca mais fazer isso."
+    ],
+    [
+     "A",
+     "[offended] Pediu nada! Tinha comentário elogiando a minha meleca!"
+    ],
+    [
+     "N",
+     "Por isso, hoje, vamos a um lugar ainda pior. Um lugar que a ciência evita há séculos: a barriga de chopp."
+    ],
+    [
+     "A",
+     "[proud] Trinta e oito anos de investimento, irmão. Isso aqui é patrimônio."
+    ],
+    [
+     "N",
+     "[dry] Patrimônio avaliado em: três coxinhas e um pastel."
+    ],
+    [
+     "N",
+     "A porta de entrada é o umbigo. E eu preciso avisar: nenhuma equipe voltou de lá com o olfato intacto."
+    ],
+    [
+     "A",
+     "[nervous] Pera, eu tô comendo! Dá pra esperar eu terminar a coxinha?"
+    ],
+    [
+     "N",
+     "[dry] Não."
+    ]
+   ]
+  },
+  {
+   "id": "umbigo",
+   "nome": "O UMBIGO",
+   "falas": [
+    [
+     "N",
+     "[whispers] Nível um. O umbigo. Um buraco escuro, quente, coberto por uma vegetação azulada que os cientistas chamam de... fiapo."
+    ],
+    [
+     "A",
+     "[defensive] É da camiseta! Todo mundo tem!"
+    ],
+    [
+     "N",
+     "Aqui encontramos uma moeda de vinte e cinco centavos, um grão de areia da praia de dois mil e quinze, e um pedaço de batata palha em perfeito estado de conservação."
+    ],
+    [
+     "A",
+     "[excited] Opa! A batata palha eu quero de volta."
+    ],
+    [
+     "N",
+     "E, no fundo do umbigo, algo que desafia a anatomia: uma passagem."
+    ],
+    [
+     "A",
+     "[suspicious] Umbigo não tem passagem, não, né?"
+    ],
+    [
+     "N",
+     "[dry] No seu, tem."
+    ]
+   ]
+  },
+  {
+   "id": "estomago",
+   "nome": "O ESTÔMAGO",
+   "falas": [
+    [
+     "N",
+     "Nível dois. O estômago. Um lago de ácido tão forte que derrete metal. E, mesmo assim... nada aqui foi digerido."
+    ],
+    [
+     "A",
+     "[proud] Estômago de aço, irmão. Aqui nada entra e nada sai."
+    ],
+    [
+     "N",
+     "Três coxinhas inteiras. Um pastel de três dias atrás. E um chiclete engolido em dois mil e nove."
+    ],
+    [
+     "A",
+     "[shocked] Falaram que saía em sete anos! Já passou dezessete!"
+    ],
+    [
+     "N",
+     "E boiando no meio do ácido... outra tampinha de caneta azul."
+    ],
+    [
+     "A",
+     "[annoyed] De novo?! Gente, como é que essas tampinhas vão parar dentro de mim?"
+    ],
+    [
+     "N",
+     "[serious] A ciência também gostaria de saber. Mas agora temos um alvo: a maior coxinha do lago."
+    ]
+   ]
+  },
+  {
+   "id": "coxinha",
+   "nome": "DENTRO DA COXINHA",
+   "falas": [
+    [
+     "N",
+     "Nível três. Dentro de uma coxinha. Uma floresta de frango desfiado, cortada por um rio branco e cremoso."
+    ],
+    [
+     "N",
+     "O rio de catupiry. Que, depois de análise laboratorial... é requeijão."
+    ],
+    [
+     "A",
+     "[offended] Mentira! Tava escrito catupiry na plaquinha da lanchonete!"
+    ],
+    [
+     "N",
+     "[dry] A placa também dizia: coxinha fresca."
+    ],
+    [
+     "A",
+     "[thinking] ...Faz sentido, agora."
+    ],
+    [
+     "N",
+     "Mas a coxinha não vai ficar aqui. Ela segue viagem para o lugar mais temido do corpo humano."
+    ]
+   ]
+  },
+  {
+   "id": "fabrica",
+   "nome": "A FÁBRICA DE GASES",
+   "falas": [
+    [
+     "N",
+     "Nível quatro. O intestino. Ou, como é conhecido aqui dentro: a fábrica."
+    ],
+    [
+     "N",
+     "Milhões de bactérias operárias, trabalhando em três turnos, vinte e quatro horas por dia, sete dias por semana."
+    ],
+    [
+     "A",
+     "[proud] É o setor mais produtivo da empresa."
+    ],
+    [
+     "N",
+     "Produção diária: três mil litros de gás. Dias sem acidente: zero."
+    ],
+    [
+     "A",
+     "[embarrassed] Aquele dia no elevador foi um acidente, tá?"
+    ],
+    [
+     "N",
+     "E aqui está o produto mais valioso da fábrica. O lote premium. Fabricado com feijoada de domingo."
+    ],
+    [
+     "A",
+     "[whispers] Não abre isso aí, não. Pelo amor de Deus."
+    ]
+   ]
+  },
+  {
+   "id": "pum",
+   "nome": "DENTRO DE UM PUM",
+   "falas": [
+    [
+     "N",
+     "[nervous] Nível cinco. Abrimos. Estamos dentro de uma bolha de gás. A nossa equipe está usando três máscaras. Uma por cima da outra."
+    ],
+    [
+     "N",
+     "Estas são as moléculas de metano. Um carbono, quatro hidrogênios... e nenhuma vergonha."
+    ],
+    [
+     "A",
+     "[laughs] Elas tão dançando?"
+    ],
+    [
+     "N",
+     "Estão comemorando. Elas sabem que vão sair numa reunião importante."
+    ],
+    [
+     "A",
+     "[shocked] Não! Na reunião de segunda, não!"
+    ],
+    [
+     "N",
+     "[dry] Já está na agenda. Nove e meia. Sala três."
+    ],
+    [
+     "A",
+     "[panicking] A sala sem janela?! Vai morrer todo mundo!"
+    ],
+    [
+     "N",
+     "Vamos entrar em uma delas. No carbono. O coração do cheiro."
+    ]
+   ]
+  },
+  {
+   "id": "vazio",
+   "nome": "O FUNDO DE TUDO",
+   "falas": [
+    [
+     "N",
+     "Nível seis. Dentro do carbono não deveria existir... nada. Só escuridão. E silêncio."
+    ],
+    [
+     "N",
+     "[confused] Mas tem... uma porta. Com um tapete escrito: bem-vindo. Isso... isso não estava no roteiro."
+    ],
+    [
+     "A",
+     "[suspicious] Tem uma luz acesa lá dentro. E cheiro de café."
+    ],
+    [
+     "N",
+     "[nervous] Vamos... vamos voltar. A viagem acabou. Muito obrigado por assistir."
+    ],
+    [
+     "A",
+     "[excited] Ah, não! Agora eu quero ver! Abre a porta!"
+    ]
+   ]
+  },
+  {
+   "id": "estudio",
+   "nome": "O ESTÚDIO",
+   "sup": "NÍVEL 7",
+   "falas": [
+    [
+     "N",
+     "[sighs] ...Tá bom. Vocês descobriram."
+    ],
+    [
+     "A",
+     "[shocked] É VOCÊ?! O NARRADOR?!"
+    ],
+    [
+     "N",
+     "Prazer. Eu moro na sua barriga desde dois mil e catorze. Aluguel barato, comida farta... e muito, muito eco."
+    ],
+    [
+     "A",
+     "[confused] Mas e essa voz bonita? Tu treinou onde, dentro de mim?"
+    ],
+    [
+     "N",
+     "[proud] Fonoaudiologia. Online. O wi-fi aqui dentro é ótimo."
+    ],
+    [
+     "A",
+     "[panicking] Você tava aí esse tempo todo?! Narrando a minha vida?!"
+    ],
+    [
+     "N",
+     "Quem você acha que fala \"só mais uma coxinha\" dentro da sua cabeça?"
+    ],
+    [
+     "A",
+     "[thinking] ...Então a culpa da barriga é sua!"
+    ],
+    [
+     "N",
+     "[dry] A culpa é sempre do narrador."
+    ],
+    [
+     "N",
+     "Agora, se você chegou até aqui: se inscreve no canal. Senão, eu ligo a fábrica de gases no máximo."
+    ],
+    [
+     "A",
+     "[panicking] NÃO LIGA! Se inscreve, gente! Se inscreve!"
+    ]
+   ]
+  }
+ ],
+ "ritmo": {
+  "pausa_extra": {
+   "umbigo_2_N": 0.2,
+   "fabrica_3_N": 0.3,
+   "pum_1_N": 0.4,
+   "vazio_3_N": 0.6,
+   "estudio_0_N": 0.3,
+   "estomago_2_N": 0.3
+  }
+ },
+ "eventos": [
+  [
+   "umbigo",
+   0,
+   "fiapo",
+   "fiapo"
+  ],
+  [
+   "umbigo",
+   2,
+   "moeda",
+   "moeda"
+  ],
+  [
+   "umbigo",
+   2,
+   "areia",
+   "areia"
+  ],
+  [
+   "umbigo",
+   2,
+   "batata",
+   "batata"
+  ],
+  [
+   "umbigo",
+   4,
+   "passagem",
+   "passagem"
+  ],
+  [
+   "estomago",
+   2,
+   "coxinhas",
+   "coxinhas"
+  ],
+  [
+   "estomago",
+   2,
+   "pastel",
+   "pastel"
+  ],
+  [
+   "estomago",
+   2,
+   "chiclete",
+   "chiclete"
+  ],
+  [
+   "estomago",
+   4,
+   "tampinha",
+   "tampinha"
+  ],
+  [
+   "estomago",
+   6,
+   "alvo",
+   "alvo"
+  ],
+  [
+   "coxinha",
+   1,
+   "catupiry",
+   "catupiry"
+  ],
+  [
+   "coxinha",
+   1,
+   "requeijão",
+   "requeijao"
+  ],
+  [
+   "coxinha",
+   3,
+   "placa",
+   "placa"
+  ],
+  [
+   "fabrica",
+   1,
+   "operárias",
+   "operarias"
+  ],
+  [
+   "fabrica",
+   3,
+   "zero",
+   "zero"
+  ],
+  [
+   "fabrica",
+   5,
+   "premium",
+   "premium"
+  ],
+  [
+   "pum",
+   1,
+   "metano",
+   "metano"
+  ],
+  [
+   "pum",
+   2,
+   "dançando",
+   "dancando"
+  ],
+  [
+   "pum",
+   3,
+   "reunião",
+   "reuniao"
+  ],
+  [
+   "vazio",
+   1,
+   "porta",
+   "porta"
+  ],
+  [
+   "vazio",
+   1,
+   "tapete",
+   "tapete"
+  ],
+  [
+   "vazio",
+   3,
+   "obrigado",
+   "obrigado"
+  ],
+  [
+   "vazio",
+   4,
+   "Abre",
+   "abre"
+  ],
+  [
+   "estudio",
+   0,
+   "descobriram",
+   "descobriram"
+  ],
+  [
+   "estudio",
+   9,
+   "inscreve",
+   "inscreve"
+  ]
+ ],
+ "ambiente": {
+  "quarto": "quarto",
+  "umbigo": "umbigo",
+  "estomago": "estomago",
+  "coxinha": "coxinha",
+  "fabrica": "fabrica",
+  "pum": "pum",
+  "vazio": "vazio",
+  "estudio": "estudio"
+ },
+ "musica": [
+  [
+   "doc",
+   "quarto",
+   "pum"
+  ],
+  [
+   "misterio",
+   "vazio",
+   "fim"
+  ]
+ ],
+ "efeitos": [
+  [
+   "ding",
+   "moeda",
+   0.3
+  ],
+  [
+   "ding",
+   "tampinha",
+   0.35
+  ],
+  [
+   "boing",
+   "requeijao",
+   0.35
+  ],
+  [
+   "sirene",
+   "zero",
+   0.35
+  ],
+  [
+   "boing",
+   "dancando",
+   0.3
+  ],
+  [
+   "porta",
+   "abre",
+   0.6
+  ],
+  [
+   "ding",
+   "descobriram",
+   0.4
+  ]
+ ],
+ "gerar_sfx": {
+  "umbigo": [
+   "Muffled deep belly ambience: slow heartbeat, soft stomach gurgles, warm low rumble",
+   12
+  ],
+  "estomago": [
+   "Giant stomach cave: bubbling acid lake, loud comic stomach gurgles and growls",
+   12
+  ],
+  "coxinha": [
+   "Warm crispy fried food ambience: soft crackling, gentle sizzling, cozy",
+   10
+  ],
+  "fabrica": [
+   "Cartoon factory ambience: machines pumping, conveyor belt rattling, steam hisses, bubbly gas",
+   12
+  ],
+  "pum": [
+   "Comic gas bubble ambience: soft bubbly hissing, squeaky gas, airy whoosh",
+   10
+  ],
+  "vazio": [
+   "Eerie empty dark void: very soft low drone, faint distant echo, mysterious",
+   12
+  ],
+  "estudio": [
+   "Small cozy recording studio room tone: soft hum, coffee machine dripping, quiet",
+   10
+  ],
+  "sirene": [
+   "Short cartoon factory alarm siren, two wails",
+   2.5
+  ],
+  "porta": [
+   "Old wooden door creaking open slowly, then warm room sound",
+   2.5
+  ]
+ },
+ "gerar_musicas": {
+  "misterio": [
+   "Comedic mystery underscore: tiptoeing pizzicato, low clarinet, soft suspense strings, playful tension that slowly turns warm and silly, instrumental, no vocals",
+   100000
+  ]
+ }
+}

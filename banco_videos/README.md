@@ -15,7 +15,9 @@ e usando sempre o mesmo antagonista: o **Aranhudo**, uma paródia feia do Homem-
 | `scripts/render_animatic.py` | Monta o MP4 1080×1920 com cortes, holds e câmera (pan com ease, zoom, tremor) nos frames exatos, mais a música |
 | `saida/<tema>/` | Saídas já geradas para os 8 temas |
 | `videos/meleca_infinita/` | Vídeo pronto: Aranhudo tirando meleca em loop infinito com zoom, todo gerado por código |
-| `videos/viagem_centro/` | Vídeo longo (6:24, 16:9): documentário de 10 zooms para dentro do Aranhudo, com vozes eleven_v4 do ElevenLabs |
+| `videos/viagem_centro/` | Episódio 1 (5:14, 16:9): documentário de 10 zooms para dentro do Aranhudo, com vozes eleven_v4 do ElevenLabs |
+| `videos/motor_longo/` | **Motor da série de vídeos longos** (o nosso modelo): vozes, trilha, timeline com ritmo rápido e render. Ver `MODELO_VIDEO_LONGO.md` |
+| `videos/ep02_barriga/` | Episódio 2 (5:05, 16:9): viagem ao centro da barriga, feito com o `motor_longo` |
 
 ## Fluxo de produção
 

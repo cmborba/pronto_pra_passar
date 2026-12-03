@@ -1,4 +1,4 @@
-# Viagem ao centro do Homem-Aranhudo (vídeo longo, 6:24, 16:9)
+# Viagem ao centro do Homem-Aranhudo (vídeo longo, 5:14, 16:9)
 
 Documentário falso: o narrador leva a câmera para **dentro** do Aranhudo em 10 níveis de zoom
 (nariz → meleca → cidade das bactérias → célula → DNA → átomo → quarks → universo → planeta vermelho →

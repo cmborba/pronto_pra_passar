@@ -20,16 +20,17 @@ import numpy as np
 AQUI = Path(__file__).resolve().parent
 SR = 44100
 FPS = 24
-ZOOM_S = 4.2           # duração de cada mergulho de zoom
-INICIO_NIVEL = 1.0     # depois do zoom, o título entra e a narração começa
-FIM_NIVEL = 1.0        # respiro depois da última fala antes do próximo zoom
-GAP = 0.40
-GAP_TROCA = 0.30       # troca de locutor: resposta rápida (timing de comédia)
-PAUSA_EXTRA = {        # tempo para a piada visual acontecer
-    "quarto_4_N": 0.3, "nariz_1_N": 0.2, "meleca_1_N": 0.2, "cidade_3_N": 1.6, "celula_1_N": 1.2,
-    "dna_1_N": 0.4, "dna_3_N": 0.5, "atomo_1_N": 1.0, "quarks_1_N": 0.3, "universo_1_N": 0.9,
-    "quarto_fim_0_N": 0.6, "quarto_fim_2_N": 0.2,
+# RITMO (regra do modelo): nada de espaço vazio. Fala colada na outra e narração durante o zoom.
+ZOOM_S = 3.6           # duração de cada mergulho de zoom
+FALA_NO_ZOOM = 1.4     # a 1ª fala do nível começa 1,4 s depois do início do mergulho (sem silêncio no zoom)
+FIM_NIVEL = 0.30       # respiro depois da última fala antes do próximo zoom
+GAP = 0.15             # mesmo locutor
+GAP_TROCA = 0.08       # troca de locutor: resposta na lata (timing de comédia)
+PAUSA_EXTRA = {        # só o tempo da piada visual acontecer
+    "cidade_3_N": 0.7, "celula_1_N": 0.5, "dna_3_N": 0.3, "atomo_1_N": 0.5, "universo_1_N": 0.4,
+    "quarto_fim_0_N": 0.3,
 }
+LIMIAR = 0.02          # o que é "som" ao aparar o silêncio de começo/fim de cada clipe
 FINAL_CUTUCA = 3.6     # Aranhudo tira meleca no fim (frames 0..92 do ciclo da meleca + respiro)
 FINAL_ZOOM = 3.6
 CARTAO_FIM = 4.5
@@ -99,33 +100,38 @@ def main():
 
     t = 0.0
     niveis, falas = [], []
+    quem_ant = None
     for i, nv in enumerate(rot["niveis"]):
         ini = t
-        cursor = ini + (0.5 if i == 0 else INICIO_NIVEL)
-        quem_ant = None
+        cursor = 0.3 if i == 0 else ini - ZOOM_S + FALA_NO_ZOOM
         for j, (quem, texto) in enumerate(nv["falas"]):
             nome = f"{nv['id']}_{j}_{quem}"
             d = json.loads((vozes / f"{nome}.json").read_text(encoding="utf-8"))
             al = d["alinhamento"]
-            dur = al["character_end_times_seconds"][-1]
-            if quem_ant is not None:
+            a = ler_audio(vozes / f"{nome}.mp3")
+            som = np.where(np.abs(a) > LIMIAR)[0]
+            lead = max(0.0, som[0] / SR - 0.02)
+            tail = min(len(a) / SR, som[-1] / SR + 0.06)
+            if quem_ant is not None and j > 0:
                 cursor += GAP_TROCA if quem != quem_ant else GAP
+            base = cursor - lead              # onde o arquivo começa (o silêncio inicial fica antes)
             pal = palavras_da_fala(al)
             falas.append({"id": nome, "nivel": nv["id"], "i": j, "quem": quem, "t0": round(cursor, 3),
-                          "dur": round(dur, 3), "texto": re.sub(r"\[[^\]]*\]\s*", "", texto).strip(),
-                          "palavras": [{"w": p["w"], "t0": round(cursor + p["t0"], 3), "t1": round(cursor + p["t1"], 3)}
+                          "arquivo_t0": round(base, 3),
+                          "dur": round(tail - lead, 3), "texto": re.sub(r"\[[^\]]*\]\s*", "", texto).strip(),
+                          "palavras": [{"w": p["w"], "t0": round(base + p["t0"], 3), "t1": round(base + p["t1"], 3)}
                                        for p in pal]})
-            cursor += dur + PAUSA_EXTRA.get(nome, 0.0)
+            cursor += (tail - lead) + PAUSA_EXTRA.get(nome, 0.0)
             quem_ant = quem
         ultimo = i == len(rot["niveis"]) - 1
         if ultimo:
-            fim_hold = cursor + 0.4 + FINAL_CUTUCA
+            fim_hold = cursor + 0.1 + FINAL_CUTUCA
             niveis.append({"id": nv["id"], "nome": nv["nome"], "n": i, "t0": round(ini, 3), "t1": round(fim_hold, 3),
-                           "cutuca": round(cursor + 0.4, 3),
+                           "cutuca": round(cursor + 0.1, 3),
                            "zoom": [round(fim_hold, 3), round(fim_hold + FINAL_ZOOM, 3)]})
             t = fim_hold + FINAL_ZOOM
         else:
-            fim_hold = cursor + (0.6 if i == 0 else FIM_NIVEL)
+            fim_hold = max(cursor + FIM_NIVEL, ini + 2.0)
             niveis.append({"id": nv["id"], "nome": nv["nome"], "n": i, "t0": round(ini, 3), "t1": round(fim_hold, 3),
                            "zoom": [round(fim_hold, 3), round(fim_hold + ZOOM_S, 3)]})
             t = fim_hold + ZOOM_S
@@ -146,7 +152,7 @@ def main():
     voz_N = np.zeros_like(voz_A)
     for f in falas:
         a = ler_audio(vozes / f"{f['id']}.mp3")
-        k = int(f["t0"] * SR)
+        k = int(f["arquivo_t0"] * SR)
         (voz_A if f["quem"] == "A" else voz_N)[k:k + len(a)] += a[:len(voz_A) - k]
 
     # boca do Aranhudo: energia por frame, suavizada (abre rápido, fecha devagar = curva, sem tranco)
@@ -245,7 +251,7 @@ def main():
             sfx[k0:k0 + L] += a[:L] * g
 
     for x in niveis:
-        toca("zoom", x["zoom"][0] - 0.2, 0.55)
+        toca("zoom", x["zoom"][0] - 0.2, 0.45)
     toca("cutuca", nv["quarto_fim"]["cutuca"] + 1.7, 0.7)
     for ev, g in (("tampinha", 0.35), ("gene1", 0.35), ("gene2", 0.35), ("greve", 0.35), ("casa", 0.3)):
         toca("ding", eventos[ev], g)
