@@ -1,7 +1,8 @@
 # Post do episódio 3: "O ritual do acasalamento"
 
 **Arquivos:**
-- `o_ritual_do_acasalamento.mp4`: 1920×1080, 24 fps, 4:24.
+- `o_ritual_do_acasalamento.mp4`: 1920×1080, 24 fps, 4:24, qualidade máxima (149 MB, fora do git).
+- `o_ritual_do_acasalamento_leve.mp4`: versão leve, no repositório.
 - `thumbnail.png`: 1280×720.
 
 ## Título (escolha 1)
