@@ -1,4 +1,4 @@
-# Episódio 3: O ritual do acasalamento (vídeo longo, 4:23, 16:9)
+# Episódio 3: O ritual do acasalamento (vídeo longo, 4:24, 16:9)
 
 O Homem-Aranhudo se apaixona pela **Kelly**, a moça do caixa 3: loira com raiz preta, tatuada, masca chiclete e tem pelo no suvaco.
 Feito com o `motor_longo` (ver `banco_videos/MODELO_VIDEO_LONGO.md`), agora com 3 vozes e um HUD próprio, o **PAIXÔMETRO**.
@@ -19,9 +19,4 @@ Feito com o `motor_longo` (ver `banco_videos/MODELO_VIDEO_LONGO.md`), agora com 
 | `gerar_thumb.py` → `thumbnail.png` | thumbnail 1280×720 |
 | `vozes_teste/` | as 3 opções de voz desenhadas para a Kelly |
 
-**Sobre a voz da Kelly:** a conta do ElevenLabs está no limite de 10 vozes salvas. Por isso a Kelly está com uma voz pronta do ElevenLabs (temporária). Para usar uma das vozes desenhadas:
-1. Libere uma vaga.
-2. Salve a voz desenhada.
-3. Troque o `voice_id` de "K" no roteiro.
-4. Rode `gerar_vozes.py ep03_mercado --refazer <falas K>`.
-5. Rode `montar_timeline.py` e renderize de novo.
+**Voz da Kelly:** a "Kelly caixa" (`Hv2wMH5LYVIj5sHYc3Om`) é a voz C desenhada no ElevenLabs (eleven_ttv_v3) e foi escolhida pelo time.

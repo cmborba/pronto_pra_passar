@@ -1,7 +1,7 @@
 # Post do episódio 3: "O ritual do acasalamento"
 
 **Arquivos:**
-- `o_ritual_do_acasalamento.mp4`: 1920×1080, 24 fps, 4:23.
+- `o_ritual_do_acasalamento.mp4`: 1920×1080, 24 fps, 4:24.
 - `thumbnail.png`: 1280×720.
 
 ## Título (escolha 1)
@@ -21,7 +21,7 @@ Comenta: ele tem chance com a Kelly? 👇
 01:03 Fase 2: A abordagem
 01:41 Fase 3: A floresta
 02:17 Fase 4: A tatuagem
-02:50 Fase 5: O coração dela
+02:51 Fase 5: O coração dela
 03:23 Fase 6: O desfecho
 
 Animação feita por código, vozes e trilha geradas com ElevenLabs.
@@ -38,5 +38,5 @@ Animação feita por código, vozes e trilha geradas com ElevenLabs.
 Cortes que podem sair do `shorts_longos/gerar_shorts.py`:
 1. "Mas eu queria o seu número." / "Sessenta e três e noventa." (a cantada, 01:03–01:41)
 2. A floresta do suvaco com o passarinho (01:41–02:17)
-3. "Quem é o Jeferson?" / "Meu ex. Tinha barriga, usava máscara..." (02:17–02:50)
-4. "Mercado do Seu Zé, boa noite?" (o desfecho, 03:23–04:23)
+3. "Quem é o Jeferson?" / "Meu ex. Tinha barriga, usava máscara..." (02:17–02:51)
+4. "Mercado do Seu Zé, boa noite?" (o desfecho, 03:23–04:24)
