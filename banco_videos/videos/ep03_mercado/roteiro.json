@@ -1,0 +1,705 @@
+{
+ "titulo": "O Homem-Aranhudo se apaixonou pela moça do caixa",
+ "formato": {
+  "largura": 1920,
+  "altura": 1080,
+  "fps": 24
+ },
+ "vozes": {
+  "N": {
+   "nome": "Narrador Aranhudo BR 2",
+   "voice_id": "LTIXAb1ZQ86NtBNBezuN"
+  },
+  "A": {
+   "nome": "Aranhudo (voz A)",
+   "voice_id": "YbsGzT7Y9yH8kUPHtGfw"
+  },
+  "K": {
+   "nome": "Kelly (TEMPORÁRIA: trocar pela voz desenhada quando houver vaga)",
+   "voice_id": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "modelo_tts": "eleven_v4",
+ "abertura": [
+  "EPISÓDIO 3",
+  "O RITUAL DO ACASALAMENTO"
+ ],
+ "cartao": [
+  "HOMEM-ARANHUDO",
+  "INSCREVA-SE (E MANDA UM BEIJO PRA VALDIRENE)"
+ ],
+ "sem_pip": [
+  "mercado",
+  "caixa",
+  "balcao",
+  "final"
+ ],
+ "giro_graus": 5,
+ "cores_legenda": {
+  "K": "#FF8AD8"
+ },
+ "ritmo": {
+  "pausa_extra": {
+   "caixa_7_A": 0.4,
+   "balcao_7_K": 0.2,
+   "suvaco_2_A": 0.5,
+   "tatuagem_4_N": 0.2,
+   "final_4_K": 0.2,
+   "final_13_K": 0.3,
+   "final_7_A": 1.6
+  }
+ },
+ "niveis": [
+  {
+   "id": "mercado",
+   "nome": "O HABITAT",
+   "falas": [
+    [
+     "N",
+     "[serious] O mercado de bairro. Para a maioria dos seres humanos, um lugar para comprar arroz e papel higiênico."
+    ],
+    [
+     "N",
+     "Para o Homem-Aranhudo... é território de caça."
+    ],
+    [
+     "A",
+     "[offended] Caça nada, irmão. Eu vim comprar coxinha."
+    ],
+    [
+     "N",
+     "Mas hoje aconteceu algo raro. Algo que a ciência só registrou duas vezes na história."
+    ],
+    [
+     "N",
+     "[whispers] O Homem-Aranhudo... se apaixonou."
+    ],
+    [
+     "A",
+     "[nervous] Opa, opa. Quem falou em paixão? ...Pera. Quem é aquela no caixa três?"
+    ]
+   ]
+  },
+  {
+   "id": "caixa",
+   "nome": "A AVISTAGEM",
+   "sup": "FASE 1",
+   "falas": [
+    [
+     "N",
+     "[whispers] Caixa número três. Cabelo loiro platinado, com três dedos de raiz preta. Os braços cobertos de tatuagens."
+    ],
+    [
+     "N",
+     "E um chiclete, que ela masca sem parar há quarenta minutos."
+    ],
+    [
+     "A",
+     "[sighs] Olha o jeito que ela masca... Que elegância."
+    ],
+    [
+     "K",
+     "[bored] Próximo!"
+    ],
+    [
+     "N",
+     "Para chegar até ela, o macho enfrenta uma fila de onze pessoas. Mesmo com o caixa rápido do lado... completamente vazio."
+    ],
+    [
+     "A",
+     "[annoyed] Caixa rápido é pra quem não tem coração, irmão."
+    ],
+    [
+     "N",
+     "Ela faz uma bola de chiclete. A bola estoura."
+    ],
+    [
+     "A",
+     "[sighs] Casaria."
+    ]
+   ]
+  },
+  {
+   "id": "balcao",
+   "nome": "A ABORDAGEM",
+   "sup": "FASE 2",
+   "falas": [
+    [
+     "N",
+     "Chegou a vez dele. Na esteira, as oferendas: doze coxinhas, um desodorante já aberto e testado, e uma rosa de plástico do setor de utilidades."
+    ],
+    [
+     "A",
+     "[flirty] Boa noite, princesa. Vem sempre aqui?"
+    ],
+    [
+     "K",
+     "[bored] Eu trabalho aqui, moço."
+    ],
+    [
+     "K",
+     "Tem cartão do mercado?"
+    ],
+    [
+     "A",
+     "[flirty] Não... mas eu queria o seu número."
+    ],
+    [
+     "K",
+     "[chewing gum] Sessenta e três e noventa."
+    ],
+    [
+     "A",
+     "[excited] Anotado! Vou te ligar hoje!"
+    ],
+    [
+     "K",
+     "[bored] É o valor da compra, moço."
+    ],
+    [
+     "N",
+     "[dry] Primeira tentativa: fracasso. Mas o macho Aranhudo não desiste. Principalmente porque ele não percebeu."
+    ],
+    [
+     "K",
+     "[shouting] Ô Valdirene! Preço do desodorante aqui no três!"
+    ]
+   ]
+  },
+  {
+   "id": "suvaco",
+   "nome": "A FLORESTA",
+   "sup": "FASE 3",
+   "falas": [
+    [
+     "N",
+     "[whispers] E então, ela levanta o braço... e revela uma floresta. Uma vegetação densa, nativa, intocada desde o inverno."
+    ],
+    [
+     "N",
+     "Repare: os pelos balançam com o vento do ar-condicionado. E um pequeno pássaro fez ninho aqui."
+    ],
+    [
+     "A",
+     "[gasps] Ela é... perfeita."
+    ],
+    [
+     "N",
+     "Os pesquisadores esperavam nojo. Mas ele sentiu... conexão."
+    ],
+    [
+     "A",
+     "[excited] Pelo no suvaco, irmão! Igual o meu! A gente combina!"
+    ],
+    [
+     "K",
+     "[suspicious] Moço. O senhor tá olhando o meu suvaco?"
+    ],
+    [
+     "A",
+     "[nervous] Não! Eu tava... admirando a natureza."
+    ]
+   ]
+  },
+  {
+   "id": "tatuagem",
+   "nome": "A TATUAGEM",
+   "sup": "FASE 4",
+   "falas": [
+    [
+     "N",
+     "Para mudar de assunto, ele tenta a tática mais perigosa da natureza: perguntar da tatuagem."
+    ],
+    [
+     "A",
+     "[flirty] Bonita essa tatuagem. Quem é o Jeferson?"
+    ],
+    [
+     "K",
+     "[annoyed] Meu ex. Tinha barriga, usava máscara e se achava herói."
+    ],
+    [
+     "A",
+     "[excited] Que coincidência! Eu tenho barriga, uso máscara e sou herói!"
+    ],
+    [
+     "N",
+     "[dry] Ele acaba de se descrever como o ex dela."
+    ],
+    [
+     "K",
+     "[sighs] Ai, que preguiça."
+    ],
+    [
+     "N",
+     "Mas a ciência não pode parar aqui. Para saber o que ela realmente sente, só existe um caminho: entrar no coração dela."
+    ]
+   ]
+  },
+  {
+   "id": "coracao",
+   "nome": "O CORAÇÃO DELA",
+   "sup": "FASE 5",
+   "falas": [
+    [
+     "N",
+     "[whispers] O coração da moça do caixa. Na porta, uma placa: fechado para balanço."
+    ],
+    [
+     "A",
+     "[shocked] Fechado?! Pô, logo agora?"
+    ],
+    [
+     "N",
+     "No lixo, a foto do Jeferson. Rasgada em catorze pedaços."
+    ],
+    [
+     "N",
+     "E no canto, uma caixa de bombom de dois mil e dezoito... que ninguém nunca deu pra ela."
+    ],
+    [
+     "A",
+     "[sad] Ah, que triste... Ninguém nunca deu bombom pra ela."
+    ],
+    [
+     "N",
+     "[surprised] Mas, pera... tem uma luz acesa lá no fundo. Uma coisa nova. Uma coisa que chegou... hoje."
+    ]
+   ]
+  },
+  {
+   "id": "final",
+   "nome": "O DESFECHO",
+   "sup": "FASE 6",
+   "falas": [
+    [
+     "N",
+     "[amazed] É ele. O cara das doze coxinhas. Morando no lugar onde antes morava o Jeferson."
+    ],
+    [
+     "A",
+     "[shocked] Eu tô no coração dela?! Eu tô no coração dela!"
+    ],
+    [
+     "K",
+     "[chewing gum] Moço... quer um chiclete?"
+    ],
+    [
+     "A",
+     "[whispers] Ela me ofereceu chiclete. Isso é praticamente um pedido de casamento."
+    ],
+    [
+     "K",
+     "[dry] É que o teu bafo tá de coxinha."
+    ],
+    [
+     "N",
+     "Então, ela pega o cupom fiscal... e escreve alguma coisa no verso."
+    ],
+    [
+     "K",
+     "[shy] Me liga. Mas não conta pra Valdirene."
+    ],
+    [
+     "A",
+     "[excited] Ela me deu o número! Vou ligar agora!"
+    ],
+    [
+     "K",
+     "[bored] Mercado do Seu Zé, boa noite?"
+    ],
+    [
+     "N",
+     "[dry] Tecnicamente... ela deu o número do mercado."
+    ],
+    [
+     "A",
+     "[proud] Detalhe, irmão. Ela atendeu."
+    ],
+    [
+     "N",
+     "Desde aquele dia, o Homem-Aranhudo compra uma coxinha por dia. Só para passar no caixa três."
+    ],
+    [
+     "N",
+     "Se inscreve no canal pra saber se ele consegue. E se você é a Valdirene... ele mandou um beijo."
+    ],
+    [
+     "K",
+     "[bored] Próximo!"
+    ]
+   ]
+  }
+ ],
+ "eventos": [
+  [
+   "mercado",
+   5,
+   "três",
+   "caixa3"
+  ],
+  [
+   "caixa",
+   0,
+   "loiro",
+   "loiro"
+  ],
+  [
+   "caixa",
+   0,
+   "tatuagens",
+   "tatuagens"
+  ],
+  [
+   "caixa",
+   1,
+   "chiclete",
+   "chiclete1"
+  ],
+  [
+   "caixa",
+   3,
+   "Próximo",
+   "proximo1"
+  ],
+  [
+   "caixa",
+   4,
+   "onze",
+   "fila"
+  ],
+  [
+   "caixa",
+   4,
+   "vazio",
+   "rapido"
+  ],
+  [
+   "caixa",
+   6,
+   "bola",
+   "bola"
+  ],
+  [
+   "caixa",
+   6,
+   "estoura",
+   "estoura"
+  ],
+  [
+   "caixa",
+   7,
+   "Casaria",
+   "casaria"
+  ],
+  [
+   "balcao",
+   0,
+   "coxinhas",
+   "coxinhas"
+  ],
+  [
+   "balcao",
+   0,
+   "desodorante",
+   "desodorante"
+  ],
+  [
+   "balcao",
+   0,
+   "rosa",
+   "rosa"
+  ],
+  [
+   "balcao",
+   1,
+   "princesa",
+   "princesa"
+  ],
+  [
+   "balcao",
+   5,
+   "Sessenta",
+   "valor"
+  ],
+  [
+   "balcao",
+   8,
+   "fracasso",
+   "fracasso"
+  ],
+  [
+   "balcao",
+   9,
+   "Valdirene",
+   "levanta"
+  ],
+  [
+   "suvaco",
+   0,
+   "floresta",
+   "floresta"
+  ],
+  [
+   "suvaco",
+   1,
+   "condicionado",
+   "vento"
+  ],
+  [
+   "suvaco",
+   1,
+   "pássaro",
+   "passaro"
+  ],
+  [
+   "suvaco",
+   2,
+   "perfeita",
+   "perfeita"
+  ],
+  [
+   "suvaco",
+   4,
+   "combina",
+   "combina"
+  ],
+  [
+   "suvaco",
+   5,
+   "olhando",
+   "olhando"
+  ],
+  [
+   "tatuagem",
+   1,
+   "Jeferson",
+   "jeferson"
+  ],
+  [
+   "tatuagem",
+   2,
+   "ex",
+   "ex"
+  ],
+  [
+   "tatuagem",
+   4,
+   "descrever",
+   "descrever"
+  ],
+  [
+   "tatuagem",
+   6,
+   "coração",
+   "coracao"
+  ],
+  [
+   "coracao",
+   0,
+   "fechado",
+   "fechado"
+  ],
+  [
+   "coracao",
+   2,
+   "lixo",
+   "lixo"
+  ],
+  [
+   "coracao",
+   3,
+   "bombom",
+   "bombom"
+  ],
+  [
+   "coracao",
+   5,
+   "luz",
+   "luz"
+  ],
+  [
+   "final",
+   1,
+   "coração",
+   "no_coracao"
+  ],
+  [
+   "final",
+   2,
+   "chiclete",
+   "oferece"
+  ],
+  [
+   "final",
+   4,
+   "bafo",
+   "bafo"
+  ],
+  [
+   "final",
+   5,
+   "cupom",
+   "cupom"
+  ],
+  [
+   "final",
+   5,
+   "escreve",
+   "escreve"
+  ],
+  [
+   "final",
+   6,
+   "liga",
+   "me_liga"
+  ],
+  [
+   "final",
+   7,
+   "agora",
+   "liga"
+  ],
+  [
+   "final",
+   8,
+   "Mercado",
+   "atende"
+  ],
+  [
+   "final",
+   10,
+   "atendeu",
+   "atendeu"
+  ],
+  [
+   "final",
+   13,
+   "Próximo",
+   "proximo_fim"
+  ]
+ ],
+ "ambiente": {
+  "mercado": "mercado",
+  "caixa": "mercado",
+  "balcao": "mercado",
+  "suvaco": "floresta",
+  "tatuagem": "mercado",
+  "coracao": "coracao",
+  "final": "mercado"
+ },
+ "musica": [
+  [
+   "doc",
+   "mercado",
+   "balcao"
+  ],
+  [
+   "romance",
+   "suvaco",
+   "fim"
+  ]
+ ],
+ "efeitos": [
+  [
+   "bip",
+   "coxinhas",
+   0.4
+  ],
+  [
+   "bip",
+   "desodorante",
+   0.4
+  ],
+  [
+   "bip",
+   "rosa",
+   0.4
+  ],
+  [
+   "bolha",
+   "estoura",
+   0.6
+  ],
+  [
+   "ding",
+   "valor",
+   0.3
+  ],
+  [
+   "passarinho",
+   "passaro",
+   0.5
+  ],
+  [
+   "boing",
+   "combina",
+   0.3
+  ],
+  [
+   "ding",
+   "jeferson",
+   0.3
+  ],
+  [
+   "plim",
+   "luz",
+   0.5
+  ],
+  [
+   "bolha",
+   "oferece",
+   0.3
+  ],
+  [
+   "telefone",
+   "liga",
+   0.7
+  ],
+  [
+   "ding",
+   "proximo_fim",
+   0.3
+  ]
+ ],
+ "gerar_sfx": {
+  "mercado": [
+   "Small neighborhood supermarket ambience: checkout scanner beeps, shopping cart wheels, distant chatter, fluorescent light hum",
+   14
+  ],
+  "floresta": [
+   "Calm nature documentary forest ambience, gentle wind through leaves, soft birds chirping, faint air conditioner hum",
+   12
+  ],
+  "coracao": [
+   "Romantic slow heartbeat ambience, warm and muffled, gentle",
+   12
+  ],
+  "bip": [
+   "single supermarket barcode scanner beep",
+   0.5
+  ],
+  "bolha": [
+   "bubble gum bubble pop, comic, close",
+   0.6
+  ],
+  "telefone": [
+   "old landline desk phone ringing twice, loud bell",
+   2.6
+  ],
+  "passarinho": [
+   "small cute bird tweeting twice",
+   1.2
+  ],
+  "plim": [
+   "magical romantic sparkle chime",
+   1.4
+  ]
+ },
+ "gerar_musicas": {
+  "romance": [
+   "Cheesy romantic Brazilian brega love ballad, smooth saxophone lead, electric keyboard, soft drums, slow tempo, comedic and over the top, instrumental, no vocals",
+   120000
+  ]
+ }
+}

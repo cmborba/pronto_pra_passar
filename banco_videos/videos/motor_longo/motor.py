@@ -47,7 +47,6 @@ os.environ["EPISODIO"] = str(EP)
 W, H, FPS = 1920, 1080, 24
 SUB = 5                 # sub-amostras de motion blur no zoom
 BLUR = 0.5
-ROT_ZOOM = math.radians(12)
 CREEP = 0.06            # a câmera se aproxima devagar do portal durante o nível (6%)
 FONTE = "Bangers"
 PRETO = (0.07, 0.04, 0.03)
@@ -56,7 +55,9 @@ TL = json.loads((EP / "timeline.json").read_text(encoding="utf-8"))
 ROT = json.loads((EP / "roteiro.json").read_text(encoding="utf-8"))
 NIVEIS = TL["niveis"]
 EV = TL["eventos"]
-BOCAS = {"A": TL["boca_A"], "N": TL.get("boca_N", [0.0])}
+BOCAS = {k[5:]: v for k, v in TL.items() if k.startswith("boca_")}
+ROT_ZOOM = math.radians(ROT.get("giro_graus", 12))   # giro da câmera no meio do zoom
+CORES_FALA = {"N": "#FED643", "A": "#FF7A7A", **ROT.get("cores_legenda", {})}
 FALAS = TL["falas"]
 for _f in FALAS:
     _f["t1"] = _f["palavras"][-1]["t1"] if _f["palavras"] else _f["t0"] + _f["dur"]
@@ -558,7 +559,7 @@ def legenda(ctx, s):
     palavras = [p["w"].upper() for p in b]
     esp = 0.3 * tam
     larg = sum(largura_texto(ctx, w, tam) for w in palavras) + esp * (len(palavras) - 1)
-    destaque = hexrgb("#FED643") if f["quem"] == "N" else hexrgb("#FF7A7A")
+    destaque = hexrgb(CORES_FALA.get(f["quem"], "#FFFFFF"))
     ctx.save()
     ctx.translate(960, 1000)
     ctx.scale(0.85 + 0.15 * pop, 0.85 + 0.15 * pop)
@@ -797,7 +798,10 @@ def render_frame(surface, frame):
         cartao_final(ctx, s)
         return
     titulo_nivel(ctx, s, nv)
-    hud_zoom(ctx, s, nv, z_meio)
+    if hasattr(EPM, "HUD"):                                  # HUD próprio do episódio (ex.: paixômetro)
+        EPM.HUD(ctx, s, nv, z_meio)
+    elif ROT.get("hud", "zoom") == "zoom":
+        hud_zoom(ctx, s, nv, z_meio)
     pip(ctx, s)
     legenda(ctx, s)
 

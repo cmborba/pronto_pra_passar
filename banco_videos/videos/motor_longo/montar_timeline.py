@@ -151,7 +151,7 @@ def main():
 
     n_frames = int(round(total * FPS))
     n = int(total * SR) + SR
-    voz = {"A": np.zeros(n, np.float32), "N": np.zeros(n, np.float32)}
+    voz = {q: np.zeros(n, np.float32) for q in sorted(set(rot["vozes"]) | {"A", "N"})}
     for f in falas:
         a = clips[f["id"]]
         k = int(f["arquivo_t0"] * SR)
@@ -159,7 +159,7 @@ def main():
 
     tl = {"fps": FPS, "largura": 1920, "altura": 1080, "total_s": round(total, 3), "n_frames": n_frames,
           "niveis": niveis, "falas": falas, "eventos": eventos, "cartao_fim": cartao,
-          "boca_A": envelope_boca(voz["A"], n_frames), "boca_N": envelope_boca(voz["N"], n_frames)}
+          **{f"boca_{q}": envelope_boca(v, n_frames) for q, v in voz.items()}}
     (ep / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False, indent=1), encoding="utf-8")
     fal = sorted(falas, key=lambda f: f["t0"])
     vaos = [q["t0"] - (p["t0"] + p["dur"]) for p, q in zip(fal, fal[1:])]
@@ -202,7 +202,7 @@ def main():
     kt = int(total * SR)
     mus[kt - fim_fd:kt] *= np.linspace(1, 0, fim_fd)
     mus[kt:] = 0
-    vv = np.abs(voz["A"]) + np.abs(voz["N"])
+    vv = sum(np.abs(v) for v in voz.values())
     bloco = SR // 50
     falando = np.array([vv[i:i + bloco].max() > 0.02 for i in range(0, n, bloco)], float)
     suav, s_ = np.zeros_like(falando), 0.0
@@ -244,7 +244,7 @@ def main():
         toca(nome, eventos[ev] if isinstance(ev, str) else float(ev), g)
     toca("ding", cartao[0] + 0.3, 0.4)
 
-    mix = voz["A"] + voz["N"] + mus + amb + sfx
+    mix = sum(voz.values()) + mus + amb + sfx
     pico = np.max(np.abs(mix))
     if pico > 0.98:
         mix *= 0.98 / pico
