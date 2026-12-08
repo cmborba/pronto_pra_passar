@@ -96,9 +96,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episodio")
     ap.add_argument("--so-timeline", action="store_true")
+    ap.add_argument("--ate", default="", help="monta só até este nível (rascunho parcial)")
     args = ap.parse_args()
     ep = Path(args.episodio).resolve()
     rot = json.loads((ep / "roteiro.json").read_text(encoding="utf-8"))
+    if args.ate:
+        ids = [x["id"] for x in rot["niveis"]]
+        rot["niveis"] = rot["niveis"][:ids.index(args.ate) + 1]
+        ficam = {x["id"] for x in rot["niveis"]}
+        rot["eventos"] = [e for e in rot.get("eventos", []) if e[0] in ficam]
+        evs = {e[3] for e in rot["eventos"]}
+        rot["efeitos"] = [e for e in rot.get("efeitos", []) if not isinstance(e[1], str) or e[1] in evs]
+        rot["musica"] = [[f, de, ate if ate in ficam else "fim"] for f, de, ate in rot.get("musica", []) if de in ficam]
     R = dict(RITMO_PADRAO)
     R.update(rot.get("ritmo", {}))
     vozes = ep / "audio" / "vozes"
@@ -242,6 +251,11 @@ def main():
             toca("zoom", x["zoom"][0] - 0.2, 0.45)
     for nome, ev, g in rot.get("efeitos", []):
         toca(nome, eventos[ev] if isinstance(ev, str) else float(ev), g)
+    auto = ep / "efeitos_auto.json"          # efeitos calculados pelo motor (ex.: whoosh das viradas de câmera)
+    if auto.exists():
+        for nome, t_ef, g in json.loads(auto.read_text(encoding="utf-8")):
+            if t_ef < total:
+                toca(nome, t_ef, g)
     toca("ding", cartao[0] + 0.3, 0.4)
 
     mix = sum(voz.values()) + mus + amb + sfx

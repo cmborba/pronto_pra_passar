@@ -1,0 +1,283 @@
+# EP04: APOCALIPSE ZUMBI: PRESO NO MERCADO COM A MOÇA DO CAIXA (DIA 1 AO DIA 30)
+#
+# Método: banco_videos/STORYTELLING.md. Entre cada cena cabe "MAS" ou "PORTANTO", nunca "e então".
+# Sintaxe (o converter.py gera o roteiro.json):
+#   == id | TÍTULO DO CARTÃO | subtítulo | cenário
+#   Q: [tag] fala   @PLANO   %pose   # nota de storyboard
+#   palavra^evento  -> marca um evento nessa palavra (efeito, susto, gag)
+# Planos: G geral · A Aranhudo · K Kelly · Z zumbis · AK os dois · P ponto do cenário (porta, gato, rádio...)
+#   modificadores: ! virada rápida · + aproxima devagar · - afasta · ~ gira em volta (órbita)
+# Poses: frente · apontando · assustado · charme · correndo · sentado (padrão: pelo humor da fala)
+
+== abertura | DIA 29 | faltam 24 horas | deposito
+N: [serious] Dia vinte e nove. Faltam vinte e quatro horas para o resgate.   @G-   # Aranhudo encurralado na pilha de caixas, cabo de vassoura na mão
+N: E o Homem-Aranhudo... está prestes a ser mordido.   @A+   %assustado
+A: [panicking] Calma! Calma, gente! Eu sou do bem! Eu tenho até canal!   @A   %assustado
+N: [dry] O zumbi da frente é a Valdirene^valdi. Do caixa dois.   @Z!   # zumbi de desenho com crachá VALDIRENE
+A: [panicking] Valdirene, sou eu! Eu te mandei um beijo no vídeo passado!   @A!   %assustado
+N: [whispers] A Valdirene não lembra do beijo.   @Z+   # ela abre a boca, câmera chega perto dos dentes
+N: [serious] Para entender como ele chegou aqui... a gente precisa voltar. Para o dia um.   @G-   # corta pra tela preta, relógio volta
+
+== dia1 | DIA 1 | o último dia normal | rua
+N: [serious] Neste mundo, todas as pessoas são desenho.   @G~   # rua de foto real, gente de desenho passando
+N: Menos uma.   @A+   %frente
+A: [proud] Bom dia, bairro! O herói chegou!   @A   %charme
+N: [dry] Ninguém respondeu. Ninguém nunca responde.   @G-   # um desenho atravessa a rua de costas pra ele
+N: Ele é o único homem de verdade num mundo de desenho. E, por isso mesmo, ninguém leva ele a sério.   @A
+A: [offended] Levam sim. Ontem um cachorro latiu pra mim. Respeito.   @A   %apontando
+N: Todo dia, às oito da manhã, ele vem ao Mercado do Seu Zé. Não para comprar.   @P+   # fachada do mercado
+N: [whispers] Para ver ela.   @K!
+N: Kelly. Caixa número três. Masca chiclete desde 2019.   @K+
+K: [bored] Próximo.   @K
+A: [flirty] Bom dia, Kelly. Uma coxinha... e o seu sorriso.   @AK   %charme
+K: [bored] O sorriso tá em falta. Sete e noventa e oito.   @K
+N: [serious] Mas naquela manhã, alguém precisou de um herói de verdade.   @P!   # gato do mercado preso no alto da prateleira
+N: O Bolacha^gato. Gato oficial do mercado. Preso no alto da prateleira de ração.   @P+
+A: [excited] Deixa comigo! Isso é trabalho pro Homem-Aranhudo!   @A   %apontando
+N: [dry] Ele escalou a prateleira. A prateleira escalou ele de volta.   @G   # prateleira tomba devagar, latas rolando
+N: Mas o gato foi salvo.   @P
+N: E o gato agradeceu^arranhao do jeito dele.   @A+   # arranhão na cara, três riscos
+A: [sighs] Ai. Valeu, Bolacha. Eu também te amo.   @A   %frente
+K: [dry] Você derrubou o corredor inteiro.   @K
+A: [hopeful] Mas eu fui herói, né? Fala que eu fui herói.   @AK   %charme
+K: [bored] Próximo.   @K!
+A: [sighs] Um dia. Uma vez só. Eu só queria que ela me achasse herói.   @A+   %sentado   # o "eu quero" dele: frase que volta
+N: [serious] Foi exatamente nesse momento... que o rádio do caixa tocou^radio.   @P!   # radinho de pilha no caixa
+N: [whispers] Alerta. Um surto desconhecido. As pessoas estão... mordendo outras pessoas.   @P+
+K: [annoyed] Mais um dia normal no bairro.   @K
+N: Mas não era um dia normal. Um cliente entrou mancando^cliente.   @Z!   # zumbi de desenho na porta, verde, babando
+A: [nervous] Moço, o senhor tá bem? Tá meio... verde.   @A   %assustado
+N: [dry] O moço não estava bem.   @Z+   # ele avança com os braços pra frente
+N: O Seu Zé, dono do mercado, tomou a decisão mais corajosa da vida dele.   @P
+N: [serious] Trancou a porta por fora^tranca... e fugiu de patinete.   @P!   # Seu Zé de desenho tranca e foge
+A: [shocked] Seu Zé! A gente tá aqui dentro!   @A!   %assustado
+K: [annoyed] Ótimo. Presa no mercado. No meu dia de folga que eu troquei com a Valdirene.   @K
+N: Do lado de fora, a cidade virou um mar de zumbis.   @Z-   # vidro da porta cheio de mãos de desenho
+N: E do lado de dentro, sobraram duas pessoas. A moça do caixa... e o Homem-Aranhudo.   @AK~
+K: [suspicious] Por que você tá sorrindo?   @K
+A: [whispers] Kelly. Isso não é um apocalipse.   @A+   %charme
+A: [flirty] Isso é um encontro.   @A+   %charme
+K: [dry] Eu vou dormir na câmara fria.   @K!
+
+== dia2 | DIA 2 | a barricada | porta
+N: [serious] Dia dois. Regra número um do apocalipse: proteger a entrada.   @G~
+A: [proud] Deixa comigo. Barricada de herói. Engenharia pura.   @A   %apontando
+N: Ele empilhou três carrinhos de compras.   @P
+N: [dry] Os carrinhos tinham rodinha^rodinha.   @P+   # carrinhos saem rolando sozinhos pelo piso
+A: [panicking] Volta! Volta, carrinho! Volta!   @A!   %correndo
+N: A Kelly fez uma barricada em quarenta segundos. Com paletes, freezer e um olhar de desprezo.   @K~
+K: [bored] Pronto. Agora sai da frente que eu vou contar o estoque.   @K
+N: Portanto, o herói decidiu impressionar de outro jeito. Pelo estômago.   @A+
+A: [flirty] Hoje o jantar é por minha conta. Miojo à luz de velas.   @A   %charme
+N: Ele tirou da pochete o seu bem mais precioso. Um isqueiro^isqueiro.   @P+   # isqueiro sai da pochete com brilho: PLANTAR (volta no dia 30)
+A: [proud] Isqueiro de herói. Nunca sai da pochete. Nunca.   @A   %frente
+N: [dry] Mas ninguém avisou o herói que o mercado tinha alarme de incêndio.   @P!
+N: O alarme tocou^alarme. Alto. Muito alto.   @G!   # sirene, luz vermelha girando
+N: E todos os zumbis do bairro descobriram onde ficava o jantar.   @Z-   # rostos de desenho grudando no vidro
+K: [shouting] Desliga isso! Desliga!   @K!
+A: [panicking] Eu não sei desligar! Eu só sei ligar!   @A!   %assustado
+N: [serious] Ela desligou com uma vassourada. Ele ganhou o apelido que ia carregar pelo resto do mês.   @K+
+K: [dry] Valeu, Alarme.   @K
+A: [sad] É Aranhudo.   @A   %sentado
+K: [dry] Valeu, Alarme.   @K!
+
+== dia3 | DIA 3 | o rádio | caixa
+N: [serious] Dia três. O rádio do caixa voltou a funcionar^radio.   @P+
+N: [whispers] Atenção, sobreviventes. Haverá um resgate de helicóptero... daqui a trinta dias.   @P+
+N: [whispers] Façam um sinal de fogo no telhado. No dia trinta. À meia-noite.   @P
+K: [sighs] Trinta dias.   @K+
+K: [dry] Trinta dias... presa com você.   @K
+A: [hopeful] Trinta dias presa comigo!   @A   %charme
+N: Mesma frase. Duas pessoas. Dois sentimentos completamente diferentes.   @AK~
+N: Para chegar ao telhado, só tem um caminho. A escada do depósito^deposito.   @P!   # porta do depósito com corrente
+N: [serious] E o depósito, desde ontem, é o lugar com mais zumbis por metro quadrado da cidade.   @Z+
+A: [nervous] Mas a gente tem trinta dias pra pensar nisso, né? Relaxa.   @A   %frente
+K: [annoyed] Você falou isso do alarme também.   @K
+A: [offended] O alarme foi um acidente técnico!   @A   %apontando
+
+== dia7 | DIA 7 | o disfarce | corredor
+N: [serious] Dia sete. Um problema maior que os zumbis.   @G~
+N: [whispers] As coxinhas acabaram.   @P+   # estufa de coxinha vazia, uma luz piscando
+K: [annoyed] Tinha quarenta coxinhas aqui. Quarenta.   @K!
+A: [nervous] Eu fiz uma reserva estratégica.   @A   %assustado
+K: [annoyed] Onde?   @K+
+A: [sighs] Na barriga.   @A+   %frente
+N: Portanto, alguém precisava buscar comida no depósito. E esse alguém tinha comido quarenta coxinhas.   @AK
+A: [proud] Tudo bem. O herói tem um plano.   @A   %charme
+N: O plano: se disfarçar de zumbi^disfarce.   @A+   # ketchup no rosto, papel higiênico pendurado, braços pra frente
+A: [whispers] Gruuuh. Sou zumbi. Sou igual a vocês. Gruuuh.   @A   %frente
+N: [serious] Ele entrou no depósito. Trinta zumbis viraram para ele ao mesmo tempo^viram.   @Z!
+N: Eles chegaram perto. Mais perto. Cheiraram o Homem-Aranhudo^cheiram...   @Z+
+N: [dry] E foram embora.   @Z-   # PLANTAR: eles cheiram e desistem, parecem com nojo
+A: [excited] Funcionou! Funcionou! O disfarce funcionou!   @A   %apontando
+N: [whispers] Ninguém achou isso estranho. Ainda.   @A+   # a câmera segura um segundo a mais no rosto dele
+N: Ele voltou com quinze pacotes de bolacha, um queijo e um pote de azeitona.   @P
+K: [suspicious] Como você passou por eles?   @K
+A: [proud] Atuação, Kelly. Eu sou um artista.   @A   %charme
+K: [dry] Você é um homem com papel higiênico na cara.   @K
+A: [flirty] Um artista com papel higiênico na cara.   @A+   %charme
+N: [serious] E pela primeira vez em sete dias... a Kelly quase riu^quase.   @K+   # canto da boca sobe, ela disfarça mascando chiclete
+
+== dia10 | DIA 10 | a Valdirene | porta
+N: [serious] Dia dez. Uma cliente conhecida apareceu na porta^valdi.   @Z!   # Valdirene zumbi com o crachá, batendo no vidro
+K: [gasps] Valdirene?   @K!
+N: [dry] A Valdirene, do caixa dois. Ainda de crachá. Ainda batendo o ponto.   @Z+
+K: [sad] Ela me devia vinte reais.   @K
+A: [sad] Sinto muito pela sua perda, Kelly.   @A   %frente
+K: [sighs] Pelos vinte reais ou pela Valdirene?   @K
+A: [nervous] ...pelos dois?   @A   %assustado
+N: Naquela noite, sentados no corredor dos biscoitos, a Kelly falou mais do que em dez dias.   @AK~   %sentado
+K: [sighs] Sabe o que eu queria ser? Tatuadora. Eu desenho bem.   @K+
+K: [dry] Mas aí fiquei no caixa. Uma semana virou seis anos.   @K
+A: [hopeful] Você ainda pode ser. Quando sair daqui.   @A   %sentado
+K: [suspicious] E você? Queria ser o quê?   @K
+A: [proud] Herói, ué. Eu já sou.   @A   %charme
+K: [dry] Você é um cara de pijama vermelho.   @K
+A: [whispers] Um cara de pijama vermelho que te trouxe azeitona.   @A+   %sentado
+N: [serious] A Kelly não respondeu. Mas pegou uma azeitona^azeitona.   @K+
+N: E, num apocalipse, isso é quase um pedido de namoro.   @AK~
+N: Portanto, o herói teve uma ideia. Uma ideia perigosa.   @A+
+A: [flirty] Amanhã... jantar romântico. Corredor das velas^velas.   @A   %charme
+
+== dia11 | DIA 11 | o jantar | corredor
+N: [serious] Dia onze. Corredor sete. Velas aromáticas, de lavanda, com cinquenta por cento de desconto.   @G~   # trinta velas acesas, pétalas de papel
+A: [flirty] Kelly... seja bem-vinda ao restaurante Aranhudo.   @A   %charme
+K: [surprised] Você... acendeu trinta velas?   @K!
+A: [proud] Trinta e duas. Duas são de aniversário. Romance.   @A   %charme
+N: Por um minuto, deu certo. A Kelly sentou. A Kelly sorriu^sorriu.   @K+
+N: [dry] Mas o Homem-Aranhudo tem um talento. Ele consegue estragar até o que está dando certo.   @A
+A: [excited] E agora... a surpresa! Um brinde com champanhe!   @A   %apontando
+N: [dry] Era um extintor^extintor.   @P!   # pó branco cobre a Kelly inteira, câmera gira em volta dela
+N: Pó branco. Na Kelly inteira.   @K~
+K: [whispers] Eu vou te matar. Bem devagar.   @K+
+A: [nervous] O lado bom é que agora você tá combinando com a Valdirene.   @A   %assustado
+N: [serious] Ela ficou três dias sem falar com ele.   @G-
+
+== dia15 | DIA 15 | o pedido de desculpas | caixa
+N: [serious] Dia quinze. Três dias de silêncio.   @G~
+N: O herói só tinha um amigo para desabafar.   @A
+A: [sad] Bolacha, como é que eu faço ela me perdoar?   @A   %sentado
+N: [dry] O Bolacha^gato arranhou ele de novo. O Bolacha não é um bom conselheiro.   @P+
+N: Portanto, ele fez o que todo grande herói faz quando erra. Escreveu no chão. Com ketchup^ketchup.   @G-   # DESCULPA KELLY escrito no piso, o E ao contrário
+K: [suspicious] Você escreveu desculpa com o É ao contrário.   @K
+A: [sad] Faltou ketchup no final. Eu usei mostarda.   @A   %frente
+N: E pela primeira vez em quinze dias...   @K+
+N: [whispers] A Kelly riu^riu.   @K+   # ela ri de verdade, joga a cabeça pra trás
+K: [laughs] Você é muito idiota, Alarme.   @K
+A: [hopeful] Idiota... mas um idiota que você riu.   @A+   %charme
+N: [serious] Mas, enquanto eles riam, ninguém viu a grade da ventilação do teto se mexer^grade.   @P!
+N: [whispers] Um zumbi tinha entrado pelo duto.   @Z+
+K: [screaming] Atrás de você!   @K!
+A: [excited] Hora do herói! Lança-teia!   @A!   %apontando
+N: [dry] O lança-teia do Homem-Aranhudo é um rolo de fita silver tape^fita.   @P+
+N: A fita grudou. No próprio Homem-Aranhudo.   @A   # ele embrulhado na fita, pulando
+A: [panicking] Kelly! Kelly, me ajuda! Eu tô preso em mim mesmo!   @A!   %assustado
+N: A Kelly resolveu com a etiquetadora de preço^etiqueta. Trinta etiquetas. Na testa do zumbi.   @K~
+N: [dry] O zumbi saiu custando quatro e noventa e nove. E foi embora pelo mesmo duto.   @Z-
+A: [sad] Eu ia te salvar.   @A   %sentado
+K: [dry] Você não salva nem um gato.   @K
+N: [serious] O Bolacha concordou.   @P+   # gato arranha ele pela terceira vez
+
+== dia21 | DIA 21 | o treinamento | corredor
+N: [serious] Dia vinte e um. Péssimas notícias.   @G~
+N: A comida acabou. O gerador está falhando^luz.   @P!   # luzes piscando e apagando por setor
+K: [serious] Se a luz apagar, a porta elétrica do depósito destrava sozinha.   @K
+N: [whispers] E todos os zumbis do depósito entram aqui.   @Z+
+A: [nervous] Então a gente precisa chegar no telhado antes disso.   @A   %frente
+K: [annoyed] Pela escada do depósito. Cheio de zumbi. Com você.   @K
+A: [proud] Kelly. Me dá cinco dias. Eu vou virar um herói de verdade.   @A+   %apontando
+N: E assim começou o treinamento mais triste da história do cinema.   @G~   # montagem: música de treino
+N: Supino. Com dois fardos de refrigerante^supino.   @A
+A: [shouting] Força! Foco! Fé!   @A   %frente
+N: [dry] Ele levantou um fardo. O outro levantou ele.   @A-
+N: Corrida. No corredor dos congelados^corrida.   @G!   %correndo
+A: [panicking] Escorregou! Tá escorregando! É gelo!   @A!   %correndo
+N: Treino de reflexo. Com a Kelly jogando laranja^laranja.   @K!
+K: [laughs] Desvia, Alarme!   @K
+N: [dry] Ele não desviou de nenhuma. Doze laranjas. Doze acertos.   @A+   # doze marcas laranja
+N: Mas no quinto dia, uma coisa estranha aconteceu.   @AK~
+N: [whispers] Ele desviou de uma^desviou.   @A+
+A: [excited] Kelly! Kelly, você viu isso?!   @A   %apontando
+K: [laughs] Vi. A próxima acertou o seu nariz.   @K
+N: [serious] Mas a Kelly estava sorrindo. E sorriso no dia vinte e um... já é muita coisa.   @K+
+
+== dia25 | DIA 25 | o fundo do poço | deposito
+N: [serious] Dia vinte e cinco. Faltando cinco dias, a luz apagou de vez^apagou.   @G!   # tudo escuro, só lanternas
+N: A porta do depósito destravou^destrava.   @P+
+N: [whispers] E o mercado inteiro encheu de zumbis.   @Z-
+K: [screaming] Corre! Pro escritório do Seu Zé!   @K!
+A: [panicking] Corre! Corre! Corre!   @A!   %correndo
+N: Eles correram. Mas a Kelly tropeçou num carrinho^tropeca. O mesmo carrinho do dia dois.   @P!   # o carrinho que fugiu volta
+K: [crying] Ai! Meu pé! Torci o pé!   @K+
+N: [serious] Pela primeira vez, o herói não pensou. Só carregou^carrega.   @AK~   # ele leva ela nas costas até o escritório
+N: Trancaram a porta do escritório. Lá fora, os gemidos não paravam.   @G-
+N: [whispers] Naquela noite, no escuro, ninguém fez piada.   @AK+   %sentado
+K: [sad] A gente não vai chegar no telhado. Não comigo assim.   @K+
+A: [sad] Vai sim.   @A   %sentado
+K: [sighs] Sabe por que eu nunca te levei a sério?   @K+
+K: [whispers] Porque você é o único aqui que parece de verdade. E coisa de verdade... machuca.   @K+
+N: [serious] Ele ficou um tempão quieto. O Homem-Aranhudo nunca fica quieto.   @A+   %sentado
+A: [whispers] Kelly... lembra que eu queria que você me achasse herói?   @A+   %sentado
+A: [sighs] Esquece isso. Eu não preciso mais.   @A+   %sentado
+A: [whispers] Eu só preciso que você saia daqui.   @A+   %sentado   # a vontade dele mudou: ele quer o bem dela, não o elogio
+N: [serious] Foi a primeira coisa que ele disse no mês inteiro... sem pose.   @AK-
+
+== dia29 | DIA 29 | de volta ao começo | deposito
+N: [serious] Dia vinte e nove. Faltam vinte e quatro horas.   @G~
+N: Para fazer o sinal de fogo, ele precisava de duas coisas. A escada do depósito e o galão de álcool.   @P
+A: [whispers] Fica aqui, Kelly. Eu volto. Prometo.   @A+   %frente
+K: [sad] Você não sabe nem desligar um alarme.   @K
+A: [proud] Mas eu sei ligar.   @A   %charme   # tira o isqueiro da pochete, brilho (o mesmo do dia 2)
+N: E é aqui que a gente volta para o começo do vídeo.   @G-   # mesmo enquadramento da abertura
+N: [dry] O zumbi da frente era a Valdirene.   @Z!
+A: [panicking] Valdirene! Eu mandei um beijo pra você! Lembra?!   @A!   %assustado
+N: [whispers] A Valdirene não lembrou do beijo. A Valdirene mordeu^mordida.   @Z+   # NHAC, câmera treme
+N: [serious] E aconteceu uma coisa que ninguém esperava.   @A+
+N: [dry] O dente da Valdirene entortou^entortou.   @Z+   # dentes de desenho dobram como borracha, BOING
+A: [surprised] Ué.   @A   %frente
+N: [serious] Lembra do dia sete? Os zumbis não foram embora por causa do disfarce.   @A~
+N: [whispers] Eles foram embora porque desenho... não consegue morder uma coisa de verdade.   @A+
+A: [gasps] Eu sou... imordível!   @A   %apontando
+N: [dry] Essa palavra não existe. Mas ele estava certo.   @A
+A: [excited] Valdirene, com licença. Hoje eu vou ser herói.   @A+   %apontando
+N: Ele saiu do depósito com a escada no ombro, o galão na mão e trinta zumbis mordendo o ar em volta dele.   @G~   # zumbis quicando nele
+N: [serious] Mordiam, entortavam, desistiam.   @Z-
+
+== dia30 | DIA 30 | meia-noite | telhado
+N: [serious] Dia trinta. Onze e cinquenta da noite.   @G~
+N: Faltavam dez minutos para o helicóptero. E o caminho até o telhado tinha cento e quarenta zumbis.   @Z-
+K: [nervous] Não dá. Eu não consigo andar.   @K+
+A: [determined] Não precisa. Sobe nas minhas costas.   @A+   %frente
+K: [suspicious] Você vai atravessar cento e quarenta zumbis com uma pessoa nas costas?   @K
+A: [proud] Eu sou imordível, Kelly. Imordível.   @A   %charme
+K: [dry] Essa palavra não existe.   @K
+A: [flirty] Hoje existe.   @A+   %charme
+N: E o Homem-Aranhudo caminhou^caminha. Devagar. No meio de todos eles.   @AK~   # câmera gira em volta dos dois no meio da horda
+N: [whispers] Os zumbis mordiam o ombro, o braço, a perna... e os dentes entortavam.   @Z+
+K: [whispers] Por que eles não me mordem?   @K+
+A: [whispers] Porque você tá comigo.   @A+   %frente
+N: [serious] Telhado. Onze e cinquenta e nove^telhado.   @G-   # céu noturno, cidade de foto real
+N: Ele tirou da pochete o isqueiro. O mesmo que quase destruiu o mercado no dia dois.   @P+
+A: [whispers] Nunca sai da pochete. Nunca.   @A+   %frente
+N: [serious] O fogo subiu^fogo. E lá no céu, uma luz respondeu^heli.   @G!   # FWOOSH, depois o helicóptero de desenho com holofote
+N: O helicóptero desceu. A Kelly subiu primeiro.   @P
+N: [dry] E aí, o piloto avisou que só cabia mais um passageiro... de cinquenta quilos.   @P+
+A: [sad] Tudo bem. Eu vou pendurado.   @A   %frente
+N: Ele foi pendurado na escadinha. Por quarenta quilômetros.   @G~   # balançando sobre a cidade
+K: [shouting] Aranhudo!   @K
+N: [whispers] Foi a primeira vez que ela chamou ele pelo nome.   @A+
+K: [shy] Você foi herói. De verdade.   @K+
+A: [crying] Repete. Repete que eu não ouvi por causa da hélice.   @A+   %charme
+K: [laughs] Não.   @K
+N: [serious] Ele não ganhou o beijo. Ganhou uma coisa melhor. Um "de verdade".   @AK~
+K: [shy] Me liga quando a gente pousar.   @K
+N: [dry] Ela passou o número. Era o número do mercado.   @P+
+N: Lá embaixo, no mercado vazio, o telefone tocou^telefone. E alguém atendeu.   @P!
+N: [whispers] Atendeu a Valdirene.   @Z+   # Valdirene zumbi com o fone na orelha
+
+== final | E NO HELICÓPTERO... | o gancho | telhado
+N: [serious] E enquanto o helicóptero cruzava a cidade... o piloto tirou o capacete^capacete.   @P+
+N: [whispers] E o piloto não era desenho.   @P+   # só a mão de verdade aparece, sombra
+A: [gasps] Peraí. Tem outro... de verdade?   @A+   %assustado
+N: [serious] Se inscreve no canal. Porque no próximo episódio, o Homem-Aranhudo descobre que não está sozinho.   @G-
+A: [flirty] E Valdirene... desculpa pelo dente.   @A   %charme

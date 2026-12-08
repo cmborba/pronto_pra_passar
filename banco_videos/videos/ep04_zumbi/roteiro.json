@@ -1,0 +1,2177 @@
+{
+ "titulo": "Apocalipse Zumbi: Preso no Mercado com a Moça do Caixa (Dia 1 ao Dia 30)",
+ "formato": {
+  "largura": 1920,
+  "altura": 1080,
+  "fps": 24
+ },
+ "vozes": {
+  "N": {
+   "nome": "Narrador Aranhudo BR 2",
+   "voice_id": "LTIXAb1ZQ86NtBNBezuN"
+  },
+  "A": {
+   "nome": "Aranhudo (voz A)",
+   "voice_id": "YbsGzT7Y9yH8kUPHtGfw"
+  },
+  "K": {
+   "nome": "Kelly caixa (voz C desenhada)",
+   "voice_id": "Hv2wMH5LYVIj5sHYc3Om"
+  }
+ },
+ "modelo_tts": "eleven_v4",
+ "cores_legenda": {
+  "K": "#FF8AD8"
+ },
+ "ritmo": {
+  "zoom_s": 2.6,
+  "fala_no_zoom": 2.3,
+  "fim_nivel": 0.7,
+  "gap": 0.18,
+  "gap_troca": 0.1,
+  "inicio": 0.4,
+  "hold_min": 2.0,
+  "cartao": 6.0,
+  "fim_ultimo": 1.0,
+  "pausa_extra": {}
+ },
+ "musica": [
+  [
+   "tensao",
+   "abertura",
+   "dia7"
+  ],
+  [
+   "romance",
+   "dia10",
+   "dia15"
+  ],
+  [
+   "treino",
+   "dia21",
+   "dia21"
+  ],
+  [
+   "sombrio",
+   "dia25",
+   "dia29"
+  ],
+  [
+   "epico",
+   "dia30",
+   "fim"
+  ]
+ ],
+ "ambiente": {
+  "abertura": "zumbis",
+  "dia1": "rua",
+  "dia2": "zumbis",
+  "dia3": "mercado",
+  "dia7": "mercado",
+  "dia10": "zumbis",
+  "dia11": "mercado",
+  "dia15": "mercado",
+  "dia21": "mercado",
+  "dia25": "zumbis",
+  "dia29": "zumbis",
+  "dia30": "noite",
+  "final": "noite"
+ },
+ "gerar_sfx": {
+  "rua": [
+   "Brazilian neighborhood street morning ambience, distant cars, birds, people chatting far away",
+   14
+  ],
+  "mercado": [
+   "Small empty supermarket at night ambience, fluorescent light hum, refrigerator compressor drone",
+   14
+  ],
+  "zumbis": [
+   "Muffled crowd of cartoon zombies groaning behind a glass door, comedic, continuous",
+   14
+  ],
+  "noite": [
+   "Rooftop at night ambience, wind, distant sirens, far away cartoon zombie groans",
+   14
+  ],
+  "gemido": [
+   "Single cartoon zombie groan, comedic, wet and slow",
+   1.6
+  ],
+  "miau": [
+   "Angry cat hiss and meow",
+   1.2
+  ],
+  "arranhao": [
+   "Cat scratch swipe, three quick cartoon scratches on fabric",
+   0.8
+  ],
+  "alarme": [
+   "Loud fire alarm bell ringing in a supermarket",
+   3.0
+  ],
+  "rodinhas": [
+   "Shopping carts rolling away on tiled floor, rattling wheels, then crash",
+   2.5
+  ],
+  "radio": [
+   "Old portable radio static crackle and tuning",
+   1.5
+  ],
+  "extintor": [
+   "Fire extinguisher powder blast, long whoosh",
+   2.0
+  ],
+  "fita": [
+   "Duct tape pulled off the roll fast, ripping sound",
+   1.2
+  ],
+  "etiqueta": [
+   "Price labeling gun clicking rapidly many times",
+   1.5
+  ],
+  "nhac": [
+   "Cartoon bite chomp, teeth clack loudly",
+   0.6
+  ],
+  "dente": [
+   "Cartoon teeth bending like rubber, springy boing wobble",
+   1.0
+  ],
+  "fogo": [
+   "Fire igniting with a big whoosh, crackling flames",
+   2.0
+  ],
+  "helicoptero": [
+   "Helicopter approaching, rotor blades getting louder",
+   4.0
+  ],
+  "apagar": [
+   "Power outage, electrical hum shutting down, lights clicking off one by one",
+   2.0
+  ],
+  "tranca": [
+   "Heavy metal door lock clank and padlock click",
+   1.0
+  ],
+  "laranja": [
+   "Orange fruit hitting a face, comedic soft thud",
+   0.5
+  ],
+  "grade": [
+   "Metal ventilation grate rattling and creaking",
+   1.5
+  ],
+  "telefone": [
+   "old landline desk phone ringing twice, loud bell",
+   2.6
+  ],
+  "plim": [
+   "magical romantic sparkle chime",
+   1.4
+  ],
+  "whoosh": [
+   "Fast camera whip pan swoosh, short airy whoosh",
+   0.5
+  ]
+ },
+ "gerar_musicas": {
+  "tensao": [
+   "Comedic zombie suspense underscore, plucked pizzicato strings, low brass stabs, spooky but goofy, steady tempo, instrumental, no vocals",
+   180000
+  ],
+  "romance": [
+   "Cheesy romantic Brazilian brega love ballad, smooth saxophone lead, electric keyboard, soft drums, slow tempo, comedic and over the top, instrumental, no vocals",
+   180000
+  ],
+  "treino": [
+   "80s training montage rock, synth and electric guitar, motivational, comedic, fast tempo, instrumental, no vocals",
+   120000
+  ],
+  "sombrio": [
+   "Sad dark ambient piano, slow, emotional, quiet, cinematic, instrumental, no vocals",
+   150000
+  ],
+  "epico": [
+   "Epic heroic orchestral rise with choir and drums, comedic undertone, triumphant ending, instrumental, no vocals",
+   180000
+  ]
+ },
+ "efeitos": [
+  [
+   "gemido",
+   "abertura.valdi",
+   0.6
+  ],
+  [
+   "miau",
+   "dia1.gato",
+   0.5
+  ],
+  [
+   "arranhao",
+   "dia1.arranhao",
+   0.7
+  ],
+  [
+   "radio",
+   "dia1.radio",
+   0.5
+  ],
+  [
+   "gemido",
+   "dia1.cliente",
+   0.6
+  ],
+  [
+   "tranca",
+   "dia1.tranca",
+   0.7
+  ],
+  [
+   "rodinhas",
+   "dia2.rodinha",
+   0.6
+  ],
+  [
+   "plim",
+   "dia2.isqueiro",
+   0.5
+  ],
+  [
+   "alarme",
+   "dia2.alarme",
+   0.35
+  ],
+  [
+   "radio",
+   "dia3.radio",
+   0.5
+  ],
+  [
+   "tranca",
+   "dia3.deposito",
+   0.4
+  ],
+  [
+   "gemido",
+   "dia7.viram",
+   0.6
+  ],
+  [
+   "plim",
+   "dia7.quase",
+   0.4
+  ],
+  [
+   "gemido",
+   "dia10.valdi",
+   0.6
+  ],
+  [
+   "plim",
+   "dia10.azeitona",
+   0.4
+  ],
+  [
+   "plim",
+   "dia11.sorriu",
+   0.4
+  ],
+  [
+   "extintor",
+   "dia11.extintor",
+   0.7
+  ],
+  [
+   "arranhao",
+   "dia15.gato",
+   0.7
+  ],
+  [
+   "plim",
+   "dia15.riu",
+   0.5
+  ],
+  [
+   "grade",
+   "dia15.grade",
+   0.6
+  ],
+  [
+   "fita",
+   "dia15.fita",
+   0.7
+  ],
+  [
+   "etiqueta",
+   "dia15.etiqueta",
+   0.6
+  ],
+  [
+   "apagar",
+   "dia21.luz",
+   0.6
+  ],
+  [
+   "laranja",
+   "dia21.laranja",
+   0.6
+  ],
+  [
+   "apagar",
+   "dia25.apagou",
+   0.7
+  ],
+  [
+   "tranca",
+   "dia25.destrava",
+   0.6
+  ],
+  [
+   "rodinhas",
+   "dia25.tropeca",
+   0.5
+  ],
+  [
+   "nhac",
+   "dia29.mordida",
+   0.8
+  ],
+  [
+   "dente",
+   "dia29.entortou",
+   0.8
+  ],
+  [
+   "gemido",
+   "dia30.caminha",
+   0.5
+  ],
+  [
+   "fogo",
+   "dia30.fogo",
+   0.8
+  ],
+  [
+   "helicoptero",
+   "dia30.heli",
+   0.6
+  ],
+  [
+   "telefone",
+   "dia30.telefone",
+   0.5
+  ]
+ ],
+ "cartao": [
+  "HOMEM-ARANHUDO",
+  "INSCREVA-SE (A VALDIRENE ESTÁ ESPERANDO)"
+ ],
+ "niveis": [
+  {
+   "id": "abertura",
+   "nome": "DIA 29",
+   "sup": "faltam 24 horas",
+   "cenario": "deposito",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia vinte e nove. Faltam vinte e quatro horas para o resgate."
+    ],
+    [
+     "N",
+     "E o Homem-Aranhudo... está prestes a ser mordido."
+    ],
+    [
+     "A",
+     "[panicking] Calma! Calma, gente! Eu sou do bem! Eu tenho até canal!"
+    ],
+    [
+     "N",
+     "[dry] O zumbi da frente é a Valdirene. Do caixa dois."
+    ],
+    [
+     "A",
+     "[panicking] Valdirene, sou eu! Eu te mandei um beijo no vídeo passado!"
+    ],
+    [
+     "N",
+     "[whispers] A Valdirene não lembra do beijo."
+    ],
+    [
+     "N",
+     "[serious] Para entender como ele chegou aqui... a gente precisa voltar. Para o dia um."
+    ]
+   ],
+   "planos": {
+    "0": "G-",
+    "1": "A+",
+    "2": "A",
+    "3": "Z!",
+    "4": "A!",
+    "5": "Z+",
+    "6": "G-"
+   },
+   "poses": {
+    "1": "assustado",
+    "2": "assustado",
+    "4": "assustado"
+   },
+   "notas": {
+    "0": "Aranhudo encurralado na pilha de caixas, cabo de vassoura na mão",
+    "3": "zumbi de desenho com crachá VALDIRENE",
+    "5": "ela abre a boca, câmera chega perto dos dentes",
+    "6": "corta pra tela preta, relógio volta"
+   }
+  },
+  {
+   "id": "dia1",
+   "nome": "DIA 1",
+   "sup": "o último dia normal",
+   "cenario": "rua",
+   "falas": [
+    [
+     "N",
+     "[serious] Neste mundo, todas as pessoas são desenho."
+    ],
+    [
+     "N",
+     "Menos uma."
+    ],
+    [
+     "A",
+     "[proud] Bom dia, bairro! O herói chegou!"
+    ],
+    [
+     "N",
+     "[dry] Ninguém respondeu. Ninguém nunca responde."
+    ],
+    [
+     "N",
+     "Ele é o único homem de verdade num mundo de desenho. E, por isso mesmo, ninguém leva ele a sério."
+    ],
+    [
+     "A",
+     "[offended] Levam sim. Ontem um cachorro latiu pra mim. Respeito."
+    ],
+    [
+     "N",
+     "Todo dia, às oito da manhã, ele vem ao Mercado do Seu Zé. Não para comprar."
+    ],
+    [
+     "N",
+     "[whispers] Para ver ela."
+    ],
+    [
+     "N",
+     "Kelly. Caixa número três. Masca chiclete desde 2019."
+    ],
+    [
+     "K",
+     "[bored] Próximo."
+    ],
+    [
+     "A",
+     "[flirty] Bom dia, Kelly. Uma coxinha... e o seu sorriso."
+    ],
+    [
+     "K",
+     "[bored] O sorriso tá em falta. Sete e noventa e oito."
+    ],
+    [
+     "N",
+     "[serious] Mas naquela manhã, alguém precisou de um herói de verdade."
+    ],
+    [
+     "N",
+     "O Bolacha. Gato oficial do mercado. Preso no alto da prateleira de ração."
+    ],
+    [
+     "A",
+     "[excited] Deixa comigo! Isso é trabalho pro Homem-Aranhudo!"
+    ],
+    [
+     "N",
+     "[dry] Ele escalou a prateleira. A prateleira escalou ele de volta."
+    ],
+    [
+     "N",
+     "Mas o gato foi salvo."
+    ],
+    [
+     "N",
+     "E o gato agradeceu do jeito dele."
+    ],
+    [
+     "A",
+     "[sighs] Ai. Valeu, Bolacha. Eu também te amo."
+    ],
+    [
+     "K",
+     "[dry] Você derrubou o corredor inteiro."
+    ],
+    [
+     "A",
+     "[hopeful] Mas eu fui herói, né? Fala que eu fui herói."
+    ],
+    [
+     "K",
+     "[bored] Próximo."
+    ],
+    [
+     "A",
+     "[sighs] Um dia. Uma vez só. Eu só queria que ela me achasse herói."
+    ],
+    [
+     "N",
+     "[serious] Foi exatamente nesse momento... que o rádio do caixa tocou."
+    ],
+    [
+     "N",
+     "[whispers] Alerta. Um surto desconhecido. As pessoas estão... mordendo outras pessoas."
+    ],
+    [
+     "K",
+     "[annoyed] Mais um dia normal no bairro."
+    ],
+    [
+     "N",
+     "Mas não era um dia normal. Um cliente entrou mancando."
+    ],
+    [
+     "A",
+     "[nervous] Moço, o senhor tá bem? Tá meio... verde."
+    ],
+    [
+     "N",
+     "[dry] O moço não estava bem."
+    ],
+    [
+     "N",
+     "O Seu Zé, dono do mercado, tomou a decisão mais corajosa da vida dele."
+    ],
+    [
+     "N",
+     "[serious] Trancou a porta por fora... e fugiu de patinete."
+    ],
+    [
+     "A",
+     "[shocked] Seu Zé! A gente tá aqui dentro!"
+    ],
+    [
+     "K",
+     "[annoyed] Ótimo. Presa no mercado. No meu dia de folga que eu troquei com a Valdirene."
+    ],
+    [
+     "N",
+     "Do lado de fora, a cidade virou um mar de zumbis."
+    ],
+    [
+     "N",
+     "E do lado de dentro, sobraram duas pessoas. A moça do caixa... e o Homem-Aranhudo."
+    ],
+    [
+     "K",
+     "[suspicious] Por que você tá sorrindo?"
+    ],
+    [
+     "A",
+     "[whispers] Kelly. Isso não é um apocalipse."
+    ],
+    [
+     "A",
+     "[flirty] Isso é um encontro."
+    ],
+    [
+     "K",
+     "[dry] Eu vou dormir na câmara fria."
+    ]
+   ],
+   "planos": {
+    "0": "G~",
+    "1": "A+",
+    "2": "A",
+    "3": "G-",
+    "4": "A",
+    "5": "A",
+    "6": "P+",
+    "7": "K!",
+    "8": "K+",
+    "9": "K",
+    "10": "AK",
+    "11": "K",
+    "12": "P!",
+    "13": "P+",
+    "14": "A",
+    "15": "G",
+    "16": "P",
+    "17": "A+",
+    "18": "A",
+    "19": "K",
+    "20": "AK",
+    "21": "K!",
+    "22": "A+",
+    "23": "P!",
+    "24": "P+",
+    "25": "K",
+    "26": "Z!",
+    "27": "A",
+    "28": "Z+",
+    "29": "P",
+    "30": "P!",
+    "31": "A!",
+    "32": "K",
+    "33": "Z-",
+    "34": "AK~",
+    "35": "K",
+    "36": "A+",
+    "37": "A+",
+    "38": "K!"
+   },
+   "poses": {
+    "1": "frente",
+    "2": "charme",
+    "5": "apontando",
+    "10": "charme",
+    "14": "apontando",
+    "18": "frente",
+    "20": "charme",
+    "22": "sentado",
+    "27": "assustado",
+    "31": "assustado",
+    "36": "charme",
+    "37": "charme"
+   },
+   "notas": {
+    "0": "rua de foto real, gente de desenho passando",
+    "3": "um desenho atravessa a rua de costas pra ele",
+    "6": "fachada do mercado",
+    "12": "gato do mercado preso no alto da prateleira",
+    "15": "prateleira tomba devagar, latas rolando",
+    "17": "arranhão na cara, três riscos",
+    "22": "o \"eu quero\" dele: frase que volta",
+    "23": "radinho de pilha no caixa",
+    "26": "zumbi de desenho na porta, verde, babando",
+    "28": "ele avança com os braços pra frente",
+    "30": "Seu Zé de desenho tranca e foge",
+    "33": "vidro da porta cheio de mãos de desenho"
+   }
+  },
+  {
+   "id": "dia2",
+   "nome": "DIA 2",
+   "sup": "a barricada",
+   "cenario": "porta",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia dois. Regra número um do apocalipse: proteger a entrada."
+    ],
+    [
+     "A",
+     "[proud] Deixa comigo. Barricada de herói. Engenharia pura."
+    ],
+    [
+     "N",
+     "Ele empilhou três carrinhos de compras."
+    ],
+    [
+     "N",
+     "[dry] Os carrinhos tinham rodinha."
+    ],
+    [
+     "A",
+     "[panicking] Volta! Volta, carrinho! Volta!"
+    ],
+    [
+     "N",
+     "A Kelly fez uma barricada em quarenta segundos. Com paletes, freezer e um olhar de desprezo."
+    ],
+    [
+     "K",
+     "[bored] Pronto. Agora sai da frente que eu vou contar o estoque."
+    ],
+    [
+     "N",
+     "Portanto, o herói decidiu impressionar de outro jeito. Pelo estômago."
+    ],
+    [
+     "A",
+     "[flirty] Hoje o jantar é por minha conta. Miojo à luz de velas."
+    ],
+    [
+     "N",
+     "Ele tirou da pochete o seu bem mais precioso. Um isqueiro."
+    ],
+    [
+     "A",
+     "[proud] Isqueiro de herói. Nunca sai da pochete. Nunca."
+    ],
+    [
+     "N",
+     "[dry] Mas ninguém avisou o herói que o mercado tinha alarme de incêndio."
+    ],
+    [
+     "N",
+     "O alarme tocou. Alto. Muito alto."
+    ],
+    [
+     "N",
+     "E todos os zumbis do bairro descobriram onde ficava o jantar."
+    ],
+    [
+     "K",
+     "[shouting] Desliga isso! Desliga!"
+    ],
+    [
+     "A",
+     "[panicking] Eu não sei desligar! Eu só sei ligar!"
+    ],
+    [
+     "N",
+     "[serious] Ela desligou com uma vassourada. Ele ganhou o apelido que ia carregar pelo resto do mês."
+    ],
+    [
+     "K",
+     "[dry] Valeu, Alarme."
+    ],
+    [
+     "A",
+     "[sad] É Aranhudo."
+    ],
+    [
+     "K",
+     "[dry] Valeu, Alarme."
+    ]
+   ],
+   "planos": {
+    "0": "G~",
+    "1": "A",
+    "2": "P",
+    "3": "P+",
+    "4": "A!",
+    "5": "K~",
+    "6": "K",
+    "7": "A+",
+    "8": "A",
+    "9": "P+",
+    "10": "A",
+    "11": "P!",
+    "12": "G!",
+    "13": "Z-",
+    "14": "K!",
+    "15": "A!",
+    "16": "K+",
+    "17": "K",
+    "18": "A",
+    "19": "K!"
+   },
+   "poses": {
+    "1": "apontando",
+    "4": "correndo",
+    "8": "charme",
+    "10": "frente",
+    "15": "assustado",
+    "18": "sentado"
+   },
+   "notas": {
+    "3": "carrinhos saem rolando sozinhos pelo piso",
+    "9": "isqueiro sai da pochete com brilho: PLANTAR (volta no dia 30)",
+    "12": "sirene, luz vermelha girando",
+    "13": "rostos de desenho grudando no vidro"
+   }
+  },
+  {
+   "id": "dia3",
+   "nome": "DIA 3",
+   "sup": "o rádio",
+   "cenario": "caixa",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia três. O rádio do caixa voltou a funcionar."
+    ],
+    [
+     "N",
+     "[whispers] Atenção, sobreviventes. Haverá um resgate de helicóptero... daqui a trinta dias."
+    ],
+    [
+     "N",
+     "[whispers] Façam um sinal de fogo no telhado. No dia trinta. À meia-noite."
+    ],
+    [
+     "K",
+     "[sighs] Trinta dias."
+    ],
+    [
+     "K",
+     "[dry] Trinta dias... presa com você."
+    ],
+    [
+     "A",
+     "[hopeful] Trinta dias presa comigo!"
+    ],
+    [
+     "N",
+     "Mesma frase. Duas pessoas. Dois sentimentos completamente diferentes."
+    ],
+    [
+     "N",
+     "Para chegar ao telhado, só tem um caminho. A escada do depósito."
+    ],
+    [
+     "N",
+     "[serious] E o depósito, desde ontem, é o lugar com mais zumbis por metro quadrado da cidade."
+    ],
+    [
+     "A",
+     "[nervous] Mas a gente tem trinta dias pra pensar nisso, né? Relaxa."
+    ],
+    [
+     "K",
+     "[annoyed] Você falou isso do alarme também."
+    ],
+    [
+     "A",
+     "[offended] O alarme foi um acidente técnico!"
+    ]
+   ],
+   "planos": {
+    "0": "P+",
+    "1": "P+",
+    "2": "P",
+    "3": "K+",
+    "4": "K",
+    "5": "A",
+    "6": "AK~",
+    "7": "P!",
+    "8": "Z+",
+    "9": "A",
+    "10": "K",
+    "11": "A"
+   },
+   "poses": {
+    "5": "charme",
+    "9": "frente",
+    "11": "apontando"
+   },
+   "notas": {
+    "7": "porta do depósito com corrente"
+   }
+  },
+  {
+   "id": "dia7",
+   "nome": "DIA 7",
+   "sup": "o disfarce",
+   "cenario": "corredor",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia sete. Um problema maior que os zumbis."
+    ],
+    [
+     "N",
+     "[whispers] As coxinhas acabaram."
+    ],
+    [
+     "K",
+     "[annoyed] Tinha quarenta coxinhas aqui. Quarenta."
+    ],
+    [
+     "A",
+     "[nervous] Eu fiz uma reserva estratégica."
+    ],
+    [
+     "K",
+     "[annoyed] Onde?"
+    ],
+    [
+     "A",
+     "[sighs] Na barriga."
+    ],
+    [
+     "N",
+     "Portanto, alguém precisava buscar comida no depósito. E esse alguém tinha comido quarenta coxinhas."
+    ],
+    [
+     "A",
+     "[proud] Tudo bem. O herói tem um plano."
+    ],
+    [
+     "N",
+     "O plano: se disfarçar de zumbi."
+    ],
+    [
+     "A",
+     "[whispers] Gruuuh. Sou zumbi. Sou igual a vocês. Gruuuh."
+    ],
+    [
+     "N",
+     "[serious] Ele entrou no depósito. Trinta zumbis viraram para ele ao mesmo tempo."
+    ],
+    [
+     "N",
+     "Eles chegaram perto. Mais perto. Cheiraram o Homem-Aranhudo..."
+    ],
+    [
+     "N",
+     "[dry] E foram embora."
+    ],
+    [
+     "A",
+     "[excited] Funcionou! Funcionou! O disfarce funcionou!"
+    ],
+    [
+     "N",
+     "[whispers] Ninguém achou isso estranho. Ainda."
+    ],
+    [
+     "N",
+     "Ele voltou com quinze pacotes de bolacha, um queijo e um pote de azeitona."
+    ],
+    [
+     "K",
+     "[suspicious] Como você passou por eles?"
+    ],
+    [
+     "A",
+     "[proud] Atuação, Kelly. Eu sou um artista."
+    ],
+    [
+     "K",
+     "[dry] Você é um homem com papel higiênico na cara."
+    ],
+    [
+     "A",
+     "[flirty] Um artista com papel higiênico na cara."
+    ],
+    [
+     "N",
+     "[serious] E pela primeira vez em sete dias... a Kelly quase riu."
+    ]
+   ],
+   "planos": {
+    "0": "G~",
+    "1": "P+",
+    "2": "K!",
+    "3": "A",
+    "4": "K+",
+    "5": "A+",
+    "6": "AK",
+    "7": "A",
+    "8": "A+",
+    "9": "A",
+    "10": "Z!",
+    "11": "Z+",
+    "12": "Z-",
+    "13": "A",
+    "14": "A+",
+    "15": "P",
+    "16": "K",
+    "17": "A",
+    "18": "K",
+    "19": "A+",
+    "20": "K+"
+   },
+   "poses": {
+    "3": "assustado",
+    "5": "frente",
+    "7": "charme",
+    "9": "frente",
+    "13": "apontando",
+    "17": "charme",
+    "19": "charme"
+   },
+   "notas": {
+    "1": "estufa de coxinha vazia, uma luz piscando",
+    "8": "ketchup no rosto, papel higiênico pendurado, braços pra frente",
+    "12": "PLANTAR: eles cheiram e desistem, parecem com nojo",
+    "14": "a câmera segura um segundo a mais no rosto dele",
+    "20": "canto da boca sobe, ela disfarça mascando chiclete"
+   }
+  },
+  {
+   "id": "dia10",
+   "nome": "DIA 10",
+   "sup": "a Valdirene",
+   "cenario": "porta",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia dez. Uma cliente conhecida apareceu na porta."
+    ],
+    [
+     "K",
+     "[gasps] Valdirene?"
+    ],
+    [
+     "N",
+     "[dry] A Valdirene, do caixa dois. Ainda de crachá. Ainda batendo o ponto."
+    ],
+    [
+     "K",
+     "[sad] Ela me devia vinte reais."
+    ],
+    [
+     "A",
+     "[sad] Sinto muito pela sua perda, Kelly."
+    ],
+    [
+     "K",
+     "[sighs] Pelos vinte reais ou pela Valdirene?"
+    ],
+    [
+     "A",
+     "[nervous] ...pelos dois?"
+    ],
+    [
+     "N",
+     "Naquela noite, sentados no corredor dos biscoitos, a Kelly falou mais do que em dez dias."
+    ],
+    [
+     "K",
+     "[sighs] Sabe o que eu queria ser? Tatuadora. Eu desenho bem."
+    ],
+    [
+     "K",
+     "[dry] Mas aí fiquei no caixa. Uma semana virou seis anos."
+    ],
+    [
+     "A",
+     "[hopeful] Você ainda pode ser. Quando sair daqui."
+    ],
+    [
+     "K",
+     "[suspicious] E você? Queria ser o quê?"
+    ],
+    [
+     "A",
+     "[proud] Herói, ué. Eu já sou."
+    ],
+    [
+     "K",
+     "[dry] Você é um cara de pijama vermelho."
+    ],
+    [
+     "A",
+     "[whispers] Um cara de pijama vermelho que te trouxe azeitona."
+    ],
+    [
+     "N",
+     "[serious] A Kelly não respondeu. Mas pegou uma azeitona."
+    ],
+    [
+     "N",
+     "E, num apocalipse, isso é quase um pedido de namoro."
+    ],
+    [
+     "N",
+     "Portanto, o herói teve uma ideia. Uma ideia perigosa."
+    ],
+    [
+     "A",
+     "[flirty] Amanhã... jantar romântico. Corredor das velas."
+    ]
+   ],
+   "planos": {
+    "0": "Z!",
+    "1": "K!",
+    "2": "Z+",
+    "3": "K",
+    "4": "A",
+    "5": "K",
+    "6": "A",
+    "7": "AK~",
+    "8": "K+",
+    "9": "K",
+    "10": "A",
+    "11": "K",
+    "12": "A",
+    "13": "K",
+    "14": "A+",
+    "15": "K+",
+    "16": "AK~",
+    "17": "A+",
+    "18": "A"
+   },
+   "poses": {
+    "4": "frente",
+    "6": "assustado",
+    "7": "sentado",
+    "10": "sentado",
+    "12": "charme",
+    "14": "sentado",
+    "18": "charme"
+   },
+   "notas": {
+    "0": "Valdirene zumbi com o crachá, batendo no vidro"
+   }
+  },
+  {
+   "id": "dia11",
+   "nome": "DIA 11",
+   "sup": "o jantar",
+   "cenario": "corredor",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia onze. Corredor sete. Velas aromáticas, de lavanda, com cinquenta por cento de desconto."
+    ],
+    [
+     "A",
+     "[flirty] Kelly... seja bem-vinda ao restaurante Aranhudo."
+    ],
+    [
+     "K",
+     "[surprised] Você... acendeu trinta velas?"
+    ],
+    [
+     "A",
+     "[proud] Trinta e duas. Duas são de aniversário. Romance."
+    ],
+    [
+     "N",
+     "Por um minuto, deu certo. A Kelly sentou. A Kelly sorriu."
+    ],
+    [
+     "N",
+     "[dry] Mas o Homem-Aranhudo tem um talento. Ele consegue estragar até o que está dando certo."
+    ],
+    [
+     "A",
+     "[excited] E agora... a surpresa! Um brinde com champanhe!"
+    ],
+    [
+     "N",
+     "[dry] Era um extintor."
+    ],
+    [
+     "N",
+     "Pó branco. Na Kelly inteira."
+    ],
+    [
+     "K",
+     "[whispers] Eu vou te matar. Bem devagar."
+    ],
+    [
+     "A",
+     "[nervous] O lado bom é que agora você tá combinando com a Valdirene."
+    ],
+    [
+     "N",
+     "[serious] Ela ficou três dias sem falar com ele."
+    ]
+   ],
+   "planos": {
+    "0": "G~",
+    "1": "A",
+    "2": "K!",
+    "3": "A",
+    "4": "K+",
+    "5": "A",
+    "6": "A",
+    "7": "P!",
+    "8": "K~",
+    "9": "K+",
+    "10": "A",
+    "11": "G-"
+   },
+   "poses": {
+    "1": "charme",
+    "3": "charme",
+    "6": "apontando",
+    "10": "assustado"
+   },
+   "notas": {
+    "0": "trinta velas acesas, pétalas de papel",
+    "7": "pó branco cobre a Kelly inteira, câmera gira em volta dela"
+   }
+  },
+  {
+   "id": "dia15",
+   "nome": "DIA 15",
+   "sup": "o pedido de desculpas",
+   "cenario": "caixa",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia quinze. Três dias de silêncio."
+    ],
+    [
+     "N",
+     "O herói só tinha um amigo para desabafar."
+    ],
+    [
+     "A",
+     "[sad] Bolacha, como é que eu faço ela me perdoar?"
+    ],
+    [
+     "N",
+     "[dry] O Bolacha arranhou ele de novo. O Bolacha não é um bom conselheiro."
+    ],
+    [
+     "N",
+     "Portanto, ele fez o que todo grande herói faz quando erra. Escreveu no chão. Com ketchup."
+    ],
+    [
+     "K",
+     "[suspicious] Você escreveu desculpa com o É ao contrário."
+    ],
+    [
+     "A",
+     "[sad] Faltou ketchup no final. Eu usei mostarda."
+    ],
+    [
+     "N",
+     "E pela primeira vez em quinze dias..."
+    ],
+    [
+     "N",
+     "[whispers] A Kelly riu."
+    ],
+    [
+     "K",
+     "[laughs] Você é muito idiota, Alarme."
+    ],
+    [
+     "A",
+     "[hopeful] Idiota... mas um idiota que você riu."
+    ],
+    [
+     "N",
+     "[serious] Mas, enquanto eles riam, ninguém viu a grade da ventilação do teto se mexer."
+    ],
+    [
+     "N",
+     "[whispers] Um zumbi tinha entrado pelo duto."
+    ],
+    [
+     "K",
+     "[screaming] Atrás de você!"
+    ],
+    [
+     "A",
+     "[excited] Hora do herói! Lança-teia!"
+    ],
+    [
+     "N",
+     "[dry] O lança-teia do Homem-Aranhudo é um rolo de fita silver tape."
+    ],
+    [
+     "N",
+     "A fita grudou. No próprio Homem-Aranhudo."
+    ],
+    [
+     "A",
+     "[panicking] Kelly! Kelly, me ajuda! Eu tô preso em mim mesmo!"
+    ],
+    [
+     "N",
+     "A Kelly resolveu com a etiquetadora de preço. Trinta etiquetas. Na testa do zumbi."
+    ],
+    [
+     "N",
+     "[dry] O zumbi saiu custando quatro e noventa e nove. E foi embora pelo mesmo duto."
+    ],
+    [
+     "A",
+     "[sad] Eu ia te salvar."
+    ],
+    [
+     "K",
+     "[dry] Você não salva nem um gato."
+    ],
+    [
+     "N",
+     "[serious] O Bolacha concordou."
+    ]
+   ],
+   "planos": {
+    "0": "G~",
+    "1": "A",
+    "2": "A",
+    "3": "P+",
+    "4": "G-",
+    "5": "K",
+    "6": "A",
+    "7": "K+",
+    "8": "K+",
+    "9": "K",
+    "10": "A+",
+    "11": "P!",
+    "12": "Z+",
+    "13": "K!",
+    "14": "A!",
+    "15": "P+",
+    "16": "A",
+    "17": "A!",
+    "18": "K~",
+    "19": "Z-",
+    "20": "A",
+    "21": "K",
+    "22": "P+"
+   },
+   "poses": {
+    "2": "sentado",
+    "6": "frente",
+    "10": "charme",
+    "14": "apontando",
+    "17": "assustado",
+    "20": "sentado"
+   },
+   "notas": {
+    "4": "DESCULPA KELLY escrito no piso, o E ao contrário",
+    "8": "ela ri de verdade, joga a cabeça pra trás",
+    "16": "ele embrulhado na fita, pulando",
+    "22": "gato arranha ele pela terceira vez"
+   }
+  },
+  {
+   "id": "dia21",
+   "nome": "DIA 21",
+   "sup": "o treinamento",
+   "cenario": "corredor",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia vinte e um. Péssimas notícias."
+    ],
+    [
+     "N",
+     "A comida acabou. O gerador está falhando."
+    ],
+    [
+     "K",
+     "[serious] Se a luz apagar, a porta elétrica do depósito destrava sozinha."
+    ],
+    [
+     "N",
+     "[whispers] E todos os zumbis do depósito entram aqui."
+    ],
+    [
+     "A",
+     "[nervous] Então a gente precisa chegar no telhado antes disso."
+    ],
+    [
+     "K",
+     "[annoyed] Pela escada do depósito. Cheio de zumbi. Com você."
+    ],
+    [
+     "A",
+     "[proud] Kelly. Me dá cinco dias. Eu vou virar um herói de verdade."
+    ],
+    [
+     "N",
+     "E assim começou o treinamento mais triste da história do cinema."
+    ],
+    [
+     "N",
+     "Supino. Com dois fardos de refrigerante."
+    ],
+    [
+     "A",
+     "[shouting] Força! Foco! Fé!"
+    ],
+    [
+     "N",
+     "[dry] Ele levantou um fardo. O outro levantou ele."
+    ],
+    [
+     "N",
+     "Corrida. No corredor dos congelados."
+    ],
+    [
+     "A",
+     "[panicking] Escorregou! Tá escorregando! É gelo!"
+    ],
+    [
+     "N",
+     "Treino de reflexo. Com a Kelly jogando laranja."
+    ],
+    [
+     "K",
+     "[laughs] Desvia, Alarme!"
+    ],
+    [
+     "N",
+     "[dry] Ele não desviou de nenhuma. Doze laranjas. Doze acertos."
+    ],
+    [
+     "N",
+     "Mas no quinto dia, uma coisa estranha aconteceu."
+    ],
+    [
+     "N",
+     "[whispers] Ele desviou de uma."
+    ],
+    [
+     "A",
+     "[excited] Kelly! Kelly, você viu isso?!"
+    ],
+    [
+     "K",
+     "[laughs] Vi. A próxima acertou o seu nariz."
+    ],
+    [
+     "N",
+     "[serious] Mas a Kelly estava sorrindo. E sorriso no dia vinte e um... já é muita coisa."
+    ]
+   ],
+   "planos": {
+    "0": "G~",
+    "1": "P!",
+    "2": "K",
+    "3": "Z+",
+    "4": "A",
+    "5": "K",
+    "6": "A+",
+    "7": "G~",
+    "8": "A",
+    "9": "A",
+    "10": "A-",
+    "11": "G!",
+    "12": "A!",
+    "13": "K!",
+    "14": "K",
+    "15": "A+",
+    "16": "AK~",
+    "17": "A+",
+    "18": "A",
+    "19": "K",
+    "20": "K+"
+   },
+   "poses": {
+    "4": "frente",
+    "6": "apontando",
+    "9": "frente",
+    "11": "correndo",
+    "12": "correndo",
+    "18": "apontando"
+   },
+   "notas": {
+    "1": "luzes piscando e apagando por setor",
+    "7": "montagem: música de treino",
+    "15": "doze marcas laranja"
+   }
+  },
+  {
+   "id": "dia25",
+   "nome": "DIA 25",
+   "sup": "o fundo do poço",
+   "cenario": "deposito",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia vinte e cinco. Faltando cinco dias, a luz apagou de vez."
+    ],
+    [
+     "N",
+     "A porta do depósito destravou."
+    ],
+    [
+     "N",
+     "[whispers] E o mercado inteiro encheu de zumbis."
+    ],
+    [
+     "K",
+     "[screaming] Corre! Pro escritório do Seu Zé!"
+    ],
+    [
+     "A",
+     "[panicking] Corre! Corre! Corre!"
+    ],
+    [
+     "N",
+     "Eles correram. Mas a Kelly tropeçou num carrinho. O mesmo carrinho do dia dois."
+    ],
+    [
+     "K",
+     "[crying] Ai! Meu pé! Torci o pé!"
+    ],
+    [
+     "N",
+     "[serious] Pela primeira vez, o herói não pensou. Só carregou."
+    ],
+    [
+     "N",
+     "Trancaram a porta do escritório. Lá fora, os gemidos não paravam."
+    ],
+    [
+     "N",
+     "[whispers] Naquela noite, no escuro, ninguém fez piada."
+    ],
+    [
+     "K",
+     "[sad] A gente não vai chegar no telhado. Não comigo assim."
+    ],
+    [
+     "A",
+     "[sad] Vai sim."
+    ],
+    [
+     "K",
+     "[sighs] Sabe por que eu nunca te levei a sério?"
+    ],
+    [
+     "K",
+     "[whispers] Porque você é o único aqui que parece de verdade. E coisa de verdade... machuca."
+    ],
+    [
+     "N",
+     "[serious] Ele ficou um tempão quieto. O Homem-Aranhudo nunca fica quieto."
+    ],
+    [
+     "A",
+     "[whispers] Kelly... lembra que eu queria que você me achasse herói?"
+    ],
+    [
+     "A",
+     "[sighs] Esquece isso. Eu não preciso mais."
+    ],
+    [
+     "A",
+     "[whispers] Eu só preciso que você saia daqui."
+    ],
+    [
+     "N",
+     "[serious] Foi a primeira coisa que ele disse no mês inteiro... sem pose."
+    ]
+   ],
+   "planos": {
+    "0": "G!",
+    "1": "P+",
+    "2": "Z-",
+    "3": "K!",
+    "4": "A!",
+    "5": "P!",
+    "6": "K+",
+    "7": "AK~",
+    "8": "G-",
+    "9": "AK+",
+    "10": "K+",
+    "11": "A",
+    "12": "K+",
+    "13": "K+",
+    "14": "A+",
+    "15": "A+",
+    "16": "A+",
+    "17": "A+",
+    "18": "AK-"
+   },
+   "poses": {
+    "4": "correndo",
+    "9": "sentado",
+    "11": "sentado",
+    "14": "sentado",
+    "15": "sentado",
+    "16": "sentado",
+    "17": "sentado"
+   },
+   "notas": {
+    "0": "tudo escuro, só lanternas",
+    "5": "o carrinho que fugiu volta",
+    "7": "ele leva ela nas costas até o escritório",
+    "17": "a vontade dele mudou: ele quer o bem dela, não o elogio"
+   }
+  },
+  {
+   "id": "dia29",
+   "nome": "DIA 29",
+   "sup": "de volta ao começo",
+   "cenario": "deposito",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia vinte e nove. Faltam vinte e quatro horas."
+    ],
+    [
+     "N",
+     "Para fazer o sinal de fogo, ele precisava de duas coisas. A escada do depósito e o galão de álcool."
+    ],
+    [
+     "A",
+     "[whispers] Fica aqui, Kelly. Eu volto. Prometo."
+    ],
+    [
+     "K",
+     "[sad] Você não sabe nem desligar um alarme."
+    ],
+    [
+     "A",
+     "[proud] Mas eu sei ligar."
+    ],
+    [
+     "N",
+     "E é aqui que a gente volta para o começo do vídeo."
+    ],
+    [
+     "N",
+     "[dry] O zumbi da frente era a Valdirene."
+    ],
+    [
+     "A",
+     "[panicking] Valdirene! Eu mandei um beijo pra você! Lembra?!"
+    ],
+    [
+     "N",
+     "[whispers] A Valdirene não lembrou do beijo. A Valdirene mordeu."
+    ],
+    [
+     "N",
+     "[serious] E aconteceu uma coisa que ninguém esperava."
+    ],
+    [
+     "N",
+     "[dry] O dente da Valdirene entortou."
+    ],
+    [
+     "A",
+     "[surprised] Ué."
+    ],
+    [
+     "N",
+     "[serious] Lembra do dia sete? Os zumbis não foram embora por causa do disfarce."
+    ],
+    [
+     "N",
+     "[whispers] Eles foram embora porque desenho... não consegue morder uma coisa de verdade."
+    ],
+    [
+     "A",
+     "[gasps] Eu sou... imordível!"
+    ],
+    [
+     "N",
+     "[dry] Essa palavra não existe. Mas ele estava certo."
+    ],
+    [
+     "A",
+     "[excited] Valdirene, com licença. Hoje eu vou ser herói."
+    ],
+    [
+     "N",
+     "Ele saiu do depósito com a escada no ombro, o galão na mão e trinta zumbis mordendo o ar em volta dele."
+    ],
+    [
+     "N",
+     "[serious] Mordiam, entortavam, desistiam."
+    ]
+   ],
+   "planos": {
+    "0": "G~",
+    "1": "P",
+    "2": "A+",
+    "3": "K",
+    "4": "A",
+    "5": "G-",
+    "6": "Z!",
+    "7": "A!",
+    "8": "Z+",
+    "9": "A+",
+    "10": "Z+",
+    "11": "A",
+    "12": "A~",
+    "13": "A+",
+    "14": "A",
+    "15": "A",
+    "16": "A+",
+    "17": "G~",
+    "18": "Z-"
+   },
+   "poses": {
+    "2": "frente",
+    "4": "charme",
+    "7": "assustado",
+    "11": "frente",
+    "14": "apontando",
+    "16": "apontando"
+   },
+   "notas": {
+    "4": "tira o isqueiro da pochete, brilho (o mesmo do dia 2)",
+    "5": "mesmo enquadramento da abertura",
+    "8": "NHAC, câmera treme",
+    "10": "dentes de desenho dobram como borracha, BOING",
+    "17": "zumbis quicando nele"
+   }
+  },
+  {
+   "id": "dia30",
+   "nome": "DIA 30",
+   "sup": "meia-noite",
+   "cenario": "telhado",
+   "falas": [
+    [
+     "N",
+     "[serious] Dia trinta. Onze e cinquenta da noite."
+    ],
+    [
+     "N",
+     "Faltavam dez minutos para o helicóptero. E o caminho até o telhado tinha cento e quarenta zumbis."
+    ],
+    [
+     "K",
+     "[nervous] Não dá. Eu não consigo andar."
+    ],
+    [
+     "A",
+     "[determined] Não precisa. Sobe nas minhas costas."
+    ],
+    [
+     "K",
+     "[suspicious] Você vai atravessar cento e quarenta zumbis com uma pessoa nas costas?"
+    ],
+    [
+     "A",
+     "[proud] Eu sou imordível, Kelly. Imordível."
+    ],
+    [
+     "K",
+     "[dry] Essa palavra não existe."
+    ],
+    [
+     "A",
+     "[flirty] Hoje existe."
+    ],
+    [
+     "N",
+     "E o Homem-Aranhudo caminhou. Devagar. No meio de todos eles."
+    ],
+    [
+     "N",
+     "[whispers] Os zumbis mordiam o ombro, o braço, a perna... e os dentes entortavam."
+    ],
+    [
+     "K",
+     "[whispers] Por que eles não me mordem?"
+    ],
+    [
+     "A",
+     "[whispers] Porque você tá comigo."
+    ],
+    [
+     "N",
+     "[serious] Telhado. Onze e cinquenta e nove."
+    ],
+    [
+     "N",
+     "Ele tirou da pochete o isqueiro. O mesmo que quase destruiu o mercado no dia dois."
+    ],
+    [
+     "A",
+     "[whispers] Nunca sai da pochete. Nunca."
+    ],
+    [
+     "N",
+     "[serious] O fogo subiu. E lá no céu, uma luz respondeu."
+    ],
+    [
+     "N",
+     "O helicóptero desceu. A Kelly subiu primeiro."
+    ],
+    [
+     "N",
+     "[dry] E aí, o piloto avisou que só cabia mais um passageiro... de cinquenta quilos."
+    ],
+    [
+     "A",
+     "[sad] Tudo bem. Eu vou pendurado."
+    ],
+    [
+     "N",
+     "Ele foi pendurado na escadinha. Por quarenta quilômetros."
+    ],
+    [
+     "K",
+     "[shouting] Aranhudo!"
+    ],
+    [
+     "N",
+     "[whispers] Foi a primeira vez que ela chamou ele pelo nome."
+    ],
+    [
+     "K",
+     "[shy] Você foi herói. De verdade."
+    ],
+    [
+     "A",
+     "[crying] Repete. Repete que eu não ouvi por causa da hélice."
+    ],
+    [
+     "K",
+     "[laughs] Não."
+    ],
+    [
+     "N",
+     "[serious] Ele não ganhou o beijo. Ganhou uma coisa melhor. Um \"de verdade\"."
+    ],
+    [
+     "K",
+     "[shy] Me liga quando a gente pousar."
+    ],
+    [
+     "N",
+     "[dry] Ela passou o número. Era o número do mercado."
+    ],
+    [
+     "N",
+     "Lá embaixo, no mercado vazio, o telefone tocou. E alguém atendeu."
+    ],
+    [
+     "N",
+     "[whispers] Atendeu a Valdirene."
+    ]
+   ],
+   "planos": {
+    "0": "G~",
+    "1": "Z-",
+    "2": "K+",
+    "3": "A+",
+    "4": "K",
+    "5": "A",
+    "6": "K",
+    "7": "A+",
+    "8": "AK~",
+    "9": "Z+",
+    "10": "K+",
+    "11": "A+",
+    "12": "G-",
+    "13": "P+",
+    "14": "A+",
+    "15": "G!",
+    "16": "P",
+    "17": "P+",
+    "18": "A",
+    "19": "G~",
+    "20": "K",
+    "21": "A+",
+    "22": "K+",
+    "23": "A+",
+    "24": "K",
+    "25": "AK~",
+    "26": "K",
+    "27": "P+",
+    "28": "P!",
+    "29": "Z+"
+   },
+   "poses": {
+    "3": "frente",
+    "5": "charme",
+    "7": "charme",
+    "11": "frente",
+    "14": "frente",
+    "18": "frente",
+    "23": "charme"
+   },
+   "notas": {
+    "8": "câmera gira em volta dos dois no meio da horda",
+    "12": "céu noturno, cidade de foto real",
+    "15": "FWOOSH, depois o helicóptero de desenho com holofote",
+    "19": "balançando sobre a cidade",
+    "29": "Valdirene zumbi com o fone na orelha"
+   }
+  },
+  {
+   "id": "final",
+   "nome": "E NO HELICÓPTERO...",
+   "sup": "o gancho",
+   "cenario": "telhado",
+   "falas": [
+    [
+     "N",
+     "[serious] E enquanto o helicóptero cruzava a cidade... o piloto tirou o capacete."
+    ],
+    [
+     "N",
+     "[whispers] E o piloto não era desenho."
+    ],
+    [
+     "A",
+     "[gasps] Peraí. Tem outro... de verdade?"
+    ],
+    [
+     "N",
+     "[serious] Se inscreve no canal. Porque no próximo episódio, o Homem-Aranhudo descobre que não está sozinho."
+    ],
+    [
+     "A",
+     "[flirty] E Valdirene... desculpa pelo dente."
+    ]
+   ],
+   "planos": {
+    "0": "P+",
+    "1": "P+",
+    "2": "A+",
+    "3": "G-",
+    "4": "A"
+   },
+   "poses": {
+    "2": "assustado",
+    "4": "charme"
+   },
+   "notas": {
+    "1": "só a mão de verdade aparece, sombra"
+   }
+  }
+ ],
+ "eventos": [
+  [
+   "abertura",
+   3,
+   "Valdirene",
+   "abertura.valdi"
+  ],
+  [
+   "dia1",
+   13,
+   "Bolacha",
+   "dia1.gato"
+  ],
+  [
+   "dia1",
+   17,
+   "agradeceu",
+   "dia1.arranhao"
+  ],
+  [
+   "dia1",
+   23,
+   "tocou",
+   "dia1.radio"
+  ],
+  [
+   "dia1",
+   26,
+   "mancando",
+   "dia1.cliente"
+  ],
+  [
+   "dia1",
+   30,
+   "fora",
+   "dia1.tranca"
+  ],
+  [
+   "dia2",
+   3,
+   "rodinha",
+   "dia2.rodinha"
+  ],
+  [
+   "dia2",
+   9,
+   "isqueiro",
+   "dia2.isqueiro"
+  ],
+  [
+   "dia2",
+   12,
+   "tocou",
+   "dia2.alarme"
+  ],
+  [
+   "dia3",
+   0,
+   "funcionar",
+   "dia3.radio"
+  ],
+  [
+   "dia3",
+   7,
+   "depósito",
+   "dia3.deposito"
+  ],
+  [
+   "dia7",
+   8,
+   "zumbi",
+   "dia7.disfarce"
+  ],
+  [
+   "dia7",
+   10,
+   "tempo",
+   "dia7.viram"
+  ],
+  [
+   "dia7",
+   11,
+   "Homem-Aranhudo",
+   "dia7.cheiram"
+  ],
+  [
+   "dia7",
+   20,
+   "riu",
+   "dia7.quase"
+  ],
+  [
+   "dia10",
+   0,
+   "porta",
+   "dia10.valdi"
+  ],
+  [
+   "dia10",
+   15,
+   "azeitona",
+   "dia10.azeitona"
+  ],
+  [
+   "dia10",
+   18,
+   "velas",
+   "dia10.velas"
+  ],
+  [
+   "dia11",
+   4,
+   "sorriu",
+   "dia11.sorriu"
+  ],
+  [
+   "dia11",
+   7,
+   "extintor",
+   "dia11.extintor"
+  ],
+  [
+   "dia15",
+   3,
+   "Bolacha",
+   "dia15.gato"
+  ],
+  [
+   "dia15",
+   4,
+   "ketchup",
+   "dia15.ketchup"
+  ],
+  [
+   "dia15",
+   8,
+   "riu",
+   "dia15.riu"
+  ],
+  [
+   "dia15",
+   11,
+   "mexer",
+   "dia15.grade"
+  ],
+  [
+   "dia15",
+   15,
+   "tape",
+   "dia15.fita"
+  ],
+  [
+   "dia15",
+   18,
+   "preço",
+   "dia15.etiqueta"
+  ],
+  [
+   "dia21",
+   1,
+   "falhando",
+   "dia21.luz"
+  ],
+  [
+   "dia21",
+   8,
+   "refrigerante",
+   "dia21.supino"
+  ],
+  [
+   "dia21",
+   11,
+   "congelados",
+   "dia21.corrida"
+  ],
+  [
+   "dia21",
+   13,
+   "laranja",
+   "dia21.laranja"
+  ],
+  [
+   "dia21",
+   17,
+   "uma",
+   "dia21.desviou"
+  ],
+  [
+   "dia25",
+   0,
+   "vez",
+   "dia25.apagou"
+  ],
+  [
+   "dia25",
+   1,
+   "destravou",
+   "dia25.destrava"
+  ],
+  [
+   "dia25",
+   5,
+   "carrinho",
+   "dia25.tropeca"
+  ],
+  [
+   "dia25",
+   7,
+   "carregou",
+   "dia25.carrega"
+  ],
+  [
+   "dia29",
+   8,
+   "mordeu",
+   "dia29.mordida"
+  ],
+  [
+   "dia29",
+   10,
+   "entortou",
+   "dia29.entortou"
+  ],
+  [
+   "dia30",
+   8,
+   "caminhou",
+   "dia30.caminha"
+  ],
+  [
+   "dia30",
+   12,
+   "nove",
+   "dia30.telhado"
+  ],
+  [
+   "dia30",
+   15,
+   "subiu",
+   "dia30.fogo"
+  ],
+  [
+   "dia30",
+   15,
+   "respondeu",
+   "dia30.heli"
+  ],
+  [
+   "dia30",
+   28,
+   "tocou",
+   "dia30.telefone"
+  ],
+  [
+   "final",
+   0,
+   "capacete",
+   "final.capacete"
+  ]
+ ]
+}

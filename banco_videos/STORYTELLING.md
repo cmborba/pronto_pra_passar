@@ -36,7 +36,7 @@ Se não couber em 1 minuto, ou se não der vontade de contar, a gente não produ
 
 ### Passo 2: "Make me care" + "Salve o gato" (10–60 s)
 - O Aranhudo faz **uma bondade atrapalhada** e a gente gosta dele.
-- Ele **diz o que quer** numa frase curta e repetível (o "I Want" do Ashman). Exemplo: *"Eu só quero que a Valdirene me ache herói."*
+- Ele **diz o que quer** numa frase curta e repetível (o "I Want" do Ashman). Exemplo: *"Eu só queria que ela (a Kelly) me achasse herói."*
 - Ele é o único "de verdade" num mundo de desenho. Isso é **a ferida dele**: ele se sente diferente, e ninguém leva ele a sério.
 
 ### Passo 3: a escada do "MAS / PORTANTO" (o miolo)
