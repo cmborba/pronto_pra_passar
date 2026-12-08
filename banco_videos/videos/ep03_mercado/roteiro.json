@@ -35,6 +35,7 @@
   "final"
  ],
  "giro_graus": 5,
+ "impactos": ["estoura", "jeferson"],
  "cores_legenda": {
   "K": "#FF8AD8"
  },

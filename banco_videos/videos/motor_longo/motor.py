@@ -15,6 +15,7 @@ mundos.py precisa definir MUNDOS = {id: f(ctx, s, nv, prof, u)} e GEOS = {id: f(
 (o portal de cada nível, menos o último). Pode usar tudo daqui com `import motor as M`.
 """
 import argparse
+import bisect
 import importlib.util
 import json
 import math
@@ -63,6 +64,85 @@ for _f in FALAS:
     _f["t1"] = _f["palavras"][-1]["t1"] if _f["palavras"] else _f["t0"] + _f["dur"]
     _f["t1"] = max(_f["t1"], _f["t0"] + _f["dur"] - 0.1)
 FALAS_POR_ID = {f["id"]: f for f in FALAS}
+
+# ================================================================== movimento (regras medidas no estudo de referência)
+LEAD = 2 / FPS            # reação (expressão/gesto) chega 2 quadros ANTES da palavra
+TROCA = 4 / FPS           # a troca de expressão leva 4 quadros e fica escondida por uma piscada
+BOCA_LEAD = 1 / FPS       # a boca adianta 1 quadro em relação à voz
+LID = (0.5, 1.0, 1.0, 0.5)  # piscada de 4 quadros: meio, fechado, fechado, meio
+ENFASE_HUMOR = set(ROT.get("enfase_humor", ["shocked", "panicking", "excited", "laughs", "offended", "hopeful", "gasps", "shouting", "surprised", "amazed"]))
+ENFASE_Z = ROT.get("enfase_zoom", 0.045)   # empurrão de câmera nas falas fortes (+4,5% em ~1,5 s)
+
+
+def _trocas(quem):
+    """Instantes em que a expressão de `quem` muda (início das falas e volta ao neutro)."""
+    fs = sorted((f for f in FALAS if f["quem"] == quem), key=lambda f: f["t0"])
+    ts = []
+    for i, f in enumerate(fs):
+        ts.append(f["t0"] - LEAD - TROCA / 2)
+        prox = fs[i + 1]["t0"] if i + 1 < len(fs) else 1e9
+        if prox - f["t1"] > 0.9:
+            ts.append(f["t1"] + 0.3 + 1.5 * TROCA)
+    out = []
+    for x in ts:
+        if not out or x - out[-1] > 0.45:
+            out.append(x)
+    return out
+
+
+TROCAS = {q: _trocas(q) for q in {f["quem"] for f in FALAS}}
+_AGENDA = {}
+
+
+def _agenda_piscar(semente):
+    if semente not in _AGENDA:
+        ts, t, n = [], -2.0 * rnd(semente, 9), 0
+        while t < TL["total_s"] + 10:
+            ts.append(t)
+            t += 1.0 + 2.2 * rnd(semente * 31 + n, 13)      # intervalo de 1,0 a 3,2 s
+            n += 1
+        _AGENDA[semente] = ts
+    return _AGENDA[semente]
+
+
+def piscar(s, semente=0, trocas=()):
+    """Pálpebra 0 (aberta) .. 1 (fechada). Piscada de 4 quadros, em intervalos variados, e uma em cada troca de
+    expressão (os quadros fechados escondem a troca)."""
+    for t0 in trocas:
+        k = math.floor((s - (t0 - 1.5 / FPS)) * FPS + 1e-6)
+        if 0 <= k < 4:
+            return LID[k]
+    ag = _agenda_piscar(semente)
+    i = bisect.bisect_right(ag, s) - 1
+    if i >= 0:
+        k = math.floor((s - ag[i]) * FPS + 1e-6)
+        if 0 <= k < 4:
+            return LID[k]
+    return 0.0
+
+
+def enfase(s):
+    """Empurrão lento de câmera (push-in) nas falas fortes; sobe em ~1,5 s e volta em ~1,2 s, sempre em curva."""
+    z = 0.0
+    for f in FALAS:
+        if f["humor"] in ENFASE_HUMOR:
+            a = f["t0"] - LEAD - 0.5
+            z = max(z, ss(a, a + 1.5, s) * (1 - ss(f["t1"] + 0.2, f["t1"] + 1.4, s)))
+    return 1 + ENFASE_Z * z
+
+
+IMPACTOS = [TL["eventos"][e] for e in ROT.get("impactos", []) if e in TL["eventos"]]
+
+
+def tranco(s):
+    """Tranco de impacto: o quadro pula de lado e troca de sinal a cada quadro, some em 6 quadros."""
+    a = 0.0
+    for t0 in IMPACTOS:
+        n = math.floor((s - t0) * FPS + 1e-6)
+        if 0 <= n < 6:
+            a += (-1 if n % 2 else 1) * (1 - n / 6) ** 1.5
+    return a
+
 
 # ================================================================== utilidades
 def rnd(i, k=0.0):
@@ -172,7 +252,7 @@ def etiqueta(ctx, s, x, y, t_ev, tnow, tam=34, cor_fundo="#FFF4D6", cor_txt="#2A
 # ================================================================== falas, humor e boca
 def boca_em(s, quem="A"):
     B = BOCAS[quem]
-    f = s * FPS
+    f = (s + BOCA_LEAD) * FPS
     i = int(math.floor(f))
     a = B[min(max(i, 0), len(B) - 1)]
     b = B[min(max(i + 1, 0), len(B) - 1)]
@@ -205,18 +285,21 @@ EXPR = {   # olho_e, olho_d, sorriso, abre_base, inclinação (graus), olhar (x,
 def humor_em(s):
     """Mistura suave (fusão) entre a expressão neutra e a da fala do Aranhudo."""
     base = list(EXPR["neutro"])
-    alvo, peso = None, 0.0
+    alvo, peso, p_incl = None, 0.0, 0.0
     for f in FALAS:
         if f["quem"] != "A":
             continue
-        w = ss(f["t0"] - 0.35, f["t0"] + 0.15, s) * (1 - ss(f["t1"] + 0.3, f["t1"] + 0.9, s))
+        a = f["t0"] - LEAD - TROCA
+        sai = 1 - ss(f["t1"] + 0.3, f["t1"] + 0.3 + 3 * TROCA, s)
+        w = ss(a, a + TROCA, s) * sai
         if w > peso:
             alvo, peso = EXPR.get(f["humor"], EXPR["neutro"]), w
+            p_incl = back_out((s - a) / (6 * TROCA)) * sai      # gesto com impulso: passa um pouco e assenta
     if alvo is None:
         return base, 0.0
     out = []
     for i in range(5):
-        out.append(lerp(base[i], alvo[i], peso))
+        out.append(lerp(base[i], alvo[i], p_incl if i == 4 else peso))
     ol = alvo[5]
     out.append(ol if ol is None else (ol[0] * peso, ol[1] * peso))
     out.append(alvo[6] * peso)
@@ -254,7 +337,7 @@ def pose_aranhudo(s, t_mao=0.0, calma=0.0, falando=True, fase=0.0, humor=True):
     p["bob"] += trem * 6 * math.sin(TAU * 5.3 * s + 1)
     if olhar is not None:
         p["olhar_idle"] = (lerp(p["olhar_idle"][0] * 0.4, olhar[0], 0.8), lerp(p["olhar_idle"][1] * 0.4, olhar[1], 0.8))
-    piscada = 1 - 0.9 * math.exp(-((s % 4.3) - 4.15) ** 2 / 0.003)       # piscar = curva gaussiana
+    piscada = 1 - 0.86 * piscar(s, 1, TROCAS.get("A", ()) if humor else ())
     p["olho_e"], p["olho_d"], p["sorriso"] = oe * piscada, od * piscada, so
     b = boca_em(s) if falando else 0.0
     p["abre"] = max(ab, 0.12 + 0.95 * b)
@@ -490,15 +573,24 @@ def nivel_em(s):
     return None
 
 
+def _empurra(m, s, d):
+    """Empurrão de ênfase (em volta do centro da tela) e tranco de impacto, aplicados antes da câmera do nível."""
+    e = 1 + (enfase(s) - 1) * d
+    k = tranco(s)
+    m.translate(960 + 5.0 * k, 560 + 2.0 * k)
+    m.rotate(math.radians(0.3) * k)
+    m.scale(e, e)
+    m.translate(-960, -560)
+
+
 def camera(s, nv):
     """Creep suave até o portal durante o nível; depois zoom exponencial K^u em espiral até o mundo de dentro."""
     lt = s - nv["t0"]
     dur = nv["t1"] - nv["t0"]
     if not nv["zoom"]:                                        # último nível: só a aproximação suave
         z = 1 + CREEP * ease(lt / dur)
-        d = ss(0, 1.2, lt)
         m = cairo.Matrix()
-        m.translate(14 * math.sin(TAU * s / 9) * d, 10 * math.sin(TAU * s / 7 + 0.7) * d)
+        _empurra(m, s, 1.0)
         m.translate(960, 540)
         m.scale(z, z)
         m.translate(-960, -540)
@@ -518,7 +610,7 @@ def camera(s, nv):
     ox, oy = cx - W / (2 * K), cy - H / (2 * K)
     fx, fy = ox * K / (K - 1), oy * K / (K - 1)
     m = cairo.Matrix()
-    m.translate(14 * math.sin(TAU * s / 9) * d, 10 * math.sin(TAU * s / 7 + 0.7) * d)
+    _empurra(m, s, d)
     m.translate(fx, fy)
     m.rotate(th)
     m.scale(z, z)

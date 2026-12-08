@@ -809,7 +809,7 @@ def narrador(ctx, s):
         contorno(ctx, radial(lado * 250, -20, 70, "#5A5A66", "#2A2A30", "#111111"), 6)
         ctx.rectangle(lado * 250 - 34 * (lado < 0) - 0 * (lado > 0), -40, 8 * lado, 40)
     olhar = (lerp(26, 0, vira), lerp(10, 0, vira))
-    piscada = math.exp(-((s % 5.1) - 4.95) ** 2 / 0.003)
+    piscada = M.piscar(s, 3, M.TROCAS.get("N", ()))
     for lado in (-1, 1):                                     # óculos
         cx = lado * 75
         ctx.arc(cx, -30, 54, 0, TAU)

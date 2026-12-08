@@ -172,7 +172,7 @@ def kelly(ctx, s, x, y, esc, braco=0.0, bola=0.0, olhar=(0.0, 0.0), extra=None, 
         ctx.stroke()
     # olhos entediados (pálpebra pesada + delineado gatinho)
     ox, oy = olhar
-    piscada = math.exp(-((s % 4.7) - 4.55) ** 2 / 0.003)
+    piscada = M.piscar(s, 7, M.TROCAS.get("K", ()) if falando else ())
     for lado in (-1, 1):
         cx, cy = lado * 55, -200
         ctx.save()
