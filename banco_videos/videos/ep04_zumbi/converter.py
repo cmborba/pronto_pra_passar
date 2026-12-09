@@ -22,6 +22,12 @@ CONFIG = {
         "K": {"nome": "Kelly caixa (voz C desenhada)", "voice_id": "Hv2wMH5LYVIj5sHYc3Om"},
     },
     "modelo_tts": "eleven_v4",
+    # vozes usadas de fato neste episódio (Murf GEN3, ver motor_longo/gerar_vozes_murf.py)
+    "vozes_murf": {
+        "N": {"nome": "Heitor (conversa)", "voice_id": "pt-BR-heitor", "estilo": "Conversational"},
+        "A": {"nome": "Benício", "voice_id": "pt-BR-benício"},
+        "K": {"nome": "Eloa", "voice_id": "pt-BR-eloa"},
+    },
     "cores_legenda": {"K": "#FF8AD8"},
     # o "zoom" do motor_longo vira o cartão de DIA entre as cenas
     "ritmo": {"zoom_s": 2.6, "fala_no_zoom": 2.3, "fim_nivel": 0.7, "gap": 0.18, "gap_troca": 0.1,

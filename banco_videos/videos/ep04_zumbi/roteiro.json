@@ -20,6 +20,21 @@
   }
  },
  "modelo_tts": "eleven_v4",
+ "vozes_murf": {
+  "N": {
+   "nome": "Heitor (conversa)",
+   "voice_id": "pt-BR-heitor",
+   "estilo": "Conversational"
+  },
+  "A": {
+   "nome": "Benício",
+   "voice_id": "pt-BR-benício"
+  },
+  "K": {
+   "nome": "Eloa",
+   "voice_id": "pt-BR-eloa"
+  }
+ },
  "cores_legenda": {
   "K": "#FF8AD8"
  },
