@@ -63,6 +63,9 @@ sys.path.insert(0, str(BANCO / "live_action" / "teste"))
 import rosto as ROSTO  # noqa: E402
 from alinhar_rosto import matte  # noqa: E402
 
+sys.path.insert(0, str(BANCO / "live_action" / "boneco"))
+import rig as RIG  # noqa: E402  (boneco de recorte: braços com juntas, gestos por fala)
+
 import importlib.util  # noqa: E402
 
 
@@ -343,19 +346,54 @@ def desenha_pose(ctx, s, p, x, y, alfa, nome, sq):
     ctx.restore()
 
 
+ALTURA_BONECO = 720
+_BONECO = {}
+
+
+def _boneco():
+    """Rig + chaves de gesto de todas as falas do Aranhudo (montado na primeira vez)."""
+    if not _BONECO:
+        falas, batidas = [], []
+        for f in FALAS_A:
+            js = json.loads((EP / "audio" / "vozes" / f"{f['id']}.json").read_text(encoding="utf-8"))["alinhamento"]
+            pal, cur, t0, dentro = [], "", 0.0, False
+            for c, a in zip(js["characters"], js["character_start_times_seconds"]):
+                if c == "[":
+                    dentro = True
+                elif c == "]":
+                    dentro = False
+                elif not dentro and c.isalpha():
+                    if not cur:
+                        t0 = f["arquivo_t0"] + a
+                    cur += c.lower()
+                elif cur:
+                    pal.append((t0, cur))
+                    cur = ""
+            if cur:
+                pal.append((t0, cur))
+            batidas += [t for t, w in pal if len(w) >= 4]
+            falas.append({"id": f["id"], "t0": f["t0"], "t1": f["t1"], "humor": f["humor"], "pose": f["pose"],
+                          "palavras": pal})
+        chaves = RIG.planeja_gestos(falas, T_IMPACTOS)
+        _BONECO.update(rig=RIG.Rig(), chaves=chaves, t=[c[0] for c in chaves], batidas=sorted(batidas))
+    return _BONECO
+
+
 def aranhudo(ctx, s, x, y):
-    nv = ESTADO.nv
-    atual, ant, t = pose_em(s, nv)
-    k = clamp((s - t) / M.TROCA)                                  # troca de pose em 4 quadros
-    sq = 1 - 0.05 * math.sin(math.pi * clamp((s - t) / 0.35))     # pulinho de troca (amassa e volta)
-    if k < 1:
-        desenha_pose(ctx, s, pose_obj(ant), x, y, 1 - k, ant, sq)
-    desenha_pose(ctx, s, pose_obj(atual), x, y, k, atual, sq)
+    """Aranhudo de recorte: gestos pela fala (mola + balanço), boca pelas letras, piscada; corre e senta."""
+    B = _boneco()
+    atual, _, _ = pose_em(s, ESTADO.nv)
+    corre = atual == "correndo"
+    g = RIG.gesto(s, B["chaves"], B["t"], B["batidas"], correndo=corre)
+    olhos, k_olho = olhos_quadro(s)
+    b, b2, kb = boca_quadro(s)
+    cab = B["rig"].cabeca(olhos, k_olho, b, b2, kb)
+    dx = 40 * math.sin(TAU * s * 1.6) if corre else 0.0
+    B["rig"].desenha(ctx, x + dx, y, ALTURA_BONECO, g, cab, s, agacha=1.0 if atual == "sentado" else 0.0)
 
 
 def topo_aranhudo(s, nv, x, y):
-    atual, _, _ = pose_em(s, nv)
-    return y - ALTURA[atual]
+    return y - ALTURA_BONECO
 
 
 # ================================================================== estado que os cenários consultam
