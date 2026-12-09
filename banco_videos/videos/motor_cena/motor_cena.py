@@ -389,11 +389,16 @@ def aranhudo(ctx, s, x, y):
     b, b2, kb = boca_quadro(s)
     cab = B["rig"].cabeca(olhos, k_olho, b, b2, kb)
     dx = 40 * math.sin(TAU * s * 1.6) if corre else 0.0
-    B["rig"].desenha(ctx, x + dx, y, ALTURA_BONECO, g, cab, s, agacha=1.0 if atual == "sentado" else 0.0)
+    B["rig"].desenha(ctx, x + dx, y, altura_a(ESTADO.cen), g, cab, s, agacha=1.0 if atual == "sentado" else 0.0)
+
+
+def altura_a(cen):
+    """Altura do boneco no cenário (foto de longe = boneco menor, para bater com a perspectiva)."""
+    return CEN.CENARIOS.get(cen, {}).get("hA", ALTURA_BONECO)
 
 
 def topo_aranhudo(s, nv, x, y):
-    return y - ALTURA_BONECO
+    return y - altura_a(ESTADO.cen)
 
 
 # ================================================================== estado que os cenários consultam
@@ -450,12 +455,14 @@ class Estado:
             a, b = evento("dia1.cliente"), evento("dia1.tranca")
             if a is not None and a - 0.3 <= s < (b or 1e9) + 0.6:
                 u = ss(a, a + 6, s)
-                return [(lerp(-60, 360, u), 900, 1.0)]
+                (x0, y0, e0), (x1, y1, e1) = CEN.CAMINHO_Z["dia1"]
+                return [(lerp(x0, x1, u), lerp(y0, y1, u), lerp(e0, e1, u))]
         if nv == "dia15":
             a, b = evento("dia15.grade"), evento("dia15.etiqueta")
             if a is not None and a + 1.5 <= s < (b or 1e9) + 5:
                 u = ss(a + 1.5, a + 3.5, s)
-                return [(1750, lerp(420, 930, u), 1.0)]
+                (x0, y0, e0), (x1, y1, e1) = CEN.CAMINHO_Z["dia15"]
+                return [(lerp(x0, x1, u), lerp(y0, y1, u), lerp(e0, e1, u))]
         return []
 
 
@@ -472,19 +479,21 @@ def _alvo(f, cod, cen, nv, s):
     C = CEN.CENARIOS[cen]
     gx, gy, gz = C["geral"]
     ax, ay = C["A"]
-    top = ay - 700
-    A = (ax, top + 230, 2.2)
+    hA = altura_a(cen)
+    r = hA / 700
+    top = ay - hA
+    A = (ax, top + 230 * r, 2.2 / r)
     K = None
     if C.get("K") and nv["id"] not in CEN.SEM_KELLY and cen != "rua":
         kx, ky, ke = C["K"]
-        K = (kx, ky - 200 * ke, 2.5)
+        K = (kx, ky - 200 * ke, clamp(2.5 * 0.42 / ke, 2.0, 3.6))
     if cod == "A":
         return A
     if cod == "K":
         return K or A
     if cod == "AK":
         if not K:
-            return (ax, top + 330, 1.5)
+            return (ax, top + 330 * r, 1.5 / r)
         dx = abs(A[0] - K[0])
         return ((A[0] + K[0]) / 2, (A[1] + K[1]) / 2 + 60, clamp(1450 / (dx + 900), 1.05, 1.7))
     if cod == "Z":

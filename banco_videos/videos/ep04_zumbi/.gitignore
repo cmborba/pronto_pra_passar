@@ -2,3 +2,5 @@ _partes/
 previa_*.png
 *.log
 __pycache__/
+trilha.wav
+*.mp4
