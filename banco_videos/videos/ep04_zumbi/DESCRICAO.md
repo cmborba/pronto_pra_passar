@@ -59,7 +59,7 @@ Como sobreviver a um apocalipse zumbi? Do Dia 1 ao Dia 30, o Homem-Aranhudo most
 
 ---
 
-## Tags (colar no campo Tags, 455 de 500 caracteres)
+## Tags (colar no campo Tags, 365 de 500 caracteres)
 apocalipse zumbi, como sobreviver a um apocalipse zumbi, 30 dias num apocalipse zumbi, apocalipse zumbi brasil, zumbi, zumbis, sobrevivência zumbi, história de sobrevivência, história animada, animação de zumbi, desenho de zumbi, zumbi brasileiro, fim do mundo, dia 1 ao dia 30, preso no mercado, crush, comédia, homem aranhudo, apocalipse zombie, zombie apocalypse
 
 Volume de busca no Brasil pela vidIQ:
